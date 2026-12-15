@@ -6,45 +6,92 @@
 <title>台股每日追蹤資料庫</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
-:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--up:#f87171;--down:#4ade80;--accent:#38bdf8}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans TC",sans-serif;background:var(--bg);color:var(--text)}
-header{padding:20px}h1{margin:0 0 4px;font-size:24px}.sub{color:var(--muted);font-size:14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;padding:0 20px}
-.card{background:var(--card);border-radius:12px;padding:14px}.card .k{color:var(--muted);font-size:13px}.card .v{font-size:22px;font-weight:700;margin-top:4px}
-section{padding:20px}h2{font-size:18px}
-.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-button,select,input{background:var(--card);color:var(--text);border:1px solid #334155;border-radius:8px;padding:8px 12px;font-size:14px}
-button.active{background:var(--accent);color:#082f49;font-weight:700}
-.wrap{overflow-x:auto;background:var(--card);border-radius:12px}
-table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}
-th,td{padding:8px 10px;border-bottom:1px solid #334155;text-align:right}
-th{cursor:pointer;color:var(--muted);position:sticky;top:0;background:var(--card)}
-td:first-child,th:first-child,td.ev,td.hid{text-align:left;white-space:normal;min-width:220px}
-.up{color:var(--up)}.down{color:var(--down)}
-.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#334155;font-size:12px}
-#alerts .card{border-left:4px solid var(--accent);margin-bottom:8px}
-footer{padding:20px;color:var(--muted);font-size:13px}
-canvas{max-height:380px}
+:root{
+  --bg:#0b1120;--bg2:#111c33;--card:rgba(30,41,59,.72);--card-solid:#16233c;
+  --text:#e8eef7;--muted:#93a4bb;--up:#fb7185;--down:#34d399;--accent:#38bdf8;--gold:#fbbf24;
+  --border:rgba(148,163,184,.16);--radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC",sans-serif;color:var(--text);
+  background:radial-gradient(1000px 500px at 80% -10%,rgba(56,189,248,.18),transparent 60%),
+             radial-gradient(800px 400px at 0% 10%,rgba(251,113,133,.10),transparent 55%),
+             linear-gradient(180deg,var(--bg2),var(--bg) 320px);min-height:100vh}
+header{padding:36px 20px 8px;max-width:1240px;margin:auto}
+.eyebrow{color:var(--accent);font-size:13px;letter-spacing:.18em;font-weight:700}
+h1{margin:6px 0;font-size:clamp(28px,5vw,42px);letter-spacing:.01em;
+  background:linear-gradient(90deg,#fff,#7dd3fc 60%,#fda4af);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:15px;line-height:1.6}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(11,17,32,.72);
+  border-bottom:1px solid var(--border);padding:10px 20px;display:flex;gap:16px;overflow-x:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+main{max-width:1240px;margin:auto;padding:0 20px 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:20px 0 4px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:rgba(56,189,248,.45)}
+.card .k{color:var(--muted);font-size:13px}
+.card .v{font-size:26px;font-weight:800;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+section{margin-top:34px}
+h2{font-size:20px;margin:0 0 6px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:4px;height:20px;border-radius:2px;background:linear-gradient(180deg,var(--accent),#fda4af)}
+.hint{color:var(--muted);font-size:14px;margin-bottom:14px}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+button,select,input{background:rgba(15,23,42,.8);color:var(--text);border:1px solid var(--border);
+  border-radius:999px;padding:8px 16px;font-size:14px;cursor:pointer;transition:all .15s}
+button:hover{border-color:var(--accent);color:var(--accent)}
+button.active{background:linear-gradient(90deg,#0284c7,#38bdf8);color:#fff;font-weight:700;border-color:transparent}
+input{cursor:text;min-width:240px}
+.wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;border-bottom:1px solid rgba(148,163,184,.09);text-align:right}
+th{color:var(--muted);font-weight:600;background:rgba(15,23,42,.85);position:sticky;top:0}
+th[data-k]{cursor:pointer}th[data-k]:hover{color:var(--accent)}
+tbody tr{transition:background .12s}tbody tr:hover{background:rgba(56,189,248,.07)}
+td:first-child,th:first-child{text-align:left;font-weight:600}
+td.ev,td.hid{text-align:left;white-space:normal;min-width:230px;line-height:1.55;font-weight:400}
+td.hid{color:#cbd5e1}
+.up{color:var(--up);font-weight:700}.down{color:var(--down);font-weight:700}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.b1{background:rgba(251,191,36,.16);color:var(--gold);border:1px solid rgba(251,191,36,.4)}
+.b2{background:rgba(56,189,248,.14);color:var(--accent);border:1px solid rgba(56,189,248,.4)}
+.b3{background:rgba(148,163,184,.14);color:var(--muted);border:1px solid var(--border)}
+#alerts .card{border-left:4px solid var(--gold);margin-top:10px}
+canvas{max-height:400px}
+footer{max-width:1240px;margin:auto;padding:10px 20px 40px;color:var(--muted);font-size:13px;line-height:1.7}
+@media(max-width:640px){.card .v{font-size:21px}input{min-width:100%}}
 </style>
 </head>
 <body>
 <header>
+<div class="eyebrow">TAIWAN STOCK TRACKER</div>
 <h1>台股每日追蹤資料庫</h1>
-<div class="sub">2026 年 10 月高點（10/6 收盤 49,822.55）以來逐日紀錄 · 依月份分類 · 含當日事件與隱藏訊號推測</div>
+<div class="sub">2026 年 10 月高點（10/6 加權收盤 49,822.55）以來逐日紀錄 · 依月份分類 · 當日事件與隱藏訊號推測 · 梯級清單</div>
 </header>
+<nav>
+<a href="#intra-sec">盤中追蹤</a><a href="#chart-sec">走勢圖</a><a href="#days-sec">每日資料</a><a href="#tiers-sec">梯級清單</a>
+</nav>
+<main>
 <div class="cards" id="cards"></div>
-<section>
-<h2>盤中即時追蹤（交易日 09:00–13:30，每 15 分鐘更新）</h2>
-<div class="sub" id="intra-updated">讀取中…</div>
+
+<section id="intra-sec">
+<h2>盤中即時追蹤</h2>
+<div class="hint" id="intra-updated">讀取中…</div>
 <div class="wrap"><table id="intra"><thead><tr><th>標的</th><th>價格</th><th>漲跌幅</th><th>時間</th></tr></thead><tbody></tbody></table></div>
-<div id="alerts" style="margin-top:12px"></div>
+<div id="alerts"></div>
 </section>
-<section>
+
+<section id="chart-sec">
 <h2>加權指數走勢與 20 日均線</h2>
-<canvas id="chart"></canvas>
+<div class="hint">紅漲綠跌為台股慣例；20 日均線（月線）為短線多空分界參考。</div>
+<div class="panel"><canvas id="chart"></canvas></div>
 </section>
-<section>
+
+<section id="days-sec">
 <h2>每日資料</h2>
+<div class="hint">可依月份切換、搜尋事件關鍵字、篩選隱藏訊號，點欄位標題可排序。</div>
 <div class="controls">
 <button data-month="all" class="active">全部</button>
 <button data-month="2026-10">2026-10</button>
@@ -61,8 +108,10 @@ canvas{max-height:380px}
 <th data-k="close_pos">收盤位置</th><th data-k="vol_ratio">量能比</th><th>當日事件/題材</th><th>隱藏訊號（推測）</th>
 </tr></thead><tbody></tbody></table></div>
 </section>
-<section>
-<h2>梯級清單（中長線基本面型 / 短線強勢型）</h2>
+
+<section id="tiers-sec">
+<h2>梯級清單</h2>
+<div class="hint">第一梯隊證據最完整、優先看；第二梯隊有一個明顯缺點；第三梯隊估值太貴或訊號未確認，只觀察、不追。</div>
 <div class="controls">
 <button data-type="all" class="active">全部</button>
 <button data-type="中長線基本面型">中長線基本面型</button>
@@ -70,7 +119,8 @@ canvas{max-height:380px}
 </div>
 <div class="wrap"><table id="tiers"><thead><tr><th>類型</th><th>梯級</th><th>代號</th><th>名稱</th><th>12/15收盤</th><th>單日漲跌</th><th>狀態</th><th>理由/主要風險</th></tr></thead><tbody></tbody></table></div>
 </section>
-<footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
+</main>
+<footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
 <script>
 const fmt=(n,d=0)=>n==null?"—":Number(n).toLocaleString("zh-TW",{minimumFractionDigits:d,maximumFractionDigits:d});
 const cls=n=>n>0?"up":n<0?"down":"";
@@ -80,18 +130,25 @@ async function load(){
   const days=DATA.days, last=days[days.length-1];
   const ma20=days.slice(-20).reduce((s,d)=>s+d.close,0)/20;
   const cards=[
-    ["最新收盤",fmt(last.close,2),last.date],
+    ["最新收盤",fmt(last.close,2),last.date+"（"+last.weekday+"）"],
     ["自高點回檔",last.cum_pct.toFixed(2)+"%","回到高點需漲 "+(49822.55/last.close*100-100).toFixed(1)+"%"],
     ["20日均線",fmt(ma20),"收盤低於月線 "+(last.close/ma20*100-100).toFixed(2)+"%"],
     ["外資累計",fmt(days.reduce((s,d)=>s+d.foreign,0))+" 億","投信累計 "+fmt(days.reduce((s,d)=>s+d.trust,0))+" 億"],
-    ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"11/23"],
+    ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="card"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="k">${c[2]}</div></div>`).join("");
   const ma=days.map((d,i)=>i<19?null:days.slice(i-19,i+1).reduce((s,x)=>s+x.close,0)/20);
-  new Chart(document.getElementById("chart"),{type:"line",data:{labels:days.map(d=>d.date.slice(5)),datasets:[
-    {label:"加權收盤",data:days.map(d=>d.close),borderColor:"#38bdf8",pointRadius:0,borderWidth:2},
-    {label:"20日均線",data:ma,borderColor:"#f59e0b",pointRadius:0,borderWidth:1.5}]},
-    options:{responsive:true,interaction:{mode:"index",intersect:false},scales:{x:{ticks:{color:"#94a3b8",maxTicksLimit:12}},y:{ticks:{color:"#94a3b8"}}},plugins:{legend:{labels:{color:"#e2e8f0"}}}}});
+  const ctx=document.getElementById("chart").getContext("2d");
+  const grad=ctx.createLinearGradient(0,0,0,380);
+  grad.addColorStop(0,"rgba(56,189,248,.35)");grad.addColorStop(1,"rgba(56,189,248,0)");
+  new Chart(ctx,{type:"line",data:{labels:days.map(d=>d.date.slice(5)),datasets:[
+    {label:"加權收盤",data:days.map(d=>d.close),borderColor:"#38bdf8",backgroundColor:grad,fill:true,pointRadius:0,pointHoverRadius:4,borderWidth:2,tension:.25},
+    {label:"20日均線",data:ma,borderColor:"#fbbf24",pointRadius:0,borderWidth:1.5,tension:.25}]},
+    options:{responsive:true,interaction:{mode:"index",intersect:false},
+      scales:{x:{ticks:{color:"#93a4bb",maxTicksLimit:12},grid:{color:"rgba(148,163,184,.07)"}},
+              y:{ticks:{color:"#93a4bb"},grid:{color:"rgba(148,163,184,.07)"}}},
+      plugins:{legend:{labels:{color:"#e8eef7"}},
+        tooltip:{backgroundColor:"rgba(15,23,42,.95)",borderColor:"rgba(56,189,248,.4)",borderWidth:1,titleColor:"#fff",bodyColor:"#cbd5e1"}}}});
   renderDays(); renderTiers(); loadIntra();
 }
 function renderDays(){
@@ -108,15 +165,16 @@ function renderDays(){
 }
 function renderTiers(){
   const rows=DATA.tiers.filter(t=>tierType==="all"||t.type===tierType);
+  const bc=t=>t.includes("一")?"b1":t.includes("二")?"b2":"b3";
   document.querySelector("#tiers tbody").innerHTML=rows.map(t=>`<tr>
-    <td>${t.type}</td><td><span class="badge">${t.tier}</span></td><td>${t.code}</td><td>${t.name}</td>
+    <td>${t.type}</td><td><span class="badge ${bc(t.tier)}">${t.tier}</span></td><td>${t.code}</td><td>${t.name}</td>
     <td>${fmt(t.close_1215,2)}</td><td class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</td>
     <td>${t.status}</td><td class="ev">${t.reason}</td></tr>`).join("");
 }
 async function loadIntra(){
   try{
     const d=await (await fetch("data/intraday.json?t="+Date.now())).json();
-    document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
+    document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）· 交易日 09:00–13:30 每 15 分鐘更新"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
     document.querySelector("#intra tbody").innerHTML=(d.quotes||[]).map(q=>`<tr><td>${q.name}（${q.code}）</td><td>${fmt(q.price,2)}</td><td class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</td><td>${q.time}</td></tr>`).join("");
     document.getElementById("alerts").innerHTML=(d.alerts||[]).map(a=>`<div class="card">⚠ ${a}</div>`).join("");
   }catch(e){document.getElementById("intra-updated").textContent="盤中資料讀取失敗";}
