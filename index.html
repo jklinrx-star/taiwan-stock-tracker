@@ -606,7 +606,9 @@ function openStock(code){
     <div class="stats" style="margin-top:16px">
       <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_1215,2)}</div><div class="hint">12/15</div></div>
       <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</div></div>
-      <div class="stat"><div class="k">自 12/14 績效</div><div class="v ${cls(perf)}">${perf>0?"+":""}${perf.toFixed(2)}%</div></div>
+      <div class="stat"><div class="k">當週漲跌</div><div class="v ${cls(t.pct_week||0)}">${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"}</div></div>
+      <div class="stat"><div class="k">近 5 日</div><div class="v ${cls(t.pct_5d||0)}">${t.pct_5d==null?"—":(t.pct_5d>0?"+":"")+t.pct_5d.toFixed(2)+"%"}</div></div>
+      <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(t.pct_20d||0)}">${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">相對大盤</div><div class="v ${cls(rel)}">${rel>0?"+":""}${rel.toFixed(2)}%</div><div class="hint">大盤 ${idx.pct.toFixed(2)}%</div></div>
     </div>
     <div class="block"><h3>為什麼在這一梯隊</h3>

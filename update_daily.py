@@ -76,6 +76,11 @@ def main():
         "vol_ratio": round(vol_ratio, 3), "foreign_streak": streak,
         "hidden": ("；".join(notes[:2]) if notes else "無明顯隱藏訊號，依當日事件解讀") + "（推測）"})
     try:
+        from stocks import update_tiers
+        update_tiers(data.get("tiers", []))
+    except Exception as e:
+        print("stocks failed", e)
+    try:
         from extras import collect as collect_extras
         data["extras"] = collect_extras(now.strftime("%Y%m%d"))
     except Exception as e:
