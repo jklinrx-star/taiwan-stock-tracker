@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""盤中追蹤：交易日 09:00-13:30 每 15 分鐘抓加權指數與第一梯隊個股報價，
+寫入 data/intraday.json，異常（關鍵價位/大漲跌）記入 alerts。
+資料來源：證交所 MIS 公開報價（可能延遲數分鐘）。"""
+import json, urllib.request
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+TPE = timezone(timedelta(hours=8))
+WATCH = [("t00", "加權指數", "tse_t00.tw"), ("2330", "台積電", "tse_2330.tw"),
+         ("2317", "鴻海", "tse_2317.tw"), ("3661", "世芯-KY", "tse_3661.tw"),
+         ("2412", "中華電", "tse_2412.tw")]
+LEVELS = {"t00": 37000, "2330": 2000}
+THRESH = {"3661": 5.0}
+
+def fetch():
+    chans = "|".join(c for _, _, c in WATCH)
+    url = f"https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch={chans}&json=1&delay=0"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.load(r).get("msgArray", [])
+
+def price(q):
+    z = q.get("z", "-")
+    if z and z != "-":
+        return float(z)
+    bids = [float(x) for x in q.get("b", "").split("_") if x and x != "-"]
+    asks = [float(x) for x in q.get("a", "").split("_") if x and x != "-"]
+    if bids and asks:
+        return (bids[0] + asks[0]) / 2
+    return None
+
+def main():
+    now = datetime.now(TPE)
+    if now.weekday() >= 5 or not ("09:00" <= now.strftime("%H:%M") <= "13:35"):
+        print("非交易時段，略過")
+        return
+    quotes, alerts = [], []
+    for code, name, _ in WATCH:
+        q = next((x for x in fetch() if x.get("c") == code), None)
+        if not q:
+            continue
+        p, prev = price(q), float(q.get("y", 0) or 0)
+        if p is None or not prev:
+            continue
+        pct = (p / prev - 1) * 100
+        quotes.append({"code": code, "name": name, "price": round(p, 2),
+                       "pct": round(pct, 2), "time": q.get("t", "")})
+        if code in LEVELS and p < LEVELS[code]:
+            alerts.append(f"{now:%m/%d %H:%M} {name} {p:,.2f}，跌破 {LEVELS[code]:,} 關卡")
+        if code != "t00" and abs(pct) >= THRESH.get(code, 3.0):
+            alerts.append(f"{now:%m/%d %H:%M} {name} 盤中 {pct:+.2f}%，價格 {p:,.2f}")
+    out = {"updated": now.strftime("%Y-%m-%d %H:%M"), "quotes": quotes, "alerts": alerts}
+    Path("data/intraday.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    print(json.dumps(out, ensure_ascii=False))
+
+if __name__ == "__main__":
+    main()
