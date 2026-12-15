@@ -86,8 +86,9 @@ def main():
     except Exception as e:
         print("extras failed", e)
     try:
-        from news import collect
-        data["news"] = {"updated": now.strftime("%Y-%m-%d %H:%M"), "items": collect()}
+        from news import collect, highlights
+        _items = collect()
+        data["news"] = {"updated": now.strftime("%Y-%m-%d %H:%M"), "items": _items, "highlights": highlights(_items)}
     except Exception as e:
         print("news failed", e)
     data["updated"] = today

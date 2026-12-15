@@ -12,9 +12,14 @@ FEEDS = [
     ("經濟日報", "https://money.udn.com/rssfeed/news/1001/5590"),
     ("中央社", "https://news.google.com/rss/search?q=" + quote("台股 OR 台積電 OR 加權指數 site:cna.com.tw") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
     ("工商時報", "https://news.google.com/rss/search?q=" + quote("台股 OR 台積電 OR 加權指數 site:ctee.com.tw") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
+    ("Reuters", "https://news.google.com/rss/search?q=" + quote("Taiwan stocks OR TSMC OR Taiwan semiconductor site:reuters.com") + "&hl=en-US&gl=US&ceid=US:en"),
+    ("Bloomberg", "https://news.google.com/rss/search?q=" + quote("Taiwan stocks OR TSMC site:bloomberg.com") + "&hl=en-US&gl=US&ceid=US:en"),
+    ("Focus Taiwan", "https://news.google.com/rss/search?q=" + quote("Taiwan stocks OR TSMC site:focustaiwan.tw") + "&hl=en-US&gl=US&ceid=US:en"),
+    ("Nikkei Asia", "https://news.google.com/rss/search?q=" + quote("Taiwan TSMC semiconductor site:asia.nikkei.com") + "&hl=en-US&gl=US&ceid=US:en"),
 ]
 KEYWORDS = ["台股", "加權", "台積電", "外資", "投信", "法人", "半導體", "AI", "輝達", "Fed", "聯準會",
-            "央行", "升息", "降息", "鴻海", "世芯", "中華電", "櫃買", "融資", "國安基金", "台指期"]
+            "央行", "升息", "降息", "鴻海", "世芯", "中華電", "櫃買", "融資", "國安基金", "台指期",
+            "Taiwan", "TSMC", "semiconductor", "Taipei", "Foxconn", "chip"]
 CATEGORIES = [
     ("國際/總經", ["Fed", "聯準會", "升息", "降息", "CPI", "通膨", "美股", "費半", "日銀", "日本央行"]),
     ("半導體/AI", ["台積電", "半導體", "AI", "輝達", "世芯", "鴻海", "晶片", "CoWoS", "伺服器"]),
@@ -65,7 +70,20 @@ def collect():
     items.sort(key=lambda x: -x["ts"])
     for it in items:
         it.pop("ts", None)
-    return items[:40]
+    return items[:60]
+
+def highlights(items):
+    """重點摘要：各分類取最新一則，組成當下重點。"""
+    seen, out = set(), []
+    for it in items:
+        if it["category"] in seen:
+            continue
+        seen.add(it["category"])
+        out.append({"category": it["category"], "title": it["title"],
+                    "source": it["source"], "link": it["link"], "time": it["time"]})
+        if len(out) >= 5:
+            break
+    return out
 
 def main():
     news = collect()

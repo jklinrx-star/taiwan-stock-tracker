@@ -517,6 +517,12 @@ document.querySelectorAll("[data-chart]").forEach(b=>b.onclick=()=>{
 });
 let newsCat="all";
 function renderNews(){
+  const hl=((DATA.news||{}).highlights)||[];
+  document.getElementById("news-highlights").innerHTML=hl.map(i=>
+    `<div class="event-item"><span class="dt">${i.category}</span>
+     <span><a href="${i.link}" target="_blank" rel="noopener" style="color:var(--text);text-decoration:none"><b>${i.title}</b></a>
+     <br><span style="color:var(--muted)">${i.source} · ${i.time}</span></span></div>`).join("")
+    ||'<div class="hint">尚無重點</div>';
   const news=(DATA&&DATA.news)||{items:[]};
   document.getElementById("news-updated").textContent=
     "來源：中央社、經濟日報、工商時報 · 每日盤後自動整理"+(news.updated?" · 最後更新 "+news.updated:"");
