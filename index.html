@@ -87,6 +87,33 @@ td.hid{color:#475569}
 .stock{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-top:1px solid var(--line);font-size:15px;flex-wrap:wrap}
 .stock .nm{font-weight:700}.stock .rs{color:var(--muted);font-size:13px;width:100%;line-height:1.55}
 @media(max-width:640px){.cond{grid-template-columns:1fr}}
+
+/* 動畫 */
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+.page.show{animation:rise .35s ease both}
+.hero{animation:pop .45s ease both}
+.stat,.menu a,.strat,.news-item,.tier-chip,.panel,.tablewrap{animation:rise .45s ease both}
+.stats .stat:nth-child(2){animation-delay:.05s}.stats .stat:nth-child(3){animation-delay:.1s}
+.stats .stat:nth-child(4){animation-delay:.15s}.stats .stat:nth-child(5){animation-delay:.2s}
+.stats .stat:nth-child(6){animation-delay:.25s}
+.menu a:nth-child(2){animation-delay:.06s}.menu a:nth-child(3){animation-delay:.12s}
+.menu a:nth-child(4){animation-delay:.18s}.menu a:nth-child(5){animation-delay:.24s}
+.strat:nth-child(2){animation-delay:.08s}.strat:nth-child(3){animation-delay:.16s}.strat:nth-child(4){animation-delay:.24s}
+.news-item:nth-child(2){animation-delay:.05s}.news-item:nth-child(3){animation-delay:.1s}
+.news-item:nth-child(4){animation-delay:.15s}.news-item:nth-child(5){animation-delay:.2s}
+.alloc i{transition:width 1s cubic-bezier(.22,1,.36,1)}
+button{transition:all .18s ease}button:active{transform:scale(.96)}
+nav a{transition:color .2s,border-color .2s}
+.menu a:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.10)}
+.stat{transition:transform .18s,box-shadow .18s}
+.stat:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.08)}
+.stock{transition:background .15s}.stock:hover{background:#f7faff}
+tbody tr{transition:background .15s}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -231,7 +258,7 @@ function makeChart(){
   const days=DATA.days, labels=days.map(d=>d.date.slice(5));
   const ctx=document.getElementById("chart").getContext("2d");
   if(chartObj) chartObj.destroy();
-  const base={responsive:true,maintainAspectRatio:false,interaction:{mode:"index",intersect:false},
+  const base={responsive:true,maintainAspectRatio:false,animation:{duration:900,easing:'easeOutQuart'},interaction:{mode:"index",intersect:false},
     scales:{x:{ticks:{color:"#7a8699",maxTicksLimit:10},grid:{display:false}},
             y:{ticks:{color:"#7a8699"},grid:{color:"#eef2f7"}}},
     plugins:{legend:{labels:{color:"#475569"}}}};
@@ -303,7 +330,7 @@ function renderHome(){
   const days=DATA.days, last=days[days.length-1];
   document.getElementById("hero").innerHTML=`
     <div class="k">加權指數 · ${last.date}（${last.weekday}）收盤</div>
-    <div class="big">${fmt(last.close,2)}</div>
+    <div class="big" id="hero-num">0</div>
     <div class="row">
       <span class="pill">${last.pct>0?"▲":"▼"} ${Math.abs(last.pct).toFixed(2)}%</span>
       <span>自高點 ${last.cum_pct.toFixed(2)}%</span>
@@ -311,6 +338,10 @@ function renderHome(){
       <span>投信 ${fmt(last.trust)} 億</span>
     </div>
     <div class="k" style="margin-top:12px">${last.event}</div>`;
+  const hn=document.getElementById("hero-num"), t0=performance.now();
+  const tick=t=>{const p=Math.min(1,(t-t0)/900), e=1-Math.pow(1-p,3);
+    hn.textContent=fmt(last.close*e,2); if(p<1) requestAnimationFrame(tick);};
+  requestAnimationFrame(tick);
   new Chart(document.getElementById("spark"),{type:"line",
     data:{labels:days.map(d=>d.date.slice(5)),datasets:[{data:days.map(d=>d.close),
       borderColor:"#2563eb",backgroundColor:"rgba(37,99,235,.12)",fill:true,pointRadius:0,borderWidth:2,tension:.25}]},
@@ -392,7 +423,7 @@ function renderTiers(){
     return `<div class="strat" style="--c:${s.color}">
       <h3>${s.name}</h3>
       <div class="stance">${s.stance}</div>
-      <div class="alloc"><i style="width:${s.alloc}%"></i></div>
+      <div class="alloc"><i data-w="${s.alloc}" style="width:0%"></i></div>
       <div class="alloc-label">建議配置 ${s.alloc}%${s.alloc===0?"（保留現金）":""}</div>
       <div class="cond"><div><b>進場條件</b>${s.entry}</div><div><b>失效訊號</b>${s.invalid}</div></div>
       ${stocks.map(t=>`<div class="stock">
@@ -402,6 +433,8 @@ function renderTiers(){
         <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}
     </div>`;
   }).join("")+`<div class="hint">現金保留 20%，等指數站回月線＋外資連買確認後，再往核心進攻移動。</div>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>
+    document.querySelectorAll(".alloc i").forEach(i=>i.style.width=i.dataset.w+"%")));
 }
 async function loadIntra(){
   try{
