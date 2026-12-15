@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>台股每日追蹤</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="台股追蹤">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
 :root{--bg:#f7f8fa;--card:#fff;--text:#1a2233;--muted:#7a8699;--line:#e6eaf0;
@@ -61,7 +68,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <div class="wrap">
 <header>
 <h1>台股每日追蹤</h1>
-<div class="sub">2026 年 10 月高點以來逐日紀錄</div>
+<div class="sub">2026 年 10 月高點以來逐日紀錄</div><button id="install" style="display:none;margin-left:auto">安裝 App</button>
 </header>
 <nav id="nav">
 <a href="#home" data-p="home">主頁</a>
@@ -266,6 +273,10 @@ document.getElementById("q").oninput=renderDays;
 document.getElementById("signal").onchange=renderDays;
 document.querySelectorAll("#days th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortAsc=sortK===k?!sortAsc:true;sortK=k;renderDays();});
 route(); load(); setInterval(loadIntra,60000);
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+let deferredPrompt=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;
+  const b=document.getElementById("install");b.style.display="";b.onclick=async()=>{b.style.display="none";deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;};});
 
 </script>
 </body>
