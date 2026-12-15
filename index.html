@@ -231,6 +231,26 @@ button.active{background:#0891b2;box-shadow:none}
 .eyebrow{color:#38bdf8}
 .stat .k{color:#7dd3fc;font-size:12.5px}
 .block h3{font-size:17px}
+
+/* 形狀變化：切角、斜邊、六角、圓形 */
+.hero{border-radius:0;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,28px 100%,0 calc(100% - 28px))}
+.panel,.strat{border-radius:0;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px))}
+.stat{border-radius:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+.menu a{border-radius:0;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
+.news-item,.tier-chip{border-radius:0;border-left:4px solid #0891b2;
+ clip-path:polygon(0 0,100% 0,100% 100%,14px 100%,0 calc(100% - 14px))}
+button{border-radius:0;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.badge{border-radius:0;clip-path:polygon(6px 0,calc(100% - 6px) 0,100% 50%,calc(100% - 6px) 100%,6px 100%,0 50%);padding:4px 14px}
+input,select{border-radius:0}
+.tablewrap{border-radius:0;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.sheet{border-radius:0;clip-path:polygon(0 22px,22px 0,100% 0,100% 100%,0 100%)}
+.page-head{border-left:none;padding-left:0}
+.page-head h2{display:inline-block;background:#0d2f4d;padding:8px 26px 8px 14px;
+ clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+.block h3{display:inline-flex;background:#0d2f4d;padding:6px 22px 6px 12px;
+ clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.alloc,.sector-bar{border-radius:0}
+.alloc i,.sector-bar i{border-radius:0}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
