@@ -569,7 +569,7 @@ function renderHome(){
       </div>
     </div>`;
   const news=((DATA.news||{}).items||[]).slice(0,3);
-  document.getElementById("home-news").innerHTML=news.map(i=>
+  const _hn=document.getElementById("home-news"); if(_hn) _hn.innerHTML=news.map(i=>
     `<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
      <div class="news-meta"><span>${i.source}</span><span>${i.time}</span><span class="badge b2">${i.category}</span></div></div>`).join("");
 }
