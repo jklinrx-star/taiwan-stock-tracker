@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""每日可靠新聞整理：抓經濟日報 RSS 與 Google News（限定中央社、工商時報來源），
+依關鍵字分類、去重，寫入 data/news.json。只保留標題、來源、連結、時間，不轉載內文。"""
+import json, re, urllib.request, xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import quote
+
+TPE = timezone(timedelta(hours=8))
+FEEDS = [
+    ("經濟日報", "https://money.udn.com/rssfeed/news/1001/5590"),
+    ("中央社", "https://news.google.com/rss/search?q=" + quote("台股 OR 台積電 OR 加權指數 site:cna.com.tw") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
+    ("工商時報", "https://news.google.com/rss/search?q=" + quote("台股 OR 台積電 OR 加權指數 site:ctee.com.tw") + "&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"),
+]
+KEYWORDS = ["台股", "加權", "台積電", "外資", "投信", "法人", "半導體", "AI", "輝達", "Fed", "聯準會",
+            "央行", "升息", "降息", "鴻海", "世芯", "中華電", "櫃買", "融資", "國安基金", "台指期"]
+CATEGORIES = [
+    ("國際/總經", ["Fed", "聯準會", "升息", "降息", "CPI", "通膨", "美股", "費半", "日銀", "日本央行"]),
+    ("半導體/AI", ["台積電", "半導體", "AI", "輝達", "世芯", "鴻海", "晶片", "CoWoS", "伺服器"]),
+    ("法人/籌碼", ["外資", "投信", "法人", "融資", "台指期", "國安基金", "限空"]),
+    ("金融/政策", ["央行", "金控", "銀行", "保險", "金管會"]),
+]
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read()
+
+def clean(text):
+    return re.sub(r"<[^>]+>", "", text or "").strip()
+
+def categorize(title):
+    for name, kws in CATEGORIES:
+        if any(k in title for k in kws):
+            return name
+    return "大盤/產業"
+
+def collect():
+    items, seen = [], set()
+    for source, url in FEEDS:
+        try:
+            root = ET.fromstring(fetch(url))
+        except Exception as e:
+            print("feed failed", source, e)
+            continue
+        for item in root.iter("item"):
+            title = clean(item.findtext("title"))
+            link = clean(item.findtext("link"))
+            # Google News 標題尾端帶來源名，去掉
+            title = re.sub(r"\s*-\s*(中央社|工商時報|經濟日報).*$", "", title)
+            if not title or title in seen:
+                continue
+            if not any(k in title for k in KEYWORDS):
+                continue
+            seen.add(title)
+            try:
+                dt = parsedate_to_datetime(item.findtext("pubDate")).astimezone(TPE)
+                when = dt.strftime("%m/%d %H:%M")
+                ts = dt.timestamp()
+            except Exception:
+                when, ts = "", 0
+            items.append({"title": title, "source": source, "link": link,
+                          "time": when, "ts": ts, "category": categorize(title)})
+    items.sort(key=lambda x: -x["ts"])
+    for it in items:
+        it.pop("ts", None)
+    return items[:40]
+
+def main():
+    news = collect()
+    out = {"updated": datetime.now(TPE).strftime("%Y-%m-%d %H:%M"), "items": news}
+    Path("data/news.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    print("news", len(news))
+
+if __name__ == "__main__":
+    main()

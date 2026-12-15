@@ -75,6 +75,11 @@ def main():
         "close_pos": round((close - l) / (h - l), 3) if h > l else 0.5,
         "vol_ratio": round(vol_ratio, 3), "foreign_streak": streak,
         "hidden": ("；".join(notes[:2]) if notes else "無明顯隱藏訊號，依當日事件解讀") + "（推測）"})
+    try:
+        from news import collect
+        data["news"] = {"updated": now.strftime("%Y-%m-%d %H:%M"), "items": collect()}
+    except Exception as e:
+        print("news failed", e)
     data["updated"] = today
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     print("已新增", today, close)

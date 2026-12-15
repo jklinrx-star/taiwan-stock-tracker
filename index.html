@@ -49,6 +49,10 @@ td.hid{color:#475569}
 .alert{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 16px;margin-top:10px;font-size:14px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 canvas{max-height:420px}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.news-item a{color:var(--text);text-decoration:none;font-size:15.5px;font-weight:600;line-height:1.5}
+.news-item a:hover{color:var(--accent)}
+.news-meta{color:var(--muted);font-size:12.5px;margin-top:6px;display:flex;gap:10px;flex-wrap:wrap}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -65,6 +69,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <a href="#chart" data-p="chart">走勢圖</a>
 <a href="#days" data-p="days">每日資料</a>
 <a href="#tiers" data-p="tiers">梯級清單</a>
+<a href="#news" data-p="news">每日新聞</a>
 </nav>
 
 <section class="page" id="page-home">
@@ -73,6 +78,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <a href="#intraday"><div class="t">盤中追蹤 <span class="arrow">→</span></div><div class="d">交易日 09:00–13:30 每 15 分鐘更新加權與第一梯隊個股，異常提醒</div></a>
 <a href="#chart"><div class="t">走勢圖 <span class="arrow">→</span></div><div class="d">加權指數收盤與 20 日均線，10 月高點以來的完整走勢</div></a>
 <a href="#days"><div class="t">每日資料 <span class="arrow">→</span></div><div class="d">逐日指數、法人、當日事件與隱藏訊號，可依月份、關鍵字篩選</div></a>
+<a href="#news"><div class="t">每日新聞 <span class="arrow">→</span></div><div class="d">中央社、經濟日報、工商時報可靠來源，每日自動整理分類</div></a>
 <a href="#tiers"><div class="t">梯級清單 <span class="arrow">→</span></div><div class="d">中長線基本面型與短線強勢型，分第一至第三梯隊</div></a>
 </div>
 </section>
@@ -86,7 +92,13 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 
 <section class="page" id="page-chart">
 <h2>加權指數走勢</h2>
-<div class="hint">收盤價與 20 日均線（月線）。紅漲綠跌為台股慣例。</div>
+<div class="hint">紅漲綠跌為台股慣例。切換不同角度看這波跌勢。</div>
+<div class="controls">
+<button data-chart="price" class="active">走勢與月線</button>
+<button data-chart="inst">法人累計買賣超</button>
+<button data-chart="daily">每日漲跌幅</button>
+<button data-chart="vol">量價關係</button>
+</div>
 <div class="panel"><canvas id="chart"></canvas></div>
 </section>
 
@@ -121,6 +133,20 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <div class="tablewrap"><table id="tiers"><thead><tr><th>類型</th><th>梯級</th><th>代號</th><th>名稱</th><th>12/15收盤</th><th>單日漲跌</th><th>狀態</th><th>理由/主要風險</th></tr></thead><tbody></tbody></table></div>
 </section>
 
+<section class="page" id="page-news">
+<h2>每日新聞整理</h2>
+<div class="hint" id="news-updated">讀取中…</div>
+<div class="controls" id="news-cats">
+<button data-cat="all" class="active">全部</button>
+<button data-cat="大盤/產業">大盤/產業</button>
+<button data-cat="半導體/AI">半導體/AI</button>
+<button data-cat="法人/籌碼">法人/籌碼</button>
+<button data-cat="國際/總經">國際/總經</button>
+<button data-cat="金融/政策">金融/政策</button>
+</div>
+<div id="news-list"></div>
+</section>
+
 <footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
 </div>
 <script>
@@ -129,7 +155,7 @@ const cls=n=>n>0?"up":n<0?"down":"";
 let DATA=null, month="all", sortK="date", sortAsc=true, tierType="all", chartMade=false;
 function route(){
   const p=(location.hash||"#home").slice(1);
-  const page=["home","intraday","chart","days","tiers"].includes(p)?p:"home";
+  const page=["home","intraday","chart","days","tiers","news"].includes(p)?p:"home";
   document.querySelectorAll(".page").forEach(s=>s.classList.toggle("show",s.id==="page-"+page));
   document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active",a.dataset.p===page));
   if(page==="chart"&&DATA&&!chartMade) makeChart();
@@ -148,23 +174,64 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderDays(); renderTiers(); loadIntra(); route();
+  renderDays(); renderTiers(); renderNews(); loadIntra(); route();
 }
+let chartObj=null, chartKind="price";
 function makeChart(){
   chartMade=true;
-  const days=DATA.days;
-  const ma=days.map((d,i)=>i<19?null:days.slice(i-19,i+1).reduce((s,x)=>s+x.close,0)/20);
+  const days=DATA.days, labels=days.map(d=>d.date.slice(5));
   const ctx=document.getElementById("chart").getContext("2d");
-  const grad=ctx.createLinearGradient(0,0,0,400);
-  grad.addColorStop(0,"rgba(37,99,235,.18)");grad.addColorStop(1,"rgba(37,99,235,0)");
-  new Chart(ctx,{type:"line",data:{labels:days.map(d=>d.date.slice(5)),datasets:[
-    {label:"加權收盤",data:days.map(d=>d.close),borderColor:"#2563eb",backgroundColor:grad,fill:true,pointRadius:0,pointHoverRadius:4,borderWidth:2,tension:.25},
-    {label:"20日均線",data:ma,borderColor:"#d97706",pointRadius:0,borderWidth:1.5,tension:.25}]},
-    options:{responsive:true,interaction:{mode:"index",intersect:false},
-      scales:{x:{ticks:{color:"#7a8699",maxTicksLimit:10},grid:{display:false}},
-              y:{ticks:{color:"#7a8699"},grid:{color:"#eef2f7"}}},
-      plugins:{legend:{labels:{color:"#475569"}}}}});
+  if(chartObj) chartObj.destroy();
+  const base={responsive:true,interaction:{mode:"index",intersect:false},
+    scales:{x:{ticks:{color:"#7a8699",maxTicksLimit:10},grid:{display:false}},
+            y:{ticks:{color:"#7a8699"},grid:{color:"#eef2f7"}}},
+    plugins:{legend:{labels:{color:"#475569"}}}};
+  if(chartKind==="price"){
+    const ma=days.map((d,i)=>i<19?null:days.slice(i-19,i+1).reduce((s,x)=>s+x.close,0)/20);
+    const grad=ctx.createLinearGradient(0,0,0,400);
+    grad.addColorStop(0,"rgba(37,99,235,.18)");grad.addColorStop(1,"rgba(37,99,235,0)");
+    chartObj=new Chart(ctx,{type:"line",data:{labels,datasets:[
+      {label:"加權收盤",data:days.map(d=>d.close),borderColor:"#2563eb",backgroundColor:grad,fill:true,pointRadius:0,pointHoverRadius:4,borderWidth:2,tension:.25},
+      {label:"20日均線",data:ma,borderColor:"#d97706",pointRadius:0,borderWidth:1.5,tension:.25}]},options:base});
+  }else if(chartKind==="inst"){
+    const cum=k=>{let s=0;return days.map(d=>s+=d[k]);};
+    chartObj=new Chart(ctx,{type:"line",data:{labels,datasets:[
+      {label:"外資累計(億)",data:cum("foreign"),borderColor:"#e11d48",pointRadius:0,borderWidth:2,tension:.25},
+      {label:"投信累計(億)",data:cum("trust"),borderColor:"#059669",pointRadius:0,borderWidth:2,tension:.25},
+      {label:"三大法人累計(億)",data:cum("total"),borderColor:"#7a8699",pointRadius:0,borderWidth:1.5,tension:.25}]},options:base});
+  }else if(chartKind==="daily"){
+    chartObj=new Chart(ctx,{type:"bar",data:{labels,datasets:[
+      {label:"每日漲跌幅(%)",data:days.map(d=>d.pct),
+       backgroundColor:days.map(d=>d.pct>=0?"rgba(225,29,72,.75)":"rgba(5,150,105,.75)")}]},options:base});
+  }else{
+    const opt=JSON.parse(JSON.stringify(base));
+    opt.scales.y1={position:"right",ticks:{color:"#7a8699"},grid:{display:false}};
+    chartObj=new Chart(ctx,{data:{labels,datasets:[
+      {type:"bar",label:"成交值(億)",data:days.map(d=>d.turnover),backgroundColor:"rgba(148,163,184,.45)",yAxisID:"y1"},
+      {type:"line",label:"加權收盤",data:days.map(d=>d.close),borderColor:"#2563eb",pointRadius:0,borderWidth:2,tension:.25,yAxisID:"y"}]},options:opt});
+  }
 }
+document.querySelectorAll("[data-chart]").forEach(b=>b.onclick=()=>{
+  chartKind=b.dataset.chart;
+  document.querySelectorAll("[data-chart]").forEach(x=>x.classList.toggle("active",x===b));
+  if(DATA) makeChart();
+});
+let newsCat="all";
+function renderNews(){
+  const news=(DATA&&DATA.news)||{items:[]};
+  document.getElementById("news-updated").textContent=
+    "來源：中央社、經濟日報、工商時報 · 每日盤後自動整理"+(news.updated?" · 最後更新 "+news.updated:"");
+  const items=news.items.filter(i=>newsCat==="all"||i.category===newsCat);
+  document.getElementById("news-list").innerHTML=items.length?items.map(i=>
+    `<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
+     <div class="news-meta"><span>${i.source}</span><span>${i.time}</span><span class="badge b2">${i.category}</span></div></div>`).join("")
+    :'<div class="hint">這個分類目前沒有新聞。</div>';
+}
+document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{
+  newsCat=b.dataset.cat;
+  document.querySelectorAll("[data-cat]").forEach(x=>x.classList.toggle("active",x===b));
+  renderNews();
+});
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
   let rows=DATA.days.filter(d=>(month==="all"||d.date.startsWith(month))&&(!q||(d.event+d.hidden).includes(q))&&(!sig||d.hidden.includes(sig)));
@@ -199,6 +266,7 @@ document.getElementById("q").oninput=renderDays;
 document.getElementById("signal").onchange=renderDays;
 document.querySelectorAll("#days th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortAsc=sortK===k?!sortAsc:true;sortK=k;renderDays();});
 route(); load(); setInterval(loadIntra,60000);
+
 </script>
 </body>
 </html>
