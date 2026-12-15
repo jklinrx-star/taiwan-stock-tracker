@@ -94,7 +94,7 @@ td.hid{color:#475569}
 @keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
 .page.show{animation:rise .35s ease both}
 .hero{animation:pop .45s ease both}
-.stat,.menu a,.strat,.news-item,.tier-chip,.panel,.tablewrap{animation:rise .45s ease both}
+
 .stats .stat:nth-child(2){animation-delay:.05s}.stats .stat:nth-child(3){animation-delay:.1s}
 .stats .stat:nth-child(4){animation-delay:.15s}.stats .stat:nth-child(5){animation-delay:.2s}
 .stats .stat:nth-child(6){animation-delay:.25s}
@@ -111,8 +111,11 @@ nav a{transition:color .2s,border-color .2s}
 .stat:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.08)}
 .stock{transition:background .15s}.stock:hover{background:#f7faff}
 tbody tr{transition:background .15s}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s ease}
+
+/* 滾動進場 */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
 .reveal.in{opacity:1;transform:none}
+html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
@@ -250,7 +253,7 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderHome(); renderDays(); renderTiers(); renderNews(); loadIntra(); route();
+  renderHome(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
 }
 let chartObj=null, chartKind="price";
 function makeChart(){
@@ -445,9 +448,23 @@ async function loadIntra(){
   }catch(e){document.getElementById("intra-updated").textContent="盤中資料讀取失敗";}
 }
 document.querySelectorAll("[data-month]").forEach(b=>b.onclick=()=>{month=b.dataset.month;document.querySelectorAll("[data-month]").forEach(x=>x.classList.toggle("active",x===b));renderDays();});
-document.getElementById("q").oninput=renderDays;
+document.getElementById("q").oninput=()=>{renderDays();setupReveal();};
 document.getElementById("signal").onchange=renderDays;
 document.querySelectorAll("#days th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortAsc=sortK===k?!sortAsc:true;sortK=k;renderDays();});
+
+const revealIO=new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){
+      e.target.style.transitionDelay=Math.min(i*70,280)+"ms";
+      e.target.classList.add("in");
+      revealIO.unobserve(e.target);
+    }
+  });
+},{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+function setupReveal(){
+  document.querySelectorAll(".stat,.menu a,.strat,.news-item,.tier-chip,.panel,.tablewrap,.block,.hero,.cond div")
+    .forEach(el=>{ if(!el.classList.contains("in")){ el.classList.add("reveal"); revealIO.observe(el);} });
+}
 route(); load(); setInterval(loadIntra,60000);
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 let deferredPrompt=null;
