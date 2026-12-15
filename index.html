@@ -216,6 +216,21 @@ nav a{font-size:14px;letter-spacing:.06em;padding:10px 4px}
 ::-webkit-scrollbar-track{background:transparent}
 body.light .aurora{display:none}
 body.light .panel,body.light .strat,body.light .stat,body.light .news-item,body.light .menu a{background:#fff;border:1px solid #e2e8f0}
+
+/* 無漸層、資訊辨識優先 */
+.aurora{display:none}
+body{background:#070d1a}
+h1{background:none;color:#e6f0ff;-webkit-text-fill-color:#e6f0ff}
+.hero{background:#0b2a4a;box-shadow:none}
+.hero::after{display:none}
+.panel,.strat,.stat,.news-item,.tier-chip,.menu a,.tablewrap{
+ background:#0d1628;border:1px solid #1e3a5f;backdrop-filter:none;box-shadow:none}
+button.active{background:#0891b2;box-shadow:none}
+.alloc i{background:var(--c);box-shadow:none}
+::-webkit-scrollbar-thumb{background:#1e3a5f}
+.eyebrow{color:#38bdf8}
+.stat .k{color:#7dd3fc;font-size:12.5px}
+.block h3{font-size:17px}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -241,18 +256,12 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <section class="page" id="page-home">
 <div class="hero" id="hero"></div>
 <div class="stats" id="cards"></div>
-<div class="block">
-<h3><span class="dot" style="background:#2563eb"></span>走勢一覽</h3>
-<div class="panel"><canvas id="spark" class="mini"></canvas></div>
-</div>
+
 <div class="block">
 <h3><span class="dot" style="background:#d97706"></span>第一梯隊（優先看）</h3>
 <div id="home-tiers"></div>
 </div>
-<div class="block">
-<h3><span class="dot" style="background:#7c3aed"></span>最新新聞</h3>
-<div id="home-news"></div>
-</div>
+
 <div class="block">
 <h3><span class="dot" style="background:#e11d48"></span>市場溫度與關鍵價位</h3>
 <div id="home-temp"></div>
@@ -261,14 +270,8 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <h3><span class="dot" style="background:#7c3aed"></span>明日關卡</h3>
 <div class="panel" id="home-events"></div>
 </div>
-<div class="block">
-<h3><span class="dot" style="background:#0ea5e9"></span>美股與 ADR</h3>
-<div class="us-grid" id="home-us"></div>
-</div>
-<div class="block">
-<h3><span class="dot" style="background:#059669"></span>類股強弱（最近交易日）</h3>
-<div class="panel" id="home-sectors"></div>
-</div>
+
+
 <div class="menu">
 <a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 15 分鐘更新，異常提醒</div></a>
 <a href="#chart" class="cat-chart"><div class="t">走勢圖 →</div><div class="d">走勢、法人累計、每日漲跌、量價四種視角</div></a>
@@ -481,7 +484,7 @@ function renderHome(){
   const tick=t=>{const p=Math.min(1,(t-t0)/900), e=1-Math.pow(1-p,3);
     hn.textContent=fmt(last.close*e,2); if(p<1) requestAnimationFrame(tick);};
   requestAnimationFrame(tick);
-  new Chart(document.getElementById("spark"),{type:"line",
+  document.getElementById("spark")&&new Chart(document.getElementById("spark"),{type:"line",
     data:{labels:days.map(d=>d.date.slice(5)),datasets:[{data:days.map(d=>d.close),
       borderColor:"#22d3ee",backgroundColor:"rgba(34,211,238,.14)",fill:true,pointRadius:0,borderWidth:2,tension:.25}]},
     options:{responsive:true,plugins:{legend:{display:false},tooltip:{enabled:true}},
