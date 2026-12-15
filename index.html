@@ -262,6 +262,11 @@ h1{font-family:"Orbitron","Noto Sans TC",sans-serif;font-weight:900;letter-spaci
 header{text-align:center}
 header .sub{text-align:center}
 h1{font-size:clamp(34px,10vw,52px);text-align:center;margin:10px 0 4px}
+
+header{position:relative}
+.head-icons{position:absolute;right:0;top:14px;display:flex;gap:8px}
+.icon-btn{width:42px;height:42px;display:flex;align-items:center;justify-content:center;padding:0;color:#7dd3fc}
+.icon-btn:active{transform:rotate(180deg)}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -272,7 +277,12 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <div class="wrap">
 <header>
 <h1>台股每日追蹤</h1>
-<span style="margin-left:auto;display:flex;gap:8px"><button onclick="location.reload()">重新整理</button><button id="dark-toggle">深色</button></span><button id="install" style="display:none;margin-left:auto">安裝 App</button>
+<span class="head-icons">
+<button class="icon-btn" onclick="location.reload()" aria-label="重新整理" title="重新整理">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg></button>
+<button class="icon-btn" id="dark-toggle" aria-label="深淺色模式" title="深淺色模式">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/></svg></button>
+</span><button id="install" style="display:none;margin-left:auto">安裝 App</button>
 </header>
 <nav id="nav">
 <a href="#home" data-p="home">主頁</a>
@@ -629,9 +639,9 @@ document.getElementById("notify-btn").onclick=async()=>{
   alert(p==="granted"?"通知已開啟，盤中異常會提醒你":"通知未開啟，可到瀏覽器設定允許");};
 const darkBtn=document.getElementById("dark-toggle");
 if(localStorage.getItem("light")==="1") document.body.classList.add("light");
-darkBtn.textContent=document.body.classList.contains("light")?"深色":"淺色";
+
 darkBtn.onclick=()=>{const on=document.body.classList.toggle("light");
-  localStorage.setItem("light",on?"1":"0"); darkBtn.textContent=on?"深色":"淺色";};
+  localStorage.setItem("light",on?"1":"0"); };
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
   let rows=DATA.days.filter(d=>(month==="all"||d.date.startsWith(month))&&(!q||(d.event+d.hidden).includes(q))&&(!sig||d.hidden.includes(sig)));
