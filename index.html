@@ -593,19 +593,39 @@ function renderExtras(){
 function openStock(code){
   const t=DATA.tiers.find(x=>x.code===code); if(!t) return;
   const perf=t.close_1214?(t.close_1215/t.close_1214*100-100):0;
+  const strat=STRATEGIES.find(s=>s.codes.includes(code));
+  const idx=DATA.days[DATA.days.length-1];
+  const rel=perf-idx.pct;
   document.getElementById("stock-sheet").innerHTML=`
-    <div style="display:flex;justify-content:space-between;align-items:start">
-      <div><h2 style="margin:0">${t.name}（${t.code}）</h2>
-      <div class="hint">${t.type} · ${t.tier} · ${t.status}</div></div>
+    <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
+      <div><div class="eyebrow">${t.type} · ${t.tier}</div>
+      <h2 style="margin:0;font-size:28px">${t.name}（${t.code}）</h2>
+      <div class="hint">${t.status}</div></div>
       <button onclick="document.getElementById('stock-modal').classList.remove('show')">關閉</button>
     </div>
-    <div class="stats">
-      <div class="stat"><div class="k">12/15 收盤</div><div class="v">${fmt(t.close_1215,2)}</div></div>
+    <div class="stats" style="margin-top:16px">
+      <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_1215,2)}</div><div class="hint">12/15</div></div>
       <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</div></div>
       <div class="stat"><div class="k">自 12/14 績效</div><div class="v ${cls(perf)}">${perf>0?"+":""}${perf.toFixed(2)}%</div></div>
+      <div class="stat"><div class="k">相對大盤</div><div class="v ${cls(rel)}">${rel>0?"+":""}${rel.toFixed(2)}%</div><div class="hint">大盤 ${idx.pct.toFixed(2)}%</div></div>
     </div>
-    <p style="line-height:1.8;font-size:15px">${t.reason}</p>
-    <p class="hint">點下方加入自選股，盤中異常會一併提醒。</p>
+    <div class="block"><h3>為什麼在這一梯隊</h3>
+      <div class="panel"><p style="line-height:1.85;font-size:15.5px;margin:0">${t.reason}</p></div></div>
+    ${strat?`<div class="block"><h3>所屬戰略</h3>
+      <div class="panel">
+        <p style="margin:0 0 8px;font-size:16px"><b style="color:${strat.color}">${strat.name}</b> · 建議配置 ${strat.alloc}%</p>
+        <p style="line-height:1.75;margin:0 0 12px">${strat.stance}</p>
+        <div class="cond" style="margin:0">
+          <div><b>進場條件</b>${strat.entry}</div>
+          <div><b>失效訊號</b>${strat.invalid}</div>
+        </div>
+      </div></div>`:""}
+    <div class="block"><h3>操作提醒</h3>
+      <div class="panel"><p style="line-height:1.8;margin:0">
+      ${t.tier.includes("一")?"第一梯隊：證據最完整，優先觀察；仍須分批，不追高。":
+        t.tier.includes("二")?"第二梯隊：有一個明顯缺點，等缺點改善或價格回檔再考慮。":
+        "第三梯隊：只觀察不追，等訊號確認或估值修正。"}
+      <br><span class="hint">這是研究資訊，不是投資建議，買賣前請自行評估風險。</span></p></div></div>
     <button class="active" onclick="addWatch('${t.code}','${t.name}')">加入自選股</button>`;
   document.getElementById("stock-modal").classList.add("show");
 }
