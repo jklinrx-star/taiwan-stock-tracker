@@ -300,6 +300,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <a href="#tiers" data-p="tiers">梯級清單</a>
 <a href="#news" data-p="news">每日新聞</a>
 <a href="#watch" data-p="watch">自選股</a>
+<a href="#report" data-p="report">每日報告</a>
 </nav>
 
 <section class="page" id="page-home">
@@ -412,6 +413,12 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <div id="watch-list"></div>
 </section>
 
+<section class="page" id="page-report">
+<div class="page-head" style="--c:#38bdf8"><h2>每日報告與復盤</h2></div>
+<div class="hint">每天盤後自動更新：結論、每日復盤、明日關卡。完整標的與梯級在梯級清單頁。</div>
+<div id="report-list"></div>
+</section>
+
 <div class="modal" id="stock-modal"><div class="sheet" id="stock-sheet"></div></div>
 
 <footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
@@ -422,7 +429,7 @@ const cls=n=>n>0?"up":n<0?"down":"";
 let DATA=null, month="all", sortK="date", sortAsc=true, tierType="all", chartMade=false;
 function route(){
   const p=(location.hash||"#home").slice(1);
-  const page=["home","intraday","chart","days","tiers","news","watch"].includes(p)?p:"home";
+  const page=["home","intraday","chart","days","tiers","news","watch","report"].includes(p)?p:"home";
   document.querySelectorAll(".page").forEach(s=>s.classList.toggle("show",s.id==="page-"+page));
   document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active",a.dataset.p===page));
   if(page==="chart"&&DATA&&!chartMade) makeChart();
@@ -441,7 +448,7 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderHome(); renderExtras(); renderWatch(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
+  renderHome(); renderExtras(); renderReports(); renderWatch(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
 }
 let chartObj=null, chartKind="price";
 function makeChart(){
@@ -671,6 +678,17 @@ if(localStorage.getItem("light")==="1") document.body.classList.add("light");
 
 darkBtn.onclick=()=>{const on=document.body.classList.toggle("light");
   localStorage.setItem("light",on?"1":"0"); };
+
+function renderReports(){
+  const list=DATA.reports||[];
+  document.getElementById("report-list").innerHTML=list.slice().reverse().map(r=>`
+    <div class="strat" style="--c:#38bdf8">
+      <h3>${r.date} 盤後報告</h3>
+      <div class="block"><h3>結論</h3><p style="line-height:1.85">${r.conclusion}</p></div>
+      <div class="block"><h3>每日復盤</h3><p style="line-height:1.85">${r.review}</p></div>
+      <div class="block"><h3>明日關卡</h3><p style="line-height:1.85">${r.tomorrow}</p></div>
+    </div>`).join("")||'<div class="hint">尚無報告</div>';
+}
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
   let rows=DATA.days.filter(d=>(month==="all"||d.date.startsWith(month))&&(!q||(d.event+d.hidden).includes(q))&&(!sig||d.hidden.includes(sig)));
