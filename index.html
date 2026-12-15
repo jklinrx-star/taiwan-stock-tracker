@@ -468,8 +468,12 @@ function openStock(code){
     <button class="active" onclick="addWatch('${t.code}','${t.name}')">加入自選股</button>`;
   document.getElementById("stock-modal").classList.add("show");
 }
-document.getElementById("stock-modal").addEventListener("click",e=>{
-  if(e.target.id==="stock-modal") e.target.classList.remove("show");});
+document.body.appendChild(document.getElementById("stock-modal"));
+document.addEventListener("click",e=>{
+  const row=e.target.closest(".stock[data-code]");
+  if(row) openStock(row.dataset.code);
+  if(e.target.id==="stock-modal") e.target.classList.remove("show");
+});
 function getWatch(){try{return JSON.parse(localStorage.getItem("watchlist")||"[]")}catch(e){return[]}}
 function addWatch(code,name){
   const w=getWatch(); if(!w.some(x=>x.code===code)) w.push({code,name:name||code});
@@ -547,7 +551,7 @@ function renderTiers(){
       <div class="alloc"><i data-w="${s.alloc}" style="width:0%"></i></div>
       <div class="alloc-label">建議配置 ${s.alloc}%${s.alloc===0?"（保留現金）":""}</div>
       <div class="cond"><div><b>進場條件</b>${s.entry}</div><div><b>失效訊號</b>${s.invalid}</div></div>
-      ${stocks.map(t=>`<div class="stock" onclick="openStock('${t.code}')">
+      ${stocks.map(t=>`<div class="stock" data-code="${t.code}">
         <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
         <span>${fmt(t.close_1215,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span>
