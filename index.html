@@ -60,6 +60,20 @@ canvas{max-height:420px}
 .news-item a{color:var(--text);text-decoration:none;font-size:15.5px;font-weight:600;line-height:1.5}
 .news-item a:hover{color:var(--accent)}
 .news-meta{color:var(--muted);font-size:12.5px;margin-top:6px;display:flex;gap:10px;flex-wrap:wrap}
+.hero{background:linear-gradient(135deg,#1d4ed8,#2563eb 55%,#0ea5e9);color:#fff;border-radius:20px;padding:24px;margin-bottom:16px}
+.hero .k{opacity:.85;font-size:13.5px}.hero .big{font-size:clamp(36px,9vw,54px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.hero .row{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:15px}
+.hero .pill{background:rgba(255,255,255,.18);border-radius:999px;padding:5px 14px;font-weight:700}
+.block{margin-bottom:22px}
+.block h3{font-size:16px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.cat-intra{--c:#e11d48}.cat-chart{--c:#2563eb}.cat-days{--c:#059669}.cat-tiers{--c:#d97706}.cat-news{--c:#7c3aed}
+.menu a{border-top:4px solid var(--c,#2563eb)}
+.menu .t{color:var(--c,#2563eb)}
+.page-head{border-left:5px solid var(--c,#2563eb);padding-left:14px;margin-bottom:18px}
+.page-head h2{font-size:24px}
+.mini{width:100%;height:90px}
+.tier-chip{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px;font-size:15px}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -80,25 +94,38 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 </nav>
 
 <section class="page" id="page-home">
+<div class="hero" id="hero"></div>
 <div class="stats" id="cards"></div>
+<div class="block">
+<h3><span class="dot" style="background:#2563eb"></span>走勢一覽</h3>
+<div class="panel"><canvas id="spark" class="mini"></canvas></div>
+</div>
+<div class="block">
+<h3><span class="dot" style="background:#d97706"></span>第一梯隊（優先看）</h3>
+<div id="home-tiers"></div>
+</div>
+<div class="block">
+<h3><span class="dot" style="background:#7c3aed"></span>最新新聞</h3>
+<div id="home-news"></div>
+</div>
 <div class="menu">
-<a href="#intraday"><div class="t">盤中追蹤 <span class="arrow">→</span></div><div class="d">交易日 09:00–13:30 每 15 分鐘更新加權與第一梯隊個股，異常提醒</div></a>
-<a href="#chart"><div class="t">走勢圖 <span class="arrow">→</span></div><div class="d">加權指數收盤與 20 日均線，10 月高點以來的完整走勢</div></a>
-<a href="#days"><div class="t">每日資料 <span class="arrow">→</span></div><div class="d">逐日指數、法人、當日事件與隱藏訊號，可依月份、關鍵字篩選</div></a>
-<a href="#news"><div class="t">每日新聞 <span class="arrow">→</span></div><div class="d">中央社、經濟日報、工商時報可靠來源，每日自動整理分類</div></a>
-<a href="#tiers"><div class="t">梯級清單 <span class="arrow">→</span></div><div class="d">中長線基本面型與短線強勢型，分第一至第三梯隊</div></a>
+<a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 15 分鐘更新，異常提醒</div></a>
+<a href="#chart" class="cat-chart"><div class="t">走勢圖 →</div><div class="d">走勢、法人累計、每日漲跌、量價四種視角</div></a>
+<a href="#days" class="cat-days"><div class="t">每日資料 →</div><div class="d">逐日指數、法人、事件與隱藏訊號</div></a>
+<a href="#tiers" class="cat-tiers"><div class="t">梯級清單 →</div><div class="d">中長線與短線，分第一至第三梯隊</div></a>
+<a href="#news" class="cat-news"><div class="t">每日新聞 →</div><div class="d">中央社、經濟日報、工商時報自動整理</div></a>
 </div>
 </section>
 
 <section class="page" id="page-intraday">
-<h2>盤中即時追蹤</h2>
+<div class="page-head cat-intra"><h2>盤中即時追蹤</h2></div>
 <div class="hint" id="intra-updated">讀取中…</div>
 <div class="tablewrap"><table id="intra"><thead><tr><th>標的</th><th>價格</th><th>漲跌幅</th><th>時間</th></tr></thead><tbody></tbody></table></div>
 <div id="alerts"></div>
 </section>
 
 <section class="page" id="page-chart">
-<h2>加權指數走勢</h2>
+<div class="page-head cat-chart"><h2>加權指數走勢</h2></div>
 <div class="hint">紅漲綠跌為台股慣例。切換不同角度看這波跌勢。</div>
 <div class="controls">
 <button data-chart="price" class="active">走勢與月線</button>
@@ -110,7 +137,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 </section>
 
 <section class="page" id="page-days">
-<h2>每日資料</h2>
+<div class="page-head cat-days"><h2>每日資料</h2></div>
 <div class="hint">依月份切換、搜尋事件關鍵字、篩選隱藏訊號；點欄位標題可排序。</div>
 <div class="controls">
 <button data-month="all" class="active">全部</button>
@@ -130,7 +157,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 </section>
 
 <section class="page" id="page-tiers">
-<h2>梯級清單</h2>
+<div class="page-head cat-tiers"><h2>梯級清單</h2></div>
 <div class="hint">第一梯隊證據最完整、優先看；第二梯隊有一個明顯缺點；第三梯隊估值太貴或訊號未確認，只觀察、不追。</div>
 <div class="controls">
 <button data-type="all" class="active">全部</button>
@@ -141,7 +168,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 </section>
 
 <section class="page" id="page-news">
-<h2>每日新聞整理</h2>
+<div class="page-head cat-news"><h2>每日新聞整理</h2></div>
 <div class="hint" id="news-updated">讀取中…</div>
 <div class="controls" id="news-cats">
 <button data-cat="all" class="active">全部</button>
@@ -181,7 +208,7 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderDays(); renderTiers(); renderNews(); loadIntra(); route();
+  renderHome(); renderDays(); renderTiers(); renderNews(); loadIntra(); route();
 }
 let chartObj=null, chartKind="price";
 function makeChart(){
@@ -239,6 +266,33 @@ document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{
   document.querySelectorAll("[data-cat]").forEach(x=>x.classList.toggle("active",x===b));
   renderNews();
 });
+
+function renderHome(){
+  const days=DATA.days, last=days[days.length-1];
+  document.getElementById("hero").innerHTML=`
+    <div class="k">加權指數 · ${last.date}（${last.weekday}）收盤</div>
+    <div class="big">${fmt(last.close,2)}</div>
+    <div class="row">
+      <span class="pill">${last.pct>0?"▲":"▼"} ${Math.abs(last.pct).toFixed(2)}%</span>
+      <span>自高點 ${last.cum_pct.toFixed(2)}%</span>
+      <span>外資 ${fmt(last.foreign)} 億</span>
+      <span>投信 ${fmt(last.trust)} 億</span>
+    </div>
+    <div class="k" style="margin-top:12px">${last.event}</div>`;
+  new Chart(document.getElementById("spark"),{type:"line",
+    data:{labels:days.map(d=>d.date.slice(5)),datasets:[{data:days.map(d=>d.close),
+      borderColor:"#2563eb",backgroundColor:"rgba(37,99,235,.12)",fill:true,pointRadius:0,borderWidth:2,tension:.25}]},
+    options:{responsive:true,plugins:{legend:{display:false},tooltip:{enabled:true}},
+      scales:{x:{display:false},y:{display:false}}}});
+  const first=DATA.tiers.filter(t=>t.tier.includes("一"));
+  document.getElementById("home-tiers").innerHTML=first.map(t=>
+    `<div class="tier-chip"><span><b>${t.name}</b>（${t.code}）· ${t.type}</span>
+     <span>${fmt(t.close_1215,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span></div>`).join("");
+  const news=((DATA.news||{}).items||[]).slice(0,3);
+  document.getElementById("home-news").innerHTML=news.map(i=>
+    `<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
+     <div class="news-meta"><span>${i.source}</span><span>${i.time}</span><span class="badge b2">${i.category}</span></div></div>`).join("");
+}
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
   let rows=DATA.days.filter(d=>(month==="all"||d.date.startsWith(month))&&(!q||(d.event+d.hidden).includes(q))&&(!sig||d.hidden.includes(sig)));
