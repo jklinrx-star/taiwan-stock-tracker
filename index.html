@@ -274,6 +274,7 @@ header{position:relative}
 .sheet{background:#0a1428}
 #stock-sheet .stats{grid-template-columns:1fr 1fr}
 .modal{background:rgba(3,7,17,.88)}
+#stock-sheet .stats{grid-template-columns:repeat(2,1fr)!important}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -429,7 +430,7 @@ function route(){
 }
 window.addEventListener("hashchange",route);
 async function load(){
-  DATA=await (await fetch("data/data.json")).json();
+  DATA=await (await fetch("data/data.json?t="+Date.now(),{cache:"no-store"})).json();
   const days=DATA.days, last=days[days.length-1];
   const ma20=days.slice(-20).reduce((s,d)=>s+d.close,0)/20;
   const cards=[
