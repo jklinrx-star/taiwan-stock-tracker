@@ -187,11 +187,41 @@ h3 .dot{animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.8)}}
 .alloc i{background:linear-gradient(90deg,var(--c),#22d3ee);box-shadow:0 0 14px var(--c)}
 .sector-bar i{box-shadow:0 0 10px currentColor}
+
+/* 2026 任務控制風：極光、漸層髮絲邊框、眉標、光掃 */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:55vw;height:55vw;left:-15vw;top:-20vw;background:#0e7490}
+.aurora i:nth-child(2){width:45vw;height:45vw;right:-12vw;top:10vh;background:#6d28d9;animation-delay:-6s}
+.aurora i:nth-child(3){width:38vw;height:38vw;left:25vw;bottom:-18vw;background:#be185d;opacity:.32;animation-delay:-12s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(6vw,4vh) scale(1.15)}}
+.panel,.strat,.stat,.news-item,.tier-chip,.menu a{
+ border:1px solid transparent;
+ background:linear-gradient(rgba(13,22,42,.82),rgba(13,22,42,.82)) padding-box,
+ linear-gradient(135deg,rgba(103,232,249,.55),rgba(167,139,250,.25) 45%,rgba(244,114,182,.35)) border-box}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:#67e8f9;
+ font-family:ui-monospace,Menlo,monospace;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#22d3ee;box-shadow:0 0 10px #22d3ee}
+.stat .k,.hint,.news-meta{letter-spacing:.04em}
+.stat .v{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.5px}
+.panel,.strat,.menu a{overflow:hidden}
+.panel::after,.menu a::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;
+ background:linear-gradient(105deg,transparent,rgba(255,255,255,.09),transparent);
+ transform:skewX(-18deg);transition:left .7s ease;pointer-events:none}
+.panel:hover::after,.menu a:hover::after{left:130%}
+nav a{font-size:14px;letter-spacing:.06em;padding:10px 4px}
+.badge{font-family:ui-monospace,Menlo,monospace;letter-spacing:.05em}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:linear-gradient(#0891b2,#7c3aed);border-radius:99px}
+::-webkit-scrollbar-track{background:transparent}
+body.light .aurora{display:none}
+body.light .panel,body.light .strat,body.light .stat,body.light .news-item,body.light .menu a{background:#fff;border:1px solid #e2e8f0}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
 </head>
 <body>
+<div class="aurora"><i></i><i></i><i></i></div>
 <canvas id="bg-particles"></canvas>
 <div class="wrap">
 <header>
@@ -682,6 +712,10 @@ if(window.Chart){
     chart.ctx.shadowColor=ds.borderColor||"#22d3ee";},
     afterDatasetDraw(chart){chart.ctx.restore();}});
 }
+
+document.querySelectorAll(".block h3").forEach(el=>{
+  const eb=document.createElement("div"); eb.className="eyebrow";
+  eb.textContent="LIVE TELEMETRY"; el.parentNode.insertBefore(eb,el);});
 route(); load(); setInterval(loadIntra,60000);
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 let deferredPrompt=null;
