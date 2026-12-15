@@ -55,7 +55,7 @@ td.hid{color:#475569}
 .b1{background:#fef3c7;color:var(--gold)}.b2{background:#dbeafe;color:var(--accent)}.b3{background:#eef2f7;color:var(--muted)}
 .alert{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 16px;margin-top:10px;font-size:14px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-canvas{max-height:420px}
+canvas{width:100%!important;height:min(78vh,900px)!important}
 .news-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
 .news-item a{color:var(--text);text-decoration:none;font-size:15.5px;font-weight:600;line-height:1.5}
 .news-item a:hover{color:var(--accent)}
@@ -72,7 +72,7 @@ canvas{max-height:420px}
 .menu .t{color:var(--c,#2563eb)}
 .page-head{border-left:5px solid var(--c,#2563eb);padding-left:14px;margin-bottom:18px}
 .page-head h2{font-size:24px}
-.mini{width:100%;height:90px}
+.mini{width:100%;height:90px!important}
 .tier-chip{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px;font-size:15px}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
@@ -108,6 +108,10 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <h3><span class="dot" style="background:#7c3aed"></span>最新新聞</h3>
 <div id="home-news"></div>
 </div>
+<div class="block">
+<h3><span class="dot" style="background:#e11d48"></span>市場溫度與關鍵價位</h3>
+<div id="home-temp"></div>
+</div>
 <div class="menu">
 <a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 15 分鐘更新，異常提醒</div></a>
 <a href="#chart" class="cat-chart"><div class="t">走勢圖 →</div><div class="d">走勢、法人累計、每日漲跌、量價四種視角</div></a>
@@ -132,6 +136,9 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <button data-chart="inst">法人累計買賣超</button>
 <button data-chart="daily">每日漲跌幅</button>
 <button data-chart="vol">量價關係</button>
+<button data-chart="drawdown">回檔幅度</button>
+<button data-chart="instday">法人每日買賣超</button>
+<button data-chart="rsi">RSI 與乖離</button>
 </div>
 <div class="panel"><canvas id="chart"></canvas></div>
 </section>
@@ -237,6 +244,23 @@ function makeChart(){
     chartObj=new Chart(ctx,{type:"bar",data:{labels,datasets:[
       {label:"每日漲跌幅(%)",data:days.map(d=>d.pct),
        backgroundColor:days.map(d=>d.pct>=0?"rgba(225,29,72,.75)":"rgba(5,150,105,.75)")}]},options:base});
+  }else if(chartKind==="drawdown"){
+    chartObj=new Chart(ctx,{type:"line",data:{labels,datasets:[
+      {label:"自10/6高點累計(%)",data:days.map(d=>d.cum_pct),borderColor:"#e11d48",
+       backgroundColor:"rgba(225,29,72,.12)",fill:true,pointRadius:0,borderWidth:2,tension:.25}]},options:base});
+  }else if(chartKind==="instday"){
+    chartObj=new Chart(ctx,{type:"bar",data:{labels,datasets:[
+      {label:"外資(億)",data:days.map(d=>d.foreign),backgroundColor:"rgba(225,29,72,.7)"},
+      {label:"投信(億)",data:days.map(d=>d.trust),backgroundColor:"rgba(5,150,105,.7)"}]},options:base});
+  }else if(chartKind==="rsi"){
+    const closes=days.map(d=>d.close), rsi=closes.map((c,i)=>{
+      if(i<14) return null; let g=0,l=0;
+      for(let j=i-13;j<=i;j++){const d=closes[j]-closes[j-1]; if(d>0)g+=d; else l-=d;}
+      return l===0?100:100-100/(1+g/l);});
+    const bias=days.map((d,i)=>i<19?null:(d.close/(days.slice(i-19,i+1).reduce((s,x)=>s+x.close,0)/20)-1)*100);
+    chartObj=new Chart(ctx,{type:"line",data:{labels,datasets:[
+      {label:"RSI(14)",data:rsi,borderColor:"#7c3aed",pointRadius:0,borderWidth:2,tension:.25},
+      {label:"月線乖離(%)",data:bias,borderColor:"#d97706",pointRadius:0,borderWidth:1.5,tension:.25}]},options:base});
   }else{
     const opt=JSON.parse(JSON.stringify(base));
     opt.scales.y1={position:"right",ticks:{color:"#7a8699"},grid:{display:false}};
@@ -288,6 +312,29 @@ function renderHome(){
   document.getElementById("home-tiers").innerHTML=first.map(t=>
     `<div class="tier-chip"><span><b>${t.name}</b>（${t.code}）· ${t.type}</span>
      <span>${fmt(t.close_1215,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span></div>`).join("");
+  const ma20v=days.slice(-20).reduce((s,d)=>s+d.close,0)/20;
+  const closes=days.map(d=>d.close); let g=0,l=0;
+  for(let j=closes.length-14;j<closes.length;j++){const d=closes[j]-closes[j-1]; if(d>0)g+=d; else l-=d;}
+  const rsi=l===0?100:100-100/(1+g/l);
+  const vol5=days.slice(-5).reduce((s,d)=>s+d.turnover,0)/5;
+  const temp=Math.max(0,Math.min(100,Math.round(
+    50 + last.pct*4 + (last.foreign>0?12:-12) + (last.close>ma20v?15:-15) + (rsi-50)*0.5)));
+  const tempLabel=temp>=65?"偏熱":temp>=50?"中性偏多":temp>=35?"中性偏空":"冰冷";
+  document.getElementById("home-temp").innerHTML=`
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;font-size:15px"><span>市場溫度</span><b>${temp} · ${tempLabel}</b></div>
+      <div style="height:14px;border-radius:999px;background:linear-gradient(90deg,#059669,#fbbf24,#e11d48);margin:10px 0;position:relative">
+        <div style="position:absolute;left:calc(${temp}% - 9px);top:-3px;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid #1a2233"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;font-size:14px;margin-top:14px">
+        <div>RSI(14)<br><b>${rsi.toFixed(1)}</b> ${rsi<30?"（超賣區）":rsi>70?"（超買區）":""}</div>
+        <div>月線乖離<br><b>${(last.close/ma20v*100-100).toFixed(2)}%</b></div>
+        <div>近5日均量<br><b>${fmt(vol5)} 億</b></div>
+        <div>外資連續<br><b>${last.foreign_streak>0?"連買 "+last.foreign_streak+" 天":"連賣 "+Math.abs(last.foreign_streak)+" 天"}</b></div>
+        <div>上方壓力<br><b>月線 ${fmt(ma20v)}</b></div>
+        <div>下方支撐<br><b>期間低點 ${fmt(Math.min(...days.map(d=>d.low)))}</b></div>
+      </div>
+    </div>`;
   const news=((DATA.news||{}).items||[]).slice(0,3);
   document.getElementById("home-news").innerHTML=news.map(i=>
     `<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
