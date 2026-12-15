@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>台股每日追蹤</title>
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#2563eb">
+<meta name="theme-color" content="#050914">
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon.svg">
 <meta name="mobile-web-app-capable" content="yes">
@@ -132,6 +132,47 @@ body.dark .sector-bar{background:#263650}
 .modal.show{display:flex}
 .sheet{background:var(--card);color:var(--text);width:100%;max-height:86vh;overflow:auto;border-radius:20px 20px 0 0;padding:24px;animation:rise .3s ease both}
 .stock{cursor:pointer}
+
+/* 科技未來風 */
+:root{--bg:#050914;--card:rgba(16,26,48,.72);--text:#e6f0ff;--muted:#8fa8c8;--line:rgba(94,234,212,.16);
+--accent:#22d3ee;--accent2:#a78bfa}
+body{background:
+ radial-gradient(900px 500px at 85% -10%,rgba(124,58,237,.28),transparent 60%),
+ radial-gradient(800px 480px at -10% 20%,rgba(34,211,238,.20),transparent 60%),
+ linear-gradient(rgba(56,189,248,.045) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(56,189,248,.045) 1px,transparent 1px),
+ var(--bg);
+ background-size:auto,auto,44px 44px,44px 44px,auto;background-attachment:fixed;color:var(--text)}
+h1{background:linear-gradient(90deg,#67e8f9,#a78bfa,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.5px}
+nav{background:rgba(8,15,32,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav a{color:var(--muted)}nav a.active{color:#67e8f9;border-color:#22d3ee;text-shadow:0 0 14px rgba(34,211,238,.8)}
+.stat,.panel,.menu a,.strat,.news-item,.tier-chip,.tablewrap{
+ background:var(--card);border:1px solid var(--line);backdrop-filter:blur(12px);
+ box-shadow:0 8px 32px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06)}
+.hero{background:linear-gradient(135deg,rgba(14,116,233,.85),rgba(124,58,237,.85) 60%,rgba(219,39,119,.75));
+ box-shadow:0 16px 48px rgba(59,130,246,.35),0 0 0 1px rgba(103,232,249,.35) inset;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 62%);
+ background-size:220% 100%;animation:shimmer 3.6s linear infinite;pointer-events:none}
+.hero .big{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;text-shadow:0 0 26px rgba(103,232,249,.65)}
+.stat .v,.stock,.tier-chip{font-variant-numeric:tabular-nums}
+button{background:rgba(16,26,48,.8);border:1px solid var(--line);color:var(--text)}
+button.active{background:linear-gradient(90deg,#0891b2,#7c3aed);border-color:transparent;box-shadow:0 0 18px rgba(34,211,238,.45)}
+input,select{background:rgba(10,18,36,.85);border:1px solid var(--line);color:var(--text)}
+th{background:rgba(14,24,46,.9);color:#a5f3fc}
+tbody tr:hover{background:rgba(34,211,238,.07)}
+.cond div{background:rgba(10,18,36,.55);border:1px solid var(--line)}
+.badge{box-shadow:0 0 12px rgba(34,211,238,.25)}
+.menu a:hover{box-shadow:0 14px 36px rgba(34,211,238,.22)}
+.strat{box-shadow:0 10px 36px rgba(0,0,0,.4),0 0 24px -8px var(--c)}
+.alloc{background:rgba(148,163,184,.18)}
+.sector-bar{background:rgba(148,163,184,.16)}
+body.light{--bg:#f4f7fb;--card:#ffffff;--text:#16233c;--muted:#64748b;--line:#e2e8f0}
+body.light{background:var(--bg)}
+body.light .stat,body.light .panel,body.light .menu a,body.light .strat,body.light .news-item,body.light .tier-chip{background:#fff;backdrop-filter:none}
+body.light nav{background:rgba(255,255,255,.9)}
+body.light button{background:#fff;color:var(--text)}body.light button.active{color:#fff}
+body.light input,body.light select{background:#fff;color:var(--text)}
+body.light th{background:#f1f5f9;color:var(--text)}body.light .cond div{background:#fbfcfd}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -500,10 +541,10 @@ document.getElementById("notify-btn").onclick=async()=>{
   const p=await Notification.requestPermission();
   alert(p==="granted"?"通知已開啟，盤中異常會提醒你":"通知未開啟，可到瀏覽器設定允許");};
 const darkBtn=document.getElementById("dark-toggle");
-if(localStorage.getItem("dark")==="1") document.body.classList.add("dark");
-darkBtn.onclick=()=>{const on=document.body.classList.toggle("dark");
-  localStorage.setItem("dark",on?"1":"0"); darkBtn.textContent=on?"淺色":"深色";};
-if(document.body.classList.contains("dark")) darkBtn.textContent="淺色";
+if(localStorage.getItem("light")==="1") document.body.classList.add("light");
+darkBtn.textContent=document.body.classList.contains("light")?"深色":"淺色";
+darkBtn.onclick=()=>{const on=document.body.classList.toggle("light");
+  localStorage.setItem("light",on?"1":"0"); darkBtn.textContent=on?"深色":"淺色";};
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
   let rows=DATA.days.filter(d=>(month==="all"||d.date.startsWith(month))&&(!q||(d.event+d.hidden).includes(q))&&(!sig||d.hidden.includes(sig)));
