@@ -173,11 +173,26 @@ body.light nav{background:rgba(255,255,255,.9)}
 body.light button{background:#fff;color:var(--text)}body.light button.active{color:#fff}
 body.light input,body.light select{background:#fff;color:var(--text)}
 body.light th{background:#f1f5f9;color:var(--text)}body.light .cond div{background:#fbfcfd}
+
+/* HUD 與粒子 */
+#bg-particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.panel,.strat,.hero{position:relative}
+.panel::before,.panel::after,.strat::before,.strat::after{content:"";position:absolute;width:18px;height:18px;pointer-events:none}
+.panel::before,.strat::before{top:-1px;left:-1px;border-top:2px solid #22d3ee;border-left:2px solid #22d3ee;border-top-left-radius:14px}
+.panel::after,.strat::after{bottom:-1px;right:-1px;border-bottom:2px solid #a78bfa;border-right:2px solid #a78bfa;border-bottom-right-radius:14px}
+.stat,.menu a{transform-style:preserve-3d;will-change:transform}
+.hero .big{letter-spacing:1px}
+.dot{box-shadow:0 0 10px currentColor}
+h3 .dot{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.8)}}
+.alloc i{background:linear-gradient(90deg,var(--c),#22d3ee);box-shadow:0 0 14px var(--c)}
+.sector-bar i{box-shadow:0 0 10px currentColor}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
 </head>
 <body>
+<canvas id="bg-particles"></canvas>
 <div class="wrap">
 <header>
 <h1>台股每日追蹤</h1>
@@ -438,7 +453,7 @@ function renderHome(){
   requestAnimationFrame(tick);
   new Chart(document.getElementById("spark"),{type:"line",
     data:{labels:days.map(d=>d.date.slice(5)),datasets:[{data:days.map(d=>d.close),
-      borderColor:"#2563eb",backgroundColor:"rgba(37,99,235,.12)",fill:true,pointRadius:0,borderWidth:2,tension:.25}]},
+      borderColor:"#22d3ee",backgroundColor:"rgba(34,211,238,.14)",fill:true,pointRadius:0,borderWidth:2,tension:.25}]},
     options:{responsive:true,plugins:{legend:{display:false},tooltip:{enabled:true}},
       scales:{x:{display:false},y:{display:false}}}});
   const first=DATA.tiers.filter(t=>t.tier.includes("一"));
@@ -627,6 +642,45 @@ const revealIO=new IntersectionObserver(entries=>{
 function setupReveal(){
   document.querySelectorAll(".stat,.menu a,.strat,.news-item,.tier-chip,.panel,.tablewrap,.block,.hero,.cond div")
     .forEach(el=>{ if(!el.classList.contains("in")){ el.classList.add("reveal"); revealIO.observe(el);} });
+}
+
+// 背景粒子星塵
+(function(){
+  const c=document.getElementById("bg-particles"),x=c.getContext("2d");
+  let W,H,pts=[];
+  function resize(){W=c.width=innerWidth;H=c.height=innerHeight;
+    pts=Array.from({length:Math.min(90,W/12)},()=>({x:Math.random()*W,y:Math.random()*H,
+      r:Math.random()*1.6+.4,s:Math.random()*.35+.08,o:Math.random()*.6+.2,
+      hue:Math.random()<.7?"103,232,249":"167,139,250"}));}
+  resize(); addEventListener("resize",resize);
+  (function loop(){
+    x.clearRect(0,0,W,H);
+    pts.forEach(p=>{p.y-=p.s; if(p.y<-4){p.y=H+4;p.x=Math.random()*W;}
+      x.beginPath();x.arc(p.x,p.y,p.r,0,7);
+      x.fillStyle=`rgba(${p.hue},${p.o})`;x.shadowBlur=8;x.shadowColor=`rgba(${p.hue},.9)`;x.fill();});
+    requestAnimationFrame(loop);
+  })();
+})();
+// 卡片 3D 傾斜
+document.addEventListener("pointermove",e=>{
+  const el=e.target.closest(".stat,.menu a"); if(!el) return;
+  const r=el.getBoundingClientRect(),
+        dx=(e.clientX-r.left)/r.width-.5, dy=(e.clientY-r.top)/r.height-.5;
+  el.style.transform=`perspective(700px) rotateY(${dx*7}deg) rotateX(${-dy*7}deg) translateY(-2px)`;
+});
+document.addEventListener("pointerout",e=>{
+  const el=e.target.closest(".stat,.menu a"); if(el) el.style.transform="";
+});
+// 圖表霓虹光暈
+if(window.Chart){
+  Chart.defaults.color="#8fa8c8";
+  Chart.defaults.borderColor="rgba(94,234,212,.12)";
+  Chart.register({id:"glow",beforeDatasetDraw(chart,args){
+    const ds=chart.data.datasets[args.index];
+    if(ds.type==="bar"||chart.config.type==="bar") return;
+    chart.ctx.save(); chart.ctx.shadowBlur=14;
+    chart.ctx.shadowColor=ds.borderColor||"#22d3ee";},
+    afterDatasetDraw(chart){chart.ctx.restore();}});
 }
 route(); load(); setInterval(loadIntra,60000);
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
