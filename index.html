@@ -75,6 +75,18 @@ td.hid{color:#475569}
 .page-head h2{font-size:24px}
 .mini{width:100%}
 .tier-chip{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px;font-size:15px}
+.strat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;border-top:5px solid var(--c)}
+.strat h3{margin:0;font-size:19px;color:var(--c)}
+.strat .stance{color:var(--muted);font-size:14px;line-height:1.65;margin:8px 0}
+.alloc{height:10px;background:#eef2f7;border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.alloc i{display:block;height:100%;background:var(--c);border-radius:999px}
+.alloc-label{font-size:13px;color:var(--muted);margin-bottom:12px}
+.cond{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13.5px;margin-bottom:14px}
+.cond div{background:#fbfcfd;border:1px solid var(--line);border-radius:10px;padding:10px 12px;line-height:1.6}
+.cond b{display:block;margin-bottom:2px}
+.stock{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-top:1px solid var(--line);font-size:15px;flex-wrap:wrap}
+.stock .nm{font-weight:700}.stock .rs{color:var(--muted);font-size:13px;width:100%;line-height:1.55}
+@media(max-width:640px){.cond{grid-template-columns:1fr}}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -165,14 +177,9 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 </section>
 
 <section class="page" id="page-tiers">
-<div class="page-head cat-tiers"><h2>梯級清單</h2></div>
-<div class="hint">第一梯隊證據最完整、優先看；第二梯隊有一個明顯缺點；第三梯隊估值太貴或訊號未確認，只觀察、不追。</div>
-<div class="controls">
-<button data-type="all" class="active">全部</button>
-<button data-type="中長線基本面型">中長線基本面型</button>
-<button data-type="短線強勢型">短線強勢型</button>
-</div>
-<div class="tablewrap"><table id="tiers"><thead><tr><th>類型</th><th>梯級</th><th>代號</th><th>名稱</th><th>12/15收盤</th><th>單日漲跌</th><th>狀態</th><th>理由/主要風險</th></tr></thead><tbody></tbody></table></div>
+<div class="page-head cat-tiers"><h2>產業戰略 × 梯級清單</h2></div>
+<div class="hint">依產業分四種戰略，每種戰略內的股票再分梯級：第一梯隊優先看、第二梯隊有一個明顯缺點、第三梯隊只觀察不追。資金配置為研究框架，非投資建議。</div>
+<div id="strategy"></div>
 </section>
 
 <section class="page" id="page-news">
@@ -353,13 +360,48 @@ function renderDays(){
     <td>${d.close_pos.toFixed(2)}</td><td>${d.vol_ratio.toFixed(2)}</td>
     <td class="ev">${d.event}</td><td class="hid">${d.hidden}</td></tr>`).join("");
 }
+const STRATEGIES=[
+ {name:"核心進攻 · 半導體與 AI 供應鏈",color:"#2563eb",alloc:40,
+  stance:"跌最兇但基本面最強，營收普遍年增 50% 以上。分批承接龍頭，不追高波動小型 AI 股。",
+  entry:"外資連買 3 天＋指數站回月線，才加大部位；台積電守穩 2,000 為錨。",
+  invalid:"月營收年增跌破 30%，或法說下修展望。",
+  codes:["2330","2317","3661","2345","2382","3231","3711","2301","3037","2303"]},
+ {name:"防守收息 · 電信與金融",color:"#059669",alloc:30,
+  stance:"資金避風港，配息加低波動當組合穩定器；估值不便宜，創新高不追。",
+  entry:"回檔到月線附近、殖利率回到合理區間。",
+  invalid:"央行升息超預期，金融股先受壓（留意理監事會）。",
+  codes:["2412","3045","2890","2880","5871"]},
+ {name:"波段操作 · 航空與工業電腦",color:"#d97706",alloc:10,
+  stance:"有題材但籌碼進出快，投信主導。短打不長抱，設好停利停損。",
+  entry:"量增價揚才跟，量縮就退；投信連買確認。",
+  invalid:"投信連賣、油價急漲、旺季結束。",
+  codes:["2610","2618","6757","2395"]},
+ {name:"觀望等待 · 生技、傳產與 PCB",color:"#7a8699",alloc:0,
+  stance:"估值太貴或景氣與關稅雙壓，只觀察不進場，等訊號轉強。",
+  entry:"生技營收連續超預期、傳產原物料落底、PCB 法人回補。",
+  invalid:"估值未修正前不因跌深搶進。",
+  codes:["6446"]},
+];
 function renderTiers(){
-  const rows=DATA.tiers.filter(t=>tierType==="all"||t.type===tierType);
+  const byCode={}; DATA.tiers.forEach(t=>byCode[t.code]=t);
   const bc=t=>t.includes("一")?"b1":t.includes("二")?"b2":"b3";
-  document.querySelector("#tiers tbody").innerHTML=rows.map(t=>`<tr>
-    <td>${t.type}</td><td><span class="badge ${bc(t.tier)}">${t.tier}</span></td><td>${t.code}</td><td>${t.name}</td>
-    <td>${fmt(t.close_1215,2)}</td><td class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</td>
-    <td>${t.status}</td><td class="ev">${t.reason}</td></tr>`).join("");
+  const tierOrder=t=>t.includes("一")?1:t.includes("二")?2:3;
+  document.getElementById("strategy").innerHTML=STRATEGIES.map(s=>{
+    const stocks=s.codes.map(c=>byCode[c]).filter(Boolean)
+      .sort((a,b)=>tierOrder(a.tier)-tierOrder(b.tier));
+    return `<div class="strat" style="--c:${s.color}">
+      <h3>${s.name}</h3>
+      <div class="stance">${s.stance}</div>
+      <div class="alloc"><i style="width:${s.alloc}%"></i></div>
+      <div class="alloc-label">建議配置 ${s.alloc}%${s.alloc===0?"（保留現金）":""}</div>
+      <div class="cond"><div><b>進場條件</b>${s.entry}</div><div><b>失效訊號</b>${s.invalid}</div></div>
+      ${stocks.map(t=>`<div class="stock">
+        <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
+        <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
+        <span>${fmt(t.close_1215,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span>
+        <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}
+    </div>`;
+  }).join("")+`<div class="hint">現金保留 20%，等指數站回月線＋外資連買確認後，再往核心進攻移動。</div>`;
 }
 async function loadIntra(){
   try{
@@ -370,7 +412,6 @@ async function loadIntra(){
   }catch(e){document.getElementById("intra-updated").textContent="盤中資料讀取失敗";}
 }
 document.querySelectorAll("[data-month]").forEach(b=>b.onclick=()=>{month=b.dataset.month;document.querySelectorAll("[data-month]").forEach(x=>x.classList.toggle("active",x===b));renderDays();});
-document.querySelectorAll("[data-type]").forEach(b=>b.onclick=()=>{tierType=b.dataset.type;document.querySelectorAll("[data-type]").forEach(x=>x.classList.toggle("active",x===b));renderTiers();});
 document.getElementById("q").oninput=renderDays;
 document.getElementById("signal").onchange=renderDays;
 document.querySelectorAll("#days th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortAsc=sortK===k?!sortAsc:true;sortK=k;renderDays();});
