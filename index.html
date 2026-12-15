@@ -117,6 +117,21 @@ tbody tr{transition:background .15s}
 .reveal.in{opacity:1;transform:none}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body.dark{--bg:#0b1120;--card:#16233c;--text:#e8eef7;--muted:#93a4bb;--line:#263650}
+body.dark .cond div,body.dark th{background:#101c30}
+body.dark input,body.dark select,body.dark button{background:#16233c}
+.sector-row{display:flex;align-items:center;gap:10px;font-size:14px;padding:5px 0}
+.sector-row .nm{width:84px;flex:none}
+.sector-bar{flex:1;height:12px;background:#eef2f7;border-radius:999px;position:relative;overflow:hidden}
+body.dark .sector-bar{background:#263650}
+.sector-bar i{position:absolute;top:0;height:100%;border-radius:999px;transition:width .8s ease}
+.event-item{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px;line-height:1.6}
+.event-item .dt{font-weight:800;color:#7c3aed;flex:none;width:104px}
+.us-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.modal{position:fixed;inset:0;background:rgba(10,15,30,.55);display:none;align-items:flex-end;z-index:50}
+.modal.show{display:flex}
+.sheet{background:var(--card);color:var(--text);width:100%;max-height:86vh;overflow:auto;border-radius:20px 20px 0 0;padding:24px;animation:rise .3s ease both}
+.stock{cursor:pointer}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
@@ -125,7 +140,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <div class="wrap">
 <header>
 <h1>台股每日追蹤</h1>
-<div class="sub">2026 年 10 月高點以來逐日紀錄</div><button id="install" style="display:none;margin-left:auto">安裝 App</button>
+<div class="sub">2026 年 10 月高點以來逐日紀錄</div><span style="margin-left:auto;display:flex;gap:8px"><button id="dark-toggle">深色</button></span><button id="install" style="display:none;margin-left:auto">安裝 App</button>
 </header>
 <nav id="nav">
 <a href="#home" data-p="home">主頁</a>
@@ -134,6 +149,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <a href="#days" data-p="days">每日資料</a>
 <a href="#tiers" data-p="tiers">梯級清單</a>
 <a href="#news" data-p="news">每日新聞</a>
+<a href="#watch" data-p="watch">自選股</a>
 </nav>
 
 <section class="page" id="page-home">
@@ -154,6 +170,18 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <div class="block">
 <h3><span class="dot" style="background:#e11d48"></span>市場溫度與關鍵價位</h3>
 <div id="home-temp"></div>
+</div>
+<div class="block">
+<h3><span class="dot" style="background:#7c3aed"></span>明日關卡</h3>
+<div class="panel" id="home-events"></div>
+</div>
+<div class="block">
+<h3><span class="dot" style="background:#0ea5e9"></span>美股與 ADR</h3>
+<div class="us-grid" id="home-us"></div>
+</div>
+<div class="block">
+<h3><span class="dot" style="background:#059669"></span>類股強弱（最近交易日）</h3>
+<div class="panel" id="home-sectors"></div>
 </div>
 <div class="menu">
 <a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 15 分鐘更新，異常提醒</div></a>
@@ -182,6 +210,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <button data-chart="drawdown">回檔幅度</button>
 <button data-chart="instday">法人每日買賣超</button>
 <button data-chart="rsi">RSI 與乖離</button>
+<button data-chart="temp">市場溫度歷史</button>
 </div>
 <div class="panel"><div class="chartbox"><canvas id="chart"></canvas></div></div>
 </section>
@@ -226,6 +255,19 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 <div id="news-list"></div>
 </section>
 
+<section class="page" id="page-watch">
+<div class="page-head" style="--c:#e11d48"><h2>自選股</h2></div>
+<div class="hint">輸入股票代號加入追蹤，存在你的手機裡。盤中異常提醒會一併涵蓋第一梯隊與自選股。</div>
+<div class="controls">
+<input id="watch-input" inputmode="numeric" placeholder="股票代號，例如 2330">
+<button id="watch-add" class="active">加入</button>
+<button id="notify-btn">開啟異常通知</button>
+</div>
+<div id="watch-list"></div>
+</section>
+
+<div class="modal" id="stock-modal"><div class="sheet" id="stock-sheet"></div></div>
+
 <footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
 </div>
 <script>
@@ -234,7 +276,7 @@ const cls=n=>n>0?"up":n<0?"down":"";
 let DATA=null, month="all", sortK="date", sortAsc=true, tierType="all", chartMade=false;
 function route(){
   const p=(location.hash||"#home").slice(1);
-  const page=["home","intraday","chart","days","tiers","news"].includes(p)?p:"home";
+  const page=["home","intraday","chart","days","tiers","news","watch"].includes(p)?p:"home";
   document.querySelectorAll(".page").forEach(s=>s.classList.toggle("show",s.id==="page-"+page));
   document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active",a.dataset.p===page));
   if(page==="chart"&&DATA&&!chartMade) makeChart();
@@ -253,7 +295,7 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderHome(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
+  renderHome(); renderExtras(); renderWatch(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
 }
 let chartObj=null, chartKind="price";
 function makeChart(){
@@ -299,6 +341,14 @@ function makeChart(){
     chartObj=new Chart(ctx,{type:"line",data:{labels,datasets:[
       {label:"RSI(14)",data:rsi,borderColor:"#7c3aed",pointRadius:0,borderWidth:2,tension:.25},
       {label:"月線乖離(%)",data:bias,borderColor:"#d97706",pointRadius:0,borderWidth:1.5,tension:.25}]},options:base});
+  }else if(chartKind==="temp"){
+    const temps=days.map((d,i)=>{
+      const ma=i>=19?days.slice(i-19,i+1).reduce((s,x)=>s+x.close,0)/20:d.close;
+      return Math.max(0,Math.min(100,50+d.pct*4+(d.foreign>0?12:-12)+(d.close>ma?15:-15)));});
+    chartObj=new Chart(ctx,{type:"line",data:{labels,datasets:[
+      {label:"市場溫度(0冰冷-100偏熱)",data:temps,borderColor:"#e11d48",
+       backgroundColor:"rgba(225,29,72,.10)",fill:true,pointRadius:0,borderWidth:2,tension:.3}]},
+      options:{...base,scales:{...base.scales,y:{min:0,max:100,ticks:{color:"#7a8699"},grid:{color:"#eef2f7"}}}}});
   }else{
     const opt=JSON.parse(JSON.stringify(base));
     opt.scales.y1={position:"right",ticks:{color:"#7a8699"},grid:{display:false}};
@@ -382,6 +432,74 @@ function renderHome(){
     `<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
      <div class="news-meta"><span>${i.source}</span><span>${i.time}</span><span class="badge b2">${i.category}</span></div></div>`).join("");
 }
+
+function renderExtras(){
+  const ev=DATA.events||[];
+  document.getElementById("home-events").innerHTML=ev.map(e=>
+    `<div class="event-item"><span class="dt">${e.date}</span>
+     <span><b>${e.title}</b><br><span style="color:var(--muted)">影響 ${e.affects} · 看：${e.watch}</span></span></div>`).join("");
+  const us=((DATA.extras||{}).us)||[];
+  document.getElementById("home-us").innerHTML=us.map(u=>
+    `<div class="stat"><div class="k">${u.name}</div><div class="v" style="font-size:20px">${fmt(u.price,2)}</div>
+     <div class="${cls(u.pct)}">${u.pct>0?"+":""}${u.pct.toFixed(2)}%</div></div>`).join("");
+  const secs=((DATA.extras||{}).sectors)||[];
+  const max=Math.max(...secs.map(s=>Math.abs(s.pct)),1);
+  document.getElementById("home-sectors").innerHTML=secs.map(s=>
+    `<div class="sector-row"><span class="nm">${s.name}</span>
+     <span class="sector-bar"><i style="width:${Math.abs(s.pct)/max*100}%;background:${s.pct>=0?"#e11d48":"#059669"};${s.pct>=0?"left:50%":"right:50%"}"></i></span>
+     <span class="${cls(s.pct)}" style="width:64px;text-align:right">${s.pct>0?"+":""}${s.pct.toFixed(2)}%</span></div>`).join("");
+}
+function openStock(code){
+  const t=DATA.tiers.find(x=>x.code===code); if(!t) return;
+  const perf=t.close_1214?(t.close_1215/t.close_1214*100-100):0;
+  document.getElementById("stock-sheet").innerHTML=`
+    <div style="display:flex;justify-content:space-between;align-items:start">
+      <div><h2 style="margin:0">${t.name}（${t.code}）</h2>
+      <div class="hint">${t.type} · ${t.tier} · ${t.status}</div></div>
+      <button onclick="document.getElementById('stock-modal').classList.remove('show')">關閉</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="k">12/15 收盤</div><div class="v">${fmt(t.close_1215,2)}</div></div>
+      <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</div></div>
+      <div class="stat"><div class="k">自 12/14 績效</div><div class="v ${cls(perf)}">${perf>0?"+":""}${perf.toFixed(2)}%</div></div>
+    </div>
+    <p style="line-height:1.8;font-size:15px">${t.reason}</p>
+    <p class="hint">點下方加入自選股，盤中異常會一併提醒。</p>
+    <button class="active" onclick="addWatch('${t.code}','${t.name}')">加入自選股</button>`;
+  document.getElementById("stock-modal").classList.add("show");
+}
+document.getElementById("stock-modal").addEventListener("click",e=>{
+  if(e.target.id==="stock-modal") e.target.classList.remove("show");});
+function getWatch(){try{return JSON.parse(localStorage.getItem("watchlist")||"[]")}catch(e){return[]}}
+function addWatch(code,name){
+  const w=getWatch(); if(!w.some(x=>x.code===code)) w.push({code,name:name||code});
+  localStorage.setItem("watchlist",JSON.stringify(w)); renderWatch();
+}
+function removeWatch(code){
+  localStorage.setItem("watchlist",JSON.stringify(getWatch().filter(x=>x.code!==code))); renderWatch();
+}
+function renderWatch(){
+  const w=getWatch();
+  document.getElementById("watch-list").innerHTML=w.length?w.map(x=>{
+    const t=DATA&&DATA.tiers.find(t=>t.code===x.code);
+    return `<div class="tier-chip"><span><b>${x.name}</b>（${x.code}）${t?" · "+t.tier:""}</span>
+      <span>${t?fmt(t.close_1215,2)+' <span class="'+cls(t.pct)+'">'+(t.pct>0?"+":"")+t.pct.toFixed(2)+"%</span>":""}
+      <button onclick="removeWatch('${x.code}')">移除</button></span></div>`;}).join("")
+    :'<div class="hint">還沒有自選股，輸入代號加入，或從梯級清單點股票加入。</div>';
+}
+document.getElementById("watch-add").onclick=()=>{
+  const v=document.getElementById("watch-input").value.trim();
+  if(v){const t=DATA.tiers.find(t=>t.code===v);addWatch(v,t?t.name:v);
+    document.getElementById("watch-input").value="";}};
+document.getElementById("notify-btn").onclick=async()=>{
+  if(!("Notification" in window)){alert("這個瀏覽器不支援通知");return;}
+  const p=await Notification.requestPermission();
+  alert(p==="granted"?"通知已開啟，盤中異常會提醒你":"通知未開啟，可到瀏覽器設定允許");};
+const darkBtn=document.getElementById("dark-toggle");
+if(localStorage.getItem("dark")==="1") document.body.classList.add("dark");
+darkBtn.onclick=()=>{const on=document.body.classList.toggle("dark");
+  localStorage.setItem("dark",on?"1":"0"); darkBtn.textContent=on?"淺色":"深色";};
+if(document.body.classList.contains("dark")) darkBtn.textContent="淺色";
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
   let rows=DATA.days.filter(d=>(month==="all"||d.date.startsWith(month))&&(!q||(d.event+d.hidden).includes(q))&&(!sig||d.hidden.includes(sig)));
@@ -429,7 +547,7 @@ function renderTiers(){
       <div class="alloc"><i data-w="${s.alloc}" style="width:0%"></i></div>
       <div class="alloc-label">建議配置 ${s.alloc}%${s.alloc===0?"（保留現金）":""}</div>
       <div class="cond"><div><b>進場條件</b>${s.entry}</div><div><b>失效訊號</b>${s.invalid}</div></div>
-      ${stocks.map(t=>`<div class="stock">
+      ${stocks.map(t=>`<div class="stock" onclick="openStock('${t.code}')">
         <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
         <span>${fmt(t.close_1215,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span>

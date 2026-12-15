@@ -76,6 +76,11 @@ def main():
         "vol_ratio": round(vol_ratio, 3), "foreign_streak": streak,
         "hidden": ("；".join(notes[:2]) if notes else "無明顯隱藏訊號，依當日事件解讀") + "（推測）"})
     try:
+        from extras import collect as collect_extras
+        data["extras"] = collect_extras(now.strftime("%Y%m%d"))
+    except Exception as e:
+        print("extras failed", e)
+    try:
         from news import collect
         data["news"] = {"updated": now.strftime("%Y-%m-%d %H:%M"), "items": collect()}
     except Exception as e:
