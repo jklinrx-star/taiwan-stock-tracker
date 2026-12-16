@@ -1426,7 +1426,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-17 03:40",
+  "updated": "2026-12-17 04:42",
   "items": [
    {
     "title": "國安基金進場台股破底翻- 日報",
@@ -1443,6 +1443,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "股王、股后帶頭衝台股作帳行情再點火- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0TkVCSEFSQllSdEdySUl5YWVUNVI2bk5EYnFvYW5ub0dMOWlqM0gtc3MzTWNJRzl1b3FYX2pONEdFOGNPbzNUOUExa083MjN6STBrbFBIdnFCTnMxaDlV?oc=5",
+    "time": "12/17 03:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "真雪中送炭！台積電目標價 高盛喊上5,000元",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45TkE2MFlUV2lqcTd0cnhyS2x2TmxfRWNqdzRZaENMdE9vQ2tYTVJvV0JYZmZoWFpjZlJkVW5yczhNanMtaEtnbGRqVkZxLUFhRzdQV0Z3U1JuMmhzbExj?oc=5",
@@ -1453,13 +1460,6 @@
     "title": "台股ETF漲幅前十強出列- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWUUx2RHZ0ck9xREhwbEc0NTZBakpzVFVRLW95SHI2SkFBM19FUEtUMjg5b2NkLTNVMXB6cExzN054TlpsTEYyWnNuTmp5RlB4N19XcWltcTN3bHhNV0c0?oc=5",
-    "time": "12/17 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "股王、股后帶頭衝台股作帳行情再點火- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0TkVCSEFSQllSdEdySUl5YWVUNVI2bk5EYnFvYW5ub0dMOWlqM0gtc3MzTWNJRzl1b3FYX2pONEdFOGNPbzNUOUExa083MjN6STBrbFBIdnFCTnMxaDlV?oc=5",
     "time": "12/17 03:00",
     "category": "大盤/產業"
    },
@@ -1866,9 +1866,9 @@
    },
    {
     "category": "大盤/產業",
-    "title": "台股ETF漲幅前十強出列- 日報",
+    "title": "股王、股后帶頭衝台股作帳行情再點火- 日報",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWUUx2RHZ0ck9xREhwbEc0NTZBakpzVFVRLW95SHI2SkFBM19FUEtUMjg5b2NkLTNVMXB6cExzN054TlpsTEYyWnNuTmp5RlB4N19XcWltcTN3bHhNV0c0?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0TkVCSEFSQllSdEdySUl5YWVUNVI2bk5EYnFvYW5ub0dMOWlqM0gtc3MzTWNJRzl1b3FYX2pONEdFOGNPbzNUOUExa083MjN6STBrbFBIdnFCTnMxaDlV?oc=5",
     "time": "12/17 03:00"
    },
    {
