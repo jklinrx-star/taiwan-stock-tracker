@@ -1433,8 +1433,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-16 18:51",
+  "updated": "2026-12-16 19:46",
   "items": [
+   {
+    "title": "12／16台股雷達｜麗臺、創意順勢攻漲停 「這檔」重挫逾5成",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BMjY5aHRQd1g5bDM0TGU5YzNCeTM5dG9rYVQxS1RJWjZhbVJJU0ZMelRfSUQ3M3l2VXYyb3Itb2xZWHFHMEFMNGk2b2dtRlRKazdkb2h0dnlCekVvVDR3?oc=5",
+    "time": "12/16 19:21",
+    "category": "大盤/產業"
+   },
    {
     "title": "郭哲榮押萬份雞排喊台股6萬點 強調「哲哲沒有輸，只是看得比較遠」",
     "source": "工商時報",
@@ -1588,6 +1595,13 @@
     "link": "https://money.udn.com/money/story/5607/9943836",
     "time": "12/16 15:00",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3BmUzNRZ2JSbEVJQnBQUkR1bkV6bDhkdGV3bXRwRmVxdDZKQ1p0VFlpNjRLVi13MGc4bmV1ODRoZGRtMjBvNWZIbzNsZWhsV2N3WE9pQnZfNl9LdUVDWldUU182ZEtncndNWThnaWMxLVphdXY1S1AxWlNYRy1wV09jQWJ1NlBBaHdGUVVibDIzamUyQlJXTTZHMEp6eDRMMHRDQUY1aVVMMllReUZsMUc5MzZ4dw?oc=5",
+    "time": "12/16 15:00",
+    "category": "大盤/產業"
    },
    {
     "title": "台股開低走高震盪2099點 台積電領軍收漲764點",
@@ -1800,6 +1814,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTF9Yd2pqWklCcmFJTzdDYmdUTXV4bFBuOThMTzlZcmNrY3dxNXBlNDlNdElqS040Vy14SnloekE2VU1jQVNBRERvVjh0NHhYOXNlcXVkaF9UN1YwY1AtUFptWGNPOTZmS05MYXZRZy1VNUpFUGQza0VDYWd6WU9pS0RndzFwSC1WUmp3TnRpMTBsd214YW5nYmJfMHZxWnRjWTI3bkJKX2RPLUJiYUVR?oc=5",
+    "time": "12/16 11:04",
+    "category": "大盤/產業"
+   },
+   {
     "title": "《盤中解析》台股、台積電摔8個月低提防壓低結算- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rN0d4N1I4SUtHQjZDc3VqdUxWeHZ1RXlTUjI5bzN3WXd5VjJUakQwWUttaXV6TE5qRUdCOVNxR0NhRXFMR3FZc2tqM2VUUlhhODNiMzI4cERaTWxWeC1F?oc=5",
@@ -1828,41 +1849,20 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台積電選定布拉左斯郡設新園區德州祭逾86億元補助| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NaHlYV0w4cFcydDkyU2ExWmxESDdGaXZna2wyd3FiMXp2Z29XV2VCVTFBZHF4MFJvU3U5NkFsVWlVN0tQZXRxcDhfMm8tODBSTGVDYjgzSWd6QWtwVFE?oc=5",
-    "time": "12/16 09:37",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台積電德州選址確定早盤挫 台股跌逾千點失守35000點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FUXhKVFRyZ1c4UEJodWkwSkFiZGZtR2tiSHV0UGNRVFJMRVRyb3p0M3c5ci1PMUluVHBSMTQ3QnloYTVOaHMtSWxTSmxkeXg0MjE2VVp3bUF2bEdJVlE?oc=5",
-    "time": "12/16 09:29",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台積電拍板赴德州設新廠！砸226億美元擴大美國製造布局- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BRGtJdnA3Z3lEenE5TXM3aFFhcnczRXVDOVpCemk1UDJMNDRNQlh0clRPbFJya1JSSWVIV2xjVGVicTZ3NG1najk4MmdvNUF1VjRpRWh0YXFkWVpTSkxJ?oc=5",
-    "time": "12/16 09:29",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股又腿軟！開盤續殺逾800點失守36K 台積電見「1」字頭- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95MmF4UEF4NFB4dWN6YUpmcmJ3QWFROFhxeFJtZDhpcW41U0F6Z2VuMGhidFBuMUx1TFIxcjVmY05na0xXN0JrZXdqSnRxM3M3YzBZcVoxVHBGaXNIaE80?oc=5",
-    "time": "12/16 09:21",
-    "category": "半導體/AI"
+    "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+    "time": "12/16 09:42",
+    "category": "大盤/產業"
    }
   ],
   "highlights": [
    {
     "category": "大盤/產業",
-    "title": "郭哲榮押萬份雞排喊台股6萬點 強調「哲哲沒有輸，只是看得比較遠」",
+    "title": "12／16台股雷達｜麗臺、創意順勢攻漲停 「這檔」重挫逾5成",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51aWVUVk1COTBST3M1S1pwTEdjTndyRjdQaDdFS3FzcWsxV1ZNRkVpNHpRa3dBbDJrS01oYjV5dUh0WWJ2X0t2WTFkQnk4SEwzdk51eGlRekNSeVZLbzBN?oc=5",
-    "time": "12/16 18:33"
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BMjY5aHRQd1g5bDM0TGU5YzNCeTM5dG9rYVQxS1RJWjZhbVJJU0ZMelRfSUQ3M3l2VXYyb3Itb2xZWHFHMEFMNGk2b2dtRlRKazdkb2h0dnlCekVvVDR3?oc=5",
+    "time": "12/16 19:21"
    },
    {
     "category": "法人/籌碼",
