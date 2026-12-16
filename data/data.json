@@ -1426,8 +1426,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-17 04:42",
+  "updated": "2026-12-17 05:39",
   "items": [
+   {
+    "title": "耐特12月17日掛牌上市 拓展半導體及 AI 應用",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/11074/9945023",
+    "time": "12/17 05:11",
+    "category": "半導體/AI"
+   },
    {
     "title": "國安基金進場台股破底翻- 日報",
     "source": "工商時報",
@@ -1597,7 +1604,7 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund - Bloomberg.com",
+    "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3BmUzNRZ2JSbEVJQnBQUkR1bkV6bDhkdGV3bXRwRmVxdDZKQ1p0VFlpNjRLVi13MGc4bmV1ODRoZGRtMjBvNWZIbzNsZWhsV2N3WE9pQnZfNl9LdUVDWldUU182ZEtncndNWThnaWMxLVphdXY1S1AxWlNYRy1wV09jQWJ1NlBBaHdGUVVibDIzamUyQlJXTTZHMEp6eDRMMHRDQUY1aVVMMllReUZsMUc5MzZ4dw?oc=5",
     "time": "12/16 15:00",
@@ -1772,7 +1779,7 @@
     "category": "大盤/產業"
    },
    {
-    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan - Bloomberg.com",
+    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTF9Yd2pqWklCcmFJTzdDYmdUTXV4bFBuOThMTzlZcmNrY3dxNXBlNDlNdElqS040Vy14SnloekE2VU1jQVNBRERvVjh0NHhYOXNlcXVkaF9UN1YwY1AtUFptWGNPOTZmS05MYXZRZy1VNUpFUGQza0VDYWd6WU9pS0RndzFwSC1WUmp3TnRpMTBsd214YW5nYmJfMHZxWnRjWTI3bkJKX2RPLUJiYUVR?oc=5",
     "time": "12/16 11:04",
@@ -1840,28 +1847,21 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95MmF4UEF4NFB4dWN6YUpmcmJ3QWFROFhxeFJtZDhpcW41U0F6Z2VuMGhidFBuMUx1TFIxcjVmY05na0xXN0JrZXdqSnRxM3M3YzBZcVoxVHBGaXNIaE80?oc=5",
     "time": "12/16 09:21",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台積電拍板226億美元德州建廠魏哲家：先進晶片需求旺| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iTkNXeDNoeUE2NW9rQ0NCVmJNUWtQSnZnWjJTRXNnXzdMTXI3VGZUcmNLa3JWX1JacUNuY2poYWJ5NWUyUGUtSXhCWjRZVGdrSXhQaVlwdzE3dnB1QXc?oc=5",
-    "time": "12/16 09:13",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "耐特12月17日掛牌上市 拓展半導體及 AI 應用",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/11074/9945023",
+    "time": "12/17 05:11"
+   },
    {
     "category": "法人/籌碼",
     "title": "國安基金進場台股破底翻- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01XzliX3VHa1Q1aDJWNXZhRjhUS3NGc3RQQTZnaE5nOFBhUFdGMS1CcF8zbmtjaTdjSW5oZm5yZ2t0bzZ4dnppYk9wZnFrdGp5Rk96Z1NHdFRJV2RrZUdn?oc=5",
-    "time": "12/17 03:00"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "台積電A16製程面臨美國出口考驗- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaVdIVG5SZmpXSl9KNHRNZFZOZWRnY1JoSlU5alhsZGdPbG9OS0ZKZVJtSGlEZ0JmdGxUMS1Td0JmY0NGWDVnaC1zRUlzcmtic1owZEpqZ3dvVHYzY3VB?oc=5",
     "time": "12/17 03:00"
    },
    {
