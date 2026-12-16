@@ -1426,8 +1426,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-17 05:39",
+  "updated": "2026-12-17 06:37",
   "items": [
+   {
+    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+    "time": "12/17 05:20",
+    "category": "半導體/AI"
+   },
    {
     "title": "耐特12月17日掛牌上市 拓展半導體及 AI 應用",
     "source": "經濟日報",
@@ -1464,6 +1471,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "台股均衡布局高息選股優先- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yOFJTZnhnTV9BWVJ4WEp3M1FDSE55MHBUOUViUVQ0WllCVGl0SDNIZTNwS2Fub25naUsycmx1MVpGZUdfc0VpZUxzUVVESF9MOUxsRjFDZU0ycmFBZl8w?oc=5",
+    "time": "12/17 03:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台股ETF漲幅前十強出列- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWUUx2RHZ0ck9xREhwbEc0NTZBakpzVFVRLW95SHI2SkFBM19FUEtUMjg5b2NkLTNVMXB6cExzN054TlpsTEYyWnNuTmp5RlB4N19XcWltcTN3bHhNV0c0?oc=5",
@@ -1474,13 +1488,6 @@
     "title": "九檔台股高息ETF換股伺機進場- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VbzVlakN1VkpvOEtpUGdWcnNpSzNYOXhBSUNpX3JEZEF5QU9DQmRPOFNiNFIwcTk0TG5MdWRTaEdSOWE0YUVxUFpSLU9SNUlkbmZnY0NKZThpSUdJRGtj?oc=5",
-    "time": "12/17 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股均衡布局高息選股優先- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yOFJTZnhnTV9BWVJ4WEp3M1FDSE55MHBUOUViUVQ0WllCVGl0SDNIZTNwS2Fub25naUsycmx1MVpGZUdfc0VpZUxzUVVESF9MOUxsRjFDZU0ycmFBZl8w?oc=5",
     "time": "12/17 03:00",
     "category": "大盤/產業"
    },
@@ -1814,7 +1821,7 @@
     "category": "半導體/AI"
    },
    {
-    "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg.com",
+    "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
     "time": "12/16 09:42",
@@ -1840,22 +1847,15 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BRGtJdnA3Z3lEenE5TXM3aFFhcnczRXVDOVpCemk1UDJMNDRNQlh0clRPbFJya1JSSWVIV2xjVGVicTZ3NG1najk4MmdvNUF1VjRpRWh0YXFkWVpTSkxJ?oc=5",
     "time": "12/16 09:29",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股又腿軟！開盤續殺逾800點失守36K 台積電見「1」字頭- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95MmF4UEF4NFB4dWN6YUpmcmJ3QWFROFhxeFJtZDhpcW41U0F6Z2VuMGhidFBuMUx1TFIxcjVmY05na0xXN0JrZXdqSnRxM3M3YzBZcVoxVHBGaXNIaE80?oc=5",
-    "time": "12/16 09:21",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "耐特12月17日掛牌上市 拓展半導體及 AI 應用",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/11074/9945023",
-    "time": "12/17 05:11"
+    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+    "time": "12/17 05:20"
    },
    {
     "category": "法人/籌碼",
