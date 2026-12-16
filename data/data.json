@@ -1433,8 +1433,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-16 19:46",
+  "updated": "2026-12-16 20:53",
   "items": [
+   {
+    "title": "台積電美國擴廠帶旺房市！台灣科技族、醫師赴美置產賞屋團排到明年底- 房市",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBScjd6WlJKNmdISFh3bXJNM0tRTVdNS0xYRVlPckFEYXhwaGRSREpodk93T2FVMHZqOGt4akhCamtSeDdEUmZTaTdLcFRNRDN3YnAzUlFKbzBtTnRFb2tB?oc=5",
+    "time": "12/16 20:36",
+    "category": "半導體/AI"
+   },
    {
     "title": "12／16台股雷達｜麗臺、創意順勢攻漲停 「這檔」重挫逾5成",
     "source": "工商時報",
@@ -1468,13 +1475,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9944304",
     "time": "12/16 18:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台積電德州新廠占地392萬坪地方估帶動逾7000就業機會| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12YW9fbFhHd0s4WkJ6VnRieWdteHRHcS1kLXpHSGZ1eFdfOHBwNndzeXA2U0FXNXV2V0l2SnQ1RG5uYlRFdmRncmg3TlIyWGFnelhzTXF0bDBqNXVZZVE?oc=5",
-    "time": "12/16 17:53",
     "category": "半導體/AI"
    },
    {
@@ -1751,6 +1751,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "台積電德州新廠占地392萬坪地方估帶動逾7000就業機會| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12YW9fbFhHd0s4WkJ6VnRieWdteHRHcS1kLXpHSGZ1eFdfOHBwNndzeXA2U0FXNXV2V0l2SnQ1RG5uYlRFdmRncmg3TlIyWGFnelhzTXF0bDBqNXVZZVE?oc=5",
+    "time": "12/16 12:12",
+    "category": "半導體/AI"
+   },
+   {
     "title": "台股盤中強拉逾2,000點權值股奮力點火創意從跌停到漲停- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SWtJVmtQMTlGQ054SDZZT0VDdTN5Z0ZuVG5DVzdzVWpVaUx3Tnp0V2VFZ3lfSGtORWdqS0FvMlNJM0h3TUstLTlDcEc5WU5kNEowdkkydDA1MVVENzhF?oc=5",
@@ -1847,16 +1854,16 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Tb2ctRFZqMTJfc2pYNkZUbmZ6REFycDdQYnlHeGZGWWw0ZXVkX1VIWnlrR2lic1IxMVZMWklYbDhQU2tma2F1TGJtZ0c2NDI2RHhabXp6bkVudGM3aUE?oc=5",
     "time": "12/16 10:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
-    "time": "12/16 09:42",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "台積電美國擴廠帶旺房市！台灣科技族、醫師赴美置產賞屋團排到明年底- 房市",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBScjd6WlJKNmdISFh3bXJNM0tRTVdNS0xYRVlPckFEYXhwaGRSREpodk93T2FVMHZqOGt4akhCamtSeDdEUmZTaTdLcFRNRDN3YnAzUlFKbzBtTnRFb2tB?oc=5",
+    "time": "12/16 20:36"
+   },
    {
     "category": "大盤/產業",
     "title": "12／16台股雷達｜麗臺、創意順勢攻漲停 「這檔」重挫逾5成",
@@ -1870,13 +1877,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvSE43SC12MFRKNG4tVlpnSXdzbGJ5N1RYVGdTeEZHRGJ6dEVPUTJLSmZycW1iNzNwMkpZNmN4QmF6M2dnRjRaajRpZk9fcF9aLTNDbEtSUGlGbERrVkE?oc=5",
     "time": "12/16 18:18"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "凱基投信：AI 去槓桿成產業成熟重要轉折",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9944304",
-    "time": "12/16 18:00"
    },
    {
     "category": "金融/政策",
