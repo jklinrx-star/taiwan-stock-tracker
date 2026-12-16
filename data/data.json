@@ -1426,7 +1426,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-17 01:37",
+  "updated": "2026-12-17 02:44",
   "items": [
    {
     "title": "和椿攻機器人一條龍 攜手神盾集團打造 AI 產品作業體系",
@@ -1441,6 +1441,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4OGFXcWJDU2pkQmZMZXNLVDhsOTZaY2JOY05pR2lxNS1JckNDNmNFM0hDSWJ4RDRRcy1DS1pPQ1FSM0F6WFJ3OTJCX0hxb1J1aXZvZkV4c1doclRzMFE?oc=5",
     "time": "12/16 22:33",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "規模第三大台股ETF00919換股刪除名單驚見中信金- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLOUVwdVBMWlREN0E0cXdOUXVaMDF5S0FNMXp1a1BHVkZrY0N1Wnhsd3hacXppdG9FMndDblhMUjE2MUdfczlvbHBQNHhHQ1laeEJyR1FTcTc4X2VzZUhF?oc=5",
+    "time": "12/16 20:38",
+    "category": "大盤/產業"
    },
    {
     "title": "台積電美國擴廠帶旺房市！台灣科技族、醫師赴美置產賞屋團排到明年底- 房市",
@@ -1483,13 +1490,6 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44VGVILUI4cTFZV3VRWGs2Q0pBNmtDQWJBY01JeUpfNlpjWHhXZzdlTUExTjVMakpDZGltb1JtUHN6a0NlWlhic3ZrSzVSVHBadERMZDZaSFZwVzNRSlE?oc=5",
     "time": "12/16 17:40",
     "category": "金融/政策"
-   },
-   {
-    "title": "規模第三大台股ETF 00919換股 8進8出",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GcEJ4SXMtTWdOWVhlajctcWoyUkx5cDdTTDk5SnpNam9EalB6X2EtQmJUcXlVRjgyaDZZN2VxUE1CdGVDaDZ5T3ZnWmY0MGc4WjllRXg1T1MyOHBVZG00?oc=5",
-    "time": "12/16 17:09",
-    "category": "大盤/產業"
    },
    {
     "title": "台股逐洞賽｜大盤上演千點大逆轉電子、半導體族群扮反攻要角- 證券",
@@ -1567,6 +1567,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3U0Y5OGtGQXJKVDV1Wlh0XzFOMzJzdUl4QzNKMk9GMHhrUXo0SEdGdnc5bkozaDhZMlRVemVkT1dGYjUxNXJpaHNKWUJSd202Y1NaRlRIYThuYmhub3JR?oc=5",
     "time": "12/16 14:29",
     "category": "半導體/AI"
+   },
+   {
+    "title": "00918配息倒數！12／17最後買進日經理人揭2027台股三大布局趨勢- 理財",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVU1iRlEwT3NURkdNQTB6R1NmSnc3dGRUdU5zVmpoXzRmRnpGcEc5R0F0SVNmUXRabVppRmExckVSc25nbmJPWkdMSmYteGwycmYxNUp1cXBuREEwRHNR?oc=5",
+    "time": "12/16 14:25",
+    "category": "大盤/產業"
    },
    {
     "title": "台股大奇蹟日！盤中一度跌破35K、V轉收漲764點記憶體、PCB族群吹反攻號角- 證券",
@@ -1840,13 +1847,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZHNTdV9fdUtTT0prZ1RycEkzeHR2YmlMQ1gxS0E4ZkplVW5tekhMTGVBdkZlaGlyX1Q5cXNMb3QtV014LTUtYldXUjdQSmRLSjd3RjEyblc3Y2U3SG40?oc=5",
     "time": "12/16 06:45",
     "category": "國際/總經"
-   },
-   {
-    "title": "台股年底行情添變數？投信狂提198億創新高法人仍看下周反彈- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10OWxzSVFLU01jQTB6QXlnV1MtWTlmZUxDN25FQUQ2bTVsbmpGb1lYdjdFLU9Nc0VadUdPUUtRV05VMm91aEFHaHd2ZlJ1azcxMnZkVDJrdklSMk9DTzJJ?oc=5",
-    "time": "12/16 03:00",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
@@ -1866,10 +1866,10 @@
    },
    {
     "category": "大盤/產業",
-    "title": "12／16台股雷達｜麗臺、創意順勢攻漲停 「這檔」重挫逾5成",
+    "title": "規模第三大台股ETF00919換股刪除名單驚見中信金- 產業",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BMjY5aHRQd1g5bDM0TGU5YzNCeTM5dG9rYVQxS1RJWjZhbVJJU0ZMelRfSUQ3M3l2VXYyb3Itb2xZWHFHMEFMNGk2b2dtRlRKazdkb2h0dnlCekVvVDR3?oc=5",
-    "time": "12/16 19:21"
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLOUVwdVBMWlREN0E0cXdOUXVaMDF5S0FNMXp1a1BHVkZrY0N1Wnhsd3hacXppdG9FMndDblhMUjE2MUdfczlvbHBQNHhHQ1laeEJyR1FTcTc4X2VzZUhF?oc=5",
+    "time": "12/16 20:38"
    },
    {
     "category": "金融/政策",
