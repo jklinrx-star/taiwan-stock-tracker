@@ -1411,14 +1411,133 @@
   }
  ],
  "news": {
-  "updated": "2026-12-16 10:44",
+  "updated": "2026-12-16 11:43",
   "items": [
+   {
+    "title": "台股從跌逾千點到漲逾600點 收復36,000點 IC 設計九檔攻漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943213",
+    "time": "12/16 11:36",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "魏哲家宣布台積電落腳德州經長：最先進製程一定留台灣| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Tb2ctRFZqMTJfc2pYNkZUbmZ6REFycDdQYnlHeGZGWWw0ZXVkX1VIWnlrR2lic1IxMVZMWklYbDhQU2tma2F1TGJtZ0c2NDI2RHhabXp6bkVudGM3aUE?oc=5",
+    "time": "12/16 11:36",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股重挫逾千點 龔明鑫：股市終將反映基本面",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943185",
+    "time": "12/16 11:31",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "TSMC affirms equal hiring policy amid gender bias lawsuit - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5R2Y0YkRoUll3Z2NadGFSWWhWb1RrUW1YREJrWTZhWHhfNFBUdHUyR1JOakNvQlU4N2FueDk1ckhDa2dHUG1vSUFUbGg4OENpY3J3OC1B?oc=5",
+    "time": "12/16 11:30",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股從重挫逾千點到翻紅誰在撐？多檔千金股翻紅外、他是大功臣",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943166",
+    "time": "12/16 11:27",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "由悲轉喜！台股暴跌變反漲逾560點 創意跌停翻漲停、千金股群起反攻",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943160",
+    "time": "12/16 11:24",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股半個月狂瀉5,000點！庫藏股大軍來了欣興等29檔護盤名單曝光- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xVkdnaGdWMENBUWZUeGV3QmR6S05VM0VLQjhKd1JrOXE0ZHZ6aUFMbmxzWEt4SFRLcHItYml5M0htbXJkdDFGaS1hQWZ0cHEtME8xc2FaRDZTZnNmbkNN?oc=5",
+    "time": "12/16 11:23",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股跌逾1200點後回升翻紅　電子權值股表態領軍",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943155",
+    "time": "12/16 11:22",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股跌逾1200點後回升翻紅電子權值股表態領軍| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmSnVsOHBBX2Y2d1lmLXYyLUFDM3kwb0IyS0pmcERmM2p0UXRLWGs2ampPZ3M3aEVRYlNfZzlETi1YajV3SnZPb293VjN5c3BzWkFYcGQ0V1BlZ0pUNXc?oc=5",
+    "time": "12/16 11:12",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股破底翻！甩尾千點翻紅上漲300餘點專家：大洗盤後有望再反彈- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53WEJLemtSNjh1WnhJcGFLTjVvdU5JUUhZbjlYWXVKdFN2ZjJ5d0NHUXZ6d2lGYkpsN2hnanB0aFpqZTc5Ym9wVkhIWVB3VEMxYmktdDNka0hpLXNmdEtV?oc=5",
+    "time": "12/16 11:08",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台積電2,000元一度失守 兩個多月跌掉24%、市值急縮1.84兆",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943072",
+    "time": "12/16 10:59",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "高盛喊台積電目標價3500元 投資人不敢投？正是布局半導體 ETF 時機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943020",
+    "time": "12/16 10:48",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股早盤重挫逾千點、跌破前低 權值股拉回縮跌、創見逆勢漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943015",
+    "time": "12/16 10:46",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "記憶體鬼故事滿天飛！台股回測3.5萬關之際 品安、創見為何逆勢漲停？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943010",
+    "time": "12/16 10:45",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTF9Yd2pqWklCcmFJTzdDYmdUTXV4bFBuOThMTzlZcmNrY3dxNXBlNDlNdElqS040Vy14SnloekE2VU1jQVNBRERvVjh0NHhYOXNlcXVkaF9UN1YwY1AtUFptWGNPOTZmS05MYXZRZy1VNUpFUGQza0VDYWd6WU9pS0RndzFwSC1WUmp3TnRpMTBsd214YW5nYmJfMHZxWnRjWTI3bkJKX2RPLUJiYUVR?oc=5",
+    "time": "12/16 10:45",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
+    "time": "12/16 10:24",
+    "category": "國際/總經"
+   },
    {
     "title": "魏哲家強調先進晶片需求龐大！台積電砸226億美元德州建廠獲逾2.6億美元補助- 產業",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSEY1VWJNckJrRHh6MENBUkFsQWN2enluNlNBVGs1ajF1LUlwUUdhMFFac0VlZzVjSzFERXBWSFl4Z21waVNsNVJCSnlpaktWVHRiTXI5alc0SDA3N2pr?oc=5",
     "time": "12/16 10:19",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股也有吃到飽！饗賓1／5掛牌上市承銷價192元挑戰餐飲股王- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wUVptVGRvdEZBbTF4U1NwOTFFSFJVdDQtdW04RHBXYWh5SnVoR3JuaVVCZjVFVVk0c0xKQnZaaVJtSGRfUklFUnYxSS1jVzktdFZ6UTE5VTUtMXF2RkJv?oc=5",
+    "time": "12/16 10:19",
+    "category": "大盤/產業"
    },
    {
     "title": "NASDAQ 100年度換股出爐 法人：AI 商機從「賣算力」走向「賺收入」",
@@ -1435,25 +1554,11 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "魏哲家宣布台積電落腳德州經長：最先進製程一定留台灣| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Tb2ctRFZqMTJfc2pYNkZUbmZ6REFycDdQYnlHeGZGWWw0ZXVkX1VIWnlrR2lic1IxMVZMWklYbDhQU2tma2F1TGJtZ0c2NDI2RHhabXp6bkVudGM3aUE?oc=5",
-    "time": "12/16 10:00",
-    "category": "半導體/AI"
-   },
-   {
     "title": "美股拖累亞股 台股再殺千點 失守3萬5、台積也跌破二千",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9942833",
     "time": "12/16 09:53",
     "category": "國際/總經"
-   },
-   {
-    "title": "美德州州長：台積電選定布拉左斯郡設半導體新園區| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aM2c3VmktTVhLN0M1WGVsVU1wRmhxNWMzTEtnSHRscFpuUmU3VlRILTUtZC0zX2laSHBRVWtGMThpbC15X1BmRlh1cURFOGt2NWxXUDJ5aWFIaENUdlVJ?oc=5",
-    "time": "12/16 09:53",
-    "category": "半導體/AI"
    },
    {
     "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg",
@@ -1470,7 +1575,7 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台積電德州選址確定 台股早盤跌逾千點失守35000點",
+    "title": "台積電德州選址確定早盤挫 台股跌逾千點失守35000點",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FUXhKVFRyZ1c4UEJodWkwSkFiZGZtR2tiSHV0UGNRVFJMRVRyb3p0M3c5ci1PMUluVHBSMTQ3QnloYTVOaHMtSWxTSmxkeXg0MjE2VVp3bUF2bEdJVlE?oc=5",
     "time": "12/16 09:29",
@@ -1526,25 +1631,11 @@
     "category": "大盤/產業"
    },
    {
-    "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
-    "time": "12/16 09:09",
-    "category": "國際/總經"
-   },
-   {
-    "title": "12月16日盤前／輝達破底拖累 AI 族群 台股提防外資壓低結算 靜待轉折訊號",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9942693",
-    "time": "12/16 08:36",
+    "title": "美德州州長：台積電選定布拉左斯郡設半導體新園區| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aM2c3VmktTVhLN0M1WGVsVU1wRmhxNWMzTEtnSHRscFpuUmU3VlRILTUtZC0zX2laSHBRVWtGMThpbC15X1BmRlh1cURFOGt2NWxXUDJ5aWFIaENUdlVJ?oc=5",
+    "time": "12/16 08:20",
     "category": "半導體/AI"
-   },
-   {
-    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTF9Yd2pqWklCcmFJTzdDYmdUTXV4bFBuOThMTzlZcmNrY3dxNXBlNDlNdElqS040Vy14SnloekE2VU1jQVNBRERvVjh0NHhYOXNlcXVkaF9UN1YwY1AtUFptWGNPOTZmS05MYXZRZy1VNUpFUGQza0VDYWd6WU9pS0RndzFwSC1WUmp3TnRpMTBsd214YW5nYmJfMHZxWnRjWTI3bkJKX2RPLUJiYUVR?oc=5",
-    "time": "12/16 08:07",
-    "category": "大盤/產業"
    },
    {
     "title": "《基金》台股明年EPS成長率上看兩位數 逢低布局中小主動式ETF",
@@ -1575,25 +1666,18 @@
     "category": "國際/總經"
    },
    {
-    "title": "AI發展與利率走向籠罩不確定性 美股收盤盡墨 | 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tZVRkVENXRVphdXMwd3FrVGI1cU9zdUdnTlJEekx0aThPbFpLUFZ6WUlvMkhzNWFWRjA3N3Jsb0JJVE5QblB6MEpJWjU3Q2IzNXhjak1zQXA2Z1ZrX2c?oc=5",
-    "time": "12/16 06:18",
-    "category": "國際/總經"
-   },
-   {
-    "title": "台股三大利空夾擊 面臨35,442多空攤牌點 法人推演兩情境",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9942361",
-    "time": "12/16 03:08",
-    "category": "法人/籌碼"
-   },
-   {
     "title": "台股年底行情添變數？投信狂提198億創新高法人仍看下周反彈- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10OWxzSVFLU01jQTB6QXlnV1MtWTlmZUxDN25FQUQ2bTVsbmpGb1lYdjdFLU9Nc0VadUdPUUtRV05VMm91aEFHaHd2ZlJ1azcxMnZkVDJrdklSMk9DTzJJ?oc=5",
     "time": "12/16 03:00",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "逢低布局散戶搶撿台積電、ETF零股- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ra3U4bkY5ZGpzWlU2MnpnZnZMR3hWUlhDYllFcjhVWEJnY2taYUFlZFBEMW1oQVhtel9Td1Z2SFJIVUxXX3ZBMnlwUHNBY2dVbHd0T0Zpd1YxY2hoSVdV?oc=5",
+    "time": "12/16 03:00",
+    "category": "半導體/AI"
    },
    {
     "title": "台股ETF版圖洗牌！00919規模超車00878 10強排行榜一次看- 日報",
@@ -1610,45 +1694,10 @@
     "category": "大盤/產業"
    },
    {
-    "title": "逢低布局散戶搶撿台積電、ETF零股- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ra3U4bkY5ZGpzWlU2MnpnZnZMR3hWUlhDYllFcjhVWEJnY2taYUFlZFBEMW1oQVhtel9Td1Z2SFJIVUxXX3ZBMnlwUHNBY2dVbHd0T0Zpd1YxY2hoSVdV?oc=5",
-    "time": "12/16 03:00",
-    "category": "半導體/AI"
-   },
-   {
     "title": "投信基金規模 主動台股ETF逆勢稱冠 11月增逾647億！",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wNlVrY1pwNF9xQ01DcF9jY0JybjNpdEVPQ3M3U2Z1TE9Gd0xObXp4R2Y5eVl1MnJpak9oUjNJY1FPQ0JJM2xsUlZOSVVBUWVhYnBnNWdjM2dLckNoejQw?oc=5",
     "time": "12/16 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台積電股價滑落閃見1字頭 收盤驚險守住2,000元大關",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9942395",
-    "time": "12/16 02:46",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股持續籠罩沉重賣壓 八檔股價創高股 展現防禦力",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9942397",
-    "time": "12/16 02:42",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "AI 業務猛 麗臺11月獲利大增55倍",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9942017",
-    "time": "12/15 23:40",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "12檔法人連買股逆勢抗震 啓碁、可成等可望吸引避險資金進駐",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9942060",
-    "time": "12/15 23:39",
     "category": "法人/籌碼"
    },
    {
@@ -1783,64 +1832,29 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSE1ZTW1HZEpzSldISHkyeEs1T3JiX3dGb2h2eFlLb25TMUQ0YzRTOW1RdUJzVzZGejRYVzlwUzFWTXpZYUczTl9WbzlnZF9VQnJicnRtQWNUakdfUFRF?oc=5",
     "time": "12/15 14:17",
     "category": "半導體/AI"
-   },
-   {
-    "title": "12月台股期指跌1137點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40VV9ydTFwYWhzdzBmOENLdFFvbHVYRlhMTFNBWENoT1JZUEcweDVIRGY2QXhtVWpuRFl3WEpJX2Y3SVdJSDM1Mzl2LVpoTUd4RWxZWGVZNFlGMDVvZlE?oc=5",
-    "time": "12/15 14:02",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台積電下跌50元 台股收跌926點力守36000點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlaURqLUVJaHdERzlpell0aFQzbm04NkhHVHM5eVBkdy1kOEt2YTZweDR6X29MVmh0ZUxpeVFUT1puYWU2Tk9ISlhxTVcxQWRzS3VxOGtqSjFFM2tiLWc?oc=5",
-    "time": "12/15 13:56",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "曾喊台股5萬點永遠看不到！空頭大師回補多檔空單 獨留華星光揭不願翻多原因- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CdnltQy1ScXNQUXNDZkhxTEp6QVV2SmlIUTlMa3BlVkxTanhpQlAxRTZIQ2RKbnItck9zc0tHWE8xZDRwNlhnQzBNa0hqNkhqZjA3Tk9VaEdLR19VaEVr?oc=5",
-    "time": "12/15 13:55",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "US Satellite Firm Denies China Military Link After Taiwan Claims - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWjhaSDNBTDRNQnhDZW1WRzRKbG8zWEFqYmxNb01MSHM4TmR2aUxXeWoxbFZMRUN1VUJqUzdDOWlMbjBhbXNtdUlUMW4tSDlZTFk2bURYNUE1cEVPcnkyU0J5M21BWE9xMTlaUU9vZ2VhajlPZ1ZtdjZlajVTdlhERmE3VEVndmNaeXpyQ29BN01tZGp6MkNOLVhqYzJLeC1LN1ZoX1NWT2dSa1AtU2RHX0U4UTFvRlItOWdaMFNSQ2FPQ1JSLUh0WUliZ0xmUQ?oc=5",
-    "time": "12/15 13:53",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股跌926.11點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nNkNibW1OU0xfb1M1aXdteXFmRUlTdHdWc1JuLTgxMHc5NmhDQmg3dlN3WFIwblQtN09hczdhM09NVW1mNDBKcktOOEkzR2dORjhGenE5ZXAyc1VUV2c?oc=5",
-    "time": "12/15 13:48",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股重挫逾千點復華投信：行情震盪加大股債配置降低波動- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13a1lVMUJWUEV4eDNOMjlwY3BuWl9mUlNYSVBiVTlabjhsMHpmZ2hyMGRFZlhEa2VweHRmSENvVDliYjRlODZCeWlxQ0xNQkV0VTdtUGdWUGxZSjNLYlpF?oc=5",
-    "time": "12/15 13:34",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台股重挫拖累 新台幣午盤大跌1.24角、暫收33.164元",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wOXBuOUkwcy1rR0JEUmpTVm9nYW05YWgxVmo5a2FKemQwMGlVbExrVUxrUk10b29fNHdVUFUwRl93RVVQSF9DNTVVMHhoT3duVFdnZ2ZaT1VEb2ZCeV9n?oc=5",
-    "time": "12/15 12:41",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
    {
+    "category": "大盤/產業",
+    "title": "台股從跌逾千點到漲逾600點 收復36,000點 IC 設計九檔攻漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9943213",
+    "time": "12/16 11:36"
+   },
+   {
     "category": "半導體/AI",
-    "title": "魏哲家強調先進晶片需求龐大！台積電砸226億美元德州建廠獲逾2.6億美元補助- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSEY1VWJNckJrRHh6MENBUkFsQWN2enluNlNBVGs1ajF1LUlwUUdhMFFac0VlZzVjSzFERXBWSFl4Z21waVNsNVJCSnlpaktWVHRiTXI5alc0SDA3N2pr?oc=5",
-    "time": "12/16 10:19"
+    "title": "魏哲家宣布台積電落腳德州經長：最先進製程一定留台灣| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Tb2ctRFZqMTJfc2pYNkZUbmZ6REFycDdQYnlHeGZGWWw0ZXVkX1VIWnlrR2lic1IxMVZMWklYbDhQU2tma2F1TGJtZ0c2NDI2RHhabXp6bkVudGM3aUE?oc=5",
+    "time": "12/16 11:36"
+   },
+   {
+    "category": "國際/總經",
+    "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5",
+    "time": "12/16 10:24"
    },
    {
     "category": "法人/籌碼",
@@ -1848,20 +1862,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9942905",
     "time": "12/16 10:12"
-   },
-   {
-    "category": "國際/總經",
-    "title": "美股拖累亞股 台股再殺千點 失守3萬5、台積也跌破二千",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9942833",
-    "time": "12/16 09:53"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
-    "time": "12/16 09:42"
    }
   ]
  },
