@@ -9,7 +9,7 @@ from pathlib import Path
 TPE = timezone(timedelta(hours=8))
 WATCH = [("t00", "加權指數", "tse_t00.tw"), ("2330", "台積電", "tse_2330.tw"),
          ("2317", "鴻海", "tse_2317.tw"), ("3661", "世芯-KY", "tse_3661.tw"),
-         ("2412", "中華電", "tse_2412.tw")]
+         ("2395", "研華", "tse_2395.tw")]
 LEVELS = {"t00": 37000, "2330": 2000}
 THRESH = {"3661": 5.0}
 
@@ -20,14 +20,31 @@ def fetch():
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.load(r).get("msgArray", [])
 
+def _positive(values):
+    out = []
+    for x in values:
+        try:
+            v = float(x)
+        except (TypeError, ValueError):
+            continue
+        if v > 0:
+            out.append(v)
+    return out
+
 def price(q):
-    z = q.get("z", "-")
-    if z and z != "-":
-        return float(z)
-    bids = [float(x) for x in q.get("b", "").split("_") if x and x != "-"]
-    asks = [float(x) for x in q.get("a", "").split("_") if x and x != "-"]
+    # 漲停/跌停時 MIS 可能回傳 0.0000 或 "-"，0 不是現價，必須忽略，
+    # 否則會誤報 -100% 或把價格算成一半。
+    z = _positive([q.get("z", "-")])
+    if z:
+        return z[0]
+    bids = _positive(q.get("b", "").split("_"))
+    asks = _positive(q.get("a", "").split("_"))
     if bids and asks:
         return (bids[0] + asks[0]) / 2
+    if bids:
+        return bids[0]
+    if asks:
+        return asks[0]
     return None
 
 def main():

@@ -564,7 +564,7 @@ function renderHome(){
   const first=DATA.tiers.filter(t=>t.tier.includes("一"));
   document.getElementById("home-tiers").innerHTML=first.map(t=>
     `<div class="tier-chip"><span><b>${t.name}</b>（${t.code}）· ${t.type}</span>
-     <span>${fmt(t.close_1215,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span></div>`).join("");
+     <span>${fmt(t.close_latest,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span></div>`).join("");
   const ma20v=days.slice(-20).reduce((s,d)=>s+d.close,0)/20;
   const closes=days.map(d=>d.close); let g=0,l=0;
   for(let j=closes.length-14;j<closes.length;j++){const d=closes[j]-closes[j-1]; if(d>0)g+=d; else l-=d;}
@@ -612,7 +612,7 @@ function renderExtras(){
 }
 function openStock(code){
   const t=DATA.tiers.find(x=>x.code===code); if(!t) return;
-  const perf=t.close_1214?(t.close_1215/t.close_1214*100-100):0;
+  const perf=t.close_prev?(t.close_latest/t.close_prev*100-100):0;
   const strat=STRATEGIES.find(s=>s.codes.includes(code));
   const idx=DATA.days[DATA.days.length-1];
   const rel=perf-idx.pct;
@@ -624,7 +624,7 @@ function openStock(code){
       <button onclick="document.getElementById('stock-modal').classList.remove('show')">關閉</button>
     </div>
     <div class="stats" style="margin-top:16px">
-      <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_1215,2)}</div><div class="hint">12/15</div></div>
+      <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_latest,2)}</div><div class="hint">12/16</div></div>
       <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</div></div>
       <div class="stat"><div class="k">當週漲跌</div><div class="v ${cls(t.pct_week||0)}">${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"}</div></div></div>
       <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(t.pct_20d||0)}">${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"}</div></div>
@@ -669,7 +669,7 @@ function renderWatch(){
   document.getElementById("watch-list").innerHTML=w.length?w.map(x=>{
     const t=DATA&&DATA.tiers.find(t=>t.code===x.code);
     return `<div class="tier-chip"><span><b>${x.name}</b>（${x.code}）${t?" · "+t.tier:""}</span>
-      <span>${t?fmt(t.close_1215,2)+' <span class="'+cls(t.pct)+'">'+(t.pct>0?"+":"")+t.pct.toFixed(2)+"%</span>":""}
+      <span>${t?fmt(t.close_latest,2)+' <span class="'+cls(t.pct)+'">'+(t.pct>0?"+":"")+t.pct.toFixed(2)+"%</span>":""}
       <button onclick="removeWatch('${x.code}')">移除</button></span></div>`;}).join("")
     :'<div class="hint">還沒有自選股，輸入代號加入，或從梯級清單點股票加入。</div>';
 }
@@ -710,31 +710,31 @@ function renderDays(){
     <td class="ev">${d.event}</td><td class="hid">${d.hidden}</td></tr>`).join("");
 }
 const STRATEGIES=[
- {name:"核心進攻 · 半導體與 AI 供應鏈",color:"#2563eb",alloc:40,
-  stance:"跌最兇但基本面最強，營收普遍年增 50% 以上。分批承接龍頭，不追高波動小型 AI 股。",
-  entry:"外資連買 3 天＋指數站回月線，才加大部位；台積電守穩 2,000 為錨。",
+ {name:"核心進攻 · 半導體與 AI 供應鏈",color:"#2563eb",alloc:45,
+  stance:"12/16爆量V轉、ASIC與千金股領軍，基本面最強。配置由40%升至45%，分批承接龍頭，漲停股不追高。",
+  entry:"外資連買確認＋指數站回37,000與月線，才再加大；台積電守穩2,000為錨。",
   invalid:"月營收年增跌破 30%，或法說下修展望。",
-  codes:["2330","2317","3661","2345","2382","3231","3711","2301","3037","2303"]},
- {name:"防守收息 · 電信與金融",color:"#059669",alloc:30,
-  stance:"資金避風港，配息加低波動當組合穩定器；估值不便宜，創新高不追。",
+  codes:["2330","2317","3661","2345","2382","2308","3231"]},
+ {name:"防守收息 · 電信與金融",color:"#059669",alloc:25,
+  stance:"V轉日防禦資金退潮、相對落後，配置由30%降至25%保留穩定器角色；估值不便宜，創新高不追。",
   entry:"回檔到月線附近、殖利率回到合理區間。",
   invalid:"央行升息超預期，金融股先受壓（留意理監事會）。",
-  codes:["2412","3045","2890","2880","5871"]},
+  codes:["2412","3045","2890","5871"]},
  {name:"波段操作 · 航空與工業電腦",color:"#d97706",alloc:10,
   stance:"有題材但籌碼進出快，投信主導。短打不長抱，設好停利停損。",
   entry:"量增價揚才跟，量縮就退；投信連買確認。",
   invalid:"投信連賣、油價急漲、旺季結束。",
-  codes:["2610","2618","6757","2395"]},
+  codes:["2610","2618","2395"]},
  {name:"觀望等待 · 生技、傳產與 PCB",color:"#7a8699",alloc:0,
   stance:"估值太貴或景氣與關稅雙壓，只觀察不進場，等訊號轉強。",
   entry:"生技營收連續超預期、傳產原物料落底、PCB 法人回補。",
   invalid:"估值未修正前不因跌深搶進。",
-  codes:["6446"]},
+  codes:["6446","3037"]},
 ];
 function renderTiers(){
   const byCode={}; DATA.tiers.forEach(t=>byCode[t.code]=t);
   const bc=t=>t.includes("一")?"b1":t.includes("二")?"b2":"b3";
-  const tierOrder=t=>t.includes("一")?1:t.includes("二")?2:3;
+  const tierOrder=t=>t.includes("一")?1:t.includes("二")?2:t.includes("三")?3:4;
   document.getElementById("strategy").innerHTML=STRATEGIES.map(s=>{
     const stocks=s.codes.map(c=>byCode[c]).filter(Boolean)
       .sort((a,b)=>tierOrder(a.tier)-tierOrder(b.tier));
@@ -747,10 +747,10 @@ function renderTiers(){
       ${stocks.map(t=>`<div class="stock" data-code="${t.code}">
         <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
-        <span>${fmt(t.close_1215,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span>
+        <span>${fmt(t.close_latest,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span>
         <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}
     </div>`;
-  }).join("")+`<div class="hint">現金保留 20%，等指數站回月線＋外資連買確認後，再往核心進攻移動。</div>`;
+  }).join("")+`<div class="hint">現金保留 20%，等指數站回37,000與月線＋外資連買確認後，再往核心進攻移動。</div>`;
   requestAnimationFrame(()=>requestAnimationFrame(()=>
     document.querySelectorAll(".alloc i").forEach(i=>i.style.width=i.dataset.w+"%")));
 }
