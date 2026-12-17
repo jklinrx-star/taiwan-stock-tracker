@@ -713,8 +713,22 @@ function renderReports(){
 }
 let _intraCache={t:0,d:null};
 async function fetchIntraday(){
-  if(Date.now()-_intraCache.t<15000&&_intraCache.d) return _intraCache.d;
+  if(Date.now()-_intraCache.t<10000&&_intraCache.d) return _intraCache.d;
   const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
+  try{
+    const live=await (await fetch("https://twstocks.jklinrx.workers.dev/",{cache:"no-store"})).json();
+    const names={IX0001:"t00"};
+    for(const q of live){
+      const code=names[q.code]||q.code;
+      const price=q.price||q.close;
+      if(!price||!q.prev) continue;
+      const ex=d.quotes.find(x=>x.code===code);
+      const t=new Date(q.time/1000).toTimeString().slice(0,8);
+      const rec={code,name:ex?ex.name:code,price,pct:+(100*(price/q.prev-1)).toFixed(2),time:t,trial:false};
+      if(ex) Object.assign(ex,rec); else d.quotes.push(rec);
+    }
+    d.updated=new Date().toLocaleString("sv").slice(0,16)+"（即時）";
+  }catch(e){}
   _intraCache={t:Date.now(),d}; return d;
 }
 async function renderPreopen(){
