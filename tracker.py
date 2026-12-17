@@ -53,6 +53,23 @@ def price(q):
         return asks[0]
     return None
 
+def backfill(series):
+    """用 Yahoo 5 分鐘資料補齊自開盤走勢，排程漏跑也能自癒。"""
+    import urllib.parse
+    for code in list(series):
+        sym = "^TWII" if code == "t00" else code + ".TW"
+        u = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=1d&interval=5m"
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+            r = json.load(urllib.request.urlopen(req, timeout=15))["chart"]["result"][0]
+            pts = [[datetime.fromtimestamp(t, TPE).strftime("%H:%M"), round(c, 2)]
+                   for t, c in zip(r.get("timestamp", []), r["indicators"]["quote"][0]["close"]) if c]
+            if len(pts) > len(series.get(code, [])):
+                series[code] = pts
+        except Exception:
+            pass
+    return series
+
 def main():
     now = datetime.now(TPE)
     if now.weekday() >= 5 or not ("08:30" <= now.strftime("%H:%M") <= "13:35"):
@@ -87,6 +104,7 @@ def main():
             alerts.append(f"{now:%m/%d %H:%M} {name} {p:,.2f}，跌破 {LEVELS[code]:,} 關卡")
         if code != "t00" and abs(pct) >= THRESH.get(code, 3.0):
             alerts.append(f"{now:%m/%d %H:%M} {name} 盤中 {pct:+.2f}%，價格 {p:,.2f}")
+    series = backfill(series)
     out = {"updated": now.strftime("%Y-%m-%d %H:%M"), "quotes": quotes, "alerts": alerts, "series": series}
     Path("data/intraday.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(json.dumps(out, ensure_ascii=False))
