@@ -17,6 +17,14 @@ FEEDS = [
     ("Focus Taiwan", "https://news.google.com/rss/search?q=" + quote("Taiwan stocks OR TSMC site:focustaiwan.tw") + "&hl=en-US&gl=US&ceid=US:en"),
     ("Nikkei Asia", "https://news.google.com/rss/search?q=" + quote("Taiwan TSMC semiconductor site:asia.nikkei.com") + "&hl=en-US&gl=US&ceid=US:en"),
 ]
+
+from datetime import date as _date, timedelta as _td
+for _src,_site in [("中央社","cna.com.tw"),("工商時報","ctee.com.tw")]:
+    for _w in range(4):
+        _end=_date.today()-_td(days=7*_w); _start=_end-_td(days=7)
+        for _topic in ["台股 半導體 AI","台股 法人 外資 金融 航運"]:
+            FEEDS.append((_src,"https://news.google.com/rss/search?q="+quote(f"{_topic} after:{_start} before:{_end} site:{_site}")+"&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"))
+
 KEYWORDS = ["台股", "加權", "台積電", "外資", "投信", "法人", "半導體", "AI", "輝達", "Fed", "聯準會",
             "央行", "升息", "降息", "鴻海", "世芯", "中華電", "櫃買", "融資", "國安基金", "台指期",
             "Taiwan", "TSMC", "semiconductor", "Taipei", "Foxconn", "chip"]
@@ -74,7 +82,7 @@ def collect():
     items.sort(key=lambda x: -x["ts"])
     for it in items:
         it.pop("ts", None)
-    return items[:300]
+    return items[:600]
 
 def highlights(items):
     """重點摘要：各分類取最新一則，組成當下重點。"""

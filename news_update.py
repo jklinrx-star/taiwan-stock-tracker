@@ -14,7 +14,7 @@ for it in old + collect():
     merged[it["title"]] = it
 cutoff = (datetime.now(TPE) - timedelta(days=30)).strftime("%m/%d")
 items = sorted(merged.values(), key=lambda x: x.get("time", ""), reverse=True)
-items = [i for i in items if i.get("time", "")[:5] >= cutoff or i.get("time", "")[:2] > cutoff[:2]][:400]
+items = [i for i in items if i.get("time", "")[:5] >= cutoff or i.get("time", "")[:2] > cutoff[:2]][:1200]
 data["news"] = {"updated": datetime.now(TPE).strftime("%Y-%m-%d %H:%M"),
                 "items": items, "highlights": highlights(items)}
 p.write_text(json.dumps(data, ensure_ascii=False, indent=1))
