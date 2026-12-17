@@ -656,7 +656,7 @@ function openStock(code){ const mode=location.hash==='#intraday'?'live':'daily';
 async function drawDaily(code){
   const note=document.getElementById("intra-note"); let pts=[];
   try{const c=await (await fetch(`https://twstocks.jklinrx.workers.dev/?daily=${code}`)).json();
-    if(Array.isArray(c)) pts=c;}catch(e){}
+    if(Array.isArray(c)) pts=c.slice().sort((a,b)=>String(a[0]).localeCompare(String(b[0])));}catch(e){}
   if(pts.length<2){if(note)note.textContent="每日走勢載入中（Worker 需更新支援 daily）";return;}
   drawPts(pts,note,"每日收盤");
 }
