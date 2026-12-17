@@ -294,10 +294,6 @@ table{font-size:12.5px}td,th{padding:7px 8px;vertical-align:top}
 .stock{flex-wrap:nowrap}.stock .nm{white-space:nowrap}
 td{white-space:normal;word-break:break-all}
 #days-table td:nth-child(10),#days-table td:nth-child(11){min-width:180px;white-space:normal}
-.pack{border:1px solid var(--line);margin-bottom:10px}
-.pack-head{width:100%;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:transparent;color:var(--text);font-size:16px;text-align:left}
-.pack-body{display:none;padding:4px 16px 14px}
-.pack.open .pack-body{display:block}
 </style>
 </head>
 <body>
@@ -752,36 +748,50 @@ function renderReports(){
 
 async function renderPreopen(){
   const el=document.getElementById("preopen"); if(!el) return;
+  const po=DATA.preopen;
+  if(po && po.date===new Date().toLocaleDateString("sv")){
+    el.innerHTML=`
+    <div style="font-size:15px;margin-bottom:12px"><b>${po.stage}</b> · ${po.updated}<br>${po.index_note}</div>
+    ${po.items.map(t=>`<div class="stock" data-code="${t.code}">
+      <span><span class="badge ${t.weight>=15?"b1":"b2"}">${t.weight}%</span>
+      <span class="nm">${t.name}</span>（${t.code}）· ${t.type} · ${t.action}（08:00 版 ${t.weight_prev}%）</span>
+      <span>試撮 ${fmt(t.trial_price,2)} <span class="${cls(t.trial_pct)}">${t.trial_pct>0?"+":""}${t.trial_pct.toFixed(2)}%</span> · 量 ${t.trial_vol} 張</span>
+      <span class="rs">${t.reason}</span></div>`).join("")}
+    <div class="hint" style="margin-top:10px">現金 ${po.cash}%（08:00 版 ${po.cash_prev}%）。${po.summary}<br>${po.opening}<br>研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
+    return;
+  }
   let quotes=[];
   try{ const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
        quotes=(d.updated&&d.updated.startsWith(new Date().toLocaleDateString("sv")))?(d.quotes||[]):[]; }catch(e){}
   const qmap={}; quotes.forEach(q=>qmap[q.code]=q);
-  const byCode=c=>DATA.tiers.find(t=>t.code===c);
-  const PACKS=[
-    {name:"進攻型組合",cash:10,desc:"動能最強，適合看好反彈延續",items:[["2330",20],["3661",15],["2395",15],["2345",15],["2317",15],["2308",10]]},
-    {name:"平衡型組合",cash:20,desc:"進攻防守各半，預設推薦",items:[["2330",20],["2317",15],["2345",10],["2308",10],["2395",10],["3661",5],["2618",5],["2412",5]]},
-    {name:"防守型組合",cash:35,desc:"波動大時保本優先",items:[["2412",15],["2330",15],["2317",10],["5871",10],["3045",8],["2395",7]]}
-  ];
+  const scored=DATA.tiers.map(t=>{
+    const q=qmap[t.code];
+    let score=(t.tier.includes("一")?30:t.tier.includes("二")?18:6)
+      + Math.max(-10,Math.min(15,(t.pct_week||0)))
+      + Math.max(-8,Math.min(12,(t.pct_20d||0)*0.5));
+    let note=[];
+    if(q){ if(q.pct>3){score-=18;note.push("試撮跳空過大，不追");}
+           else if(q.pct>0.5){score+=8;note.push("試撮偏強");}
+           else if(q.pct<-2){score-=10;note.push("試撮偏弱");} }
+    if((t.pct_week||0)>12) note.push("當週漲多，留意追高");
+    return {...t,score,q,note};
+  }).sort((a,b)=>b.score-a.score).slice(0,8);
+  const tot=scored.reduce((s,t)=>s+Math.max(t.score,5),0);
+  scored.forEach(t=>t.weight=Math.round(Math.max(t.score,5)/tot*80));
   const idx=qmap["t00"];
   el.innerHTML=`
     <div style="font-size:15px;margin-bottom:12px">
       ${idx?`加權試撮/現價 <b>${fmt(idx.price,2)}</b> <span class="${cls(idx.pct)}">${idx.pct>0?"+":""}${idx.pct.toFixed(2)}%</span> · ${idx.time}`:
-      "盤前試撮 08:30–09:00 更新；三個組合包點開看比例與理由。"}
+      "盤前試撮 08:30–09:00 更新；非試撮時段顯示依前幾天表現的開盤推薦。"}
     </div>
-    ${PACKS.map((p,i)=>`<div class="pack">
-      <button class="pack-head" onclick="this.parentElement.classList.toggle('open')">
-        <span><b>${p.name}</b> · 現金 ${p.cash}%</span><span class="hint">${p.desc} ▾</span>
-      </button>
-      <div class="pack-body">
-      ${p.items.map(([code,w])=>{const t=byCode(code); if(!t) return "";
-        const q=qmap[code];
-        return `<div class="stock" data-code="${code}">
-          <span><span class="badge b2">${w}%</span> <span class="nm">${t.name}</span>（${code}）· ${t.tier}</span>
-          <span>${q&&q.price?fmt(q.price,2)+' <span class="'+cls(q.pct)+'">'+(q.pct>0?"+":"")+q.pct.toFixed(2)+"%</span>":fmt(t.close_latest,2)}</span>
-          <span class="rs">當週 ${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"} · 近20日 ${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"} · ${t.reason}</span></div>`;}).join("")}
-      <div class="hint" style="margin-top:8px">現金保留 ${p.cash}%，等確認訊號再加碼。</div>
-      </div></div>`).join("")}
-    <div class="hint" style="margin-top:10px">08:00 先給組合，08:45 試撮後調整。研究資訊，不是投資建議。</div>`;
+    ${scored.map((t,i)=>`<div class="stock" data-code="${t.code}">
+      <span><span class="badge ${i===0?"b1":"b2"}">${t.weight}%</span>
+      <span class="nm">${t.name}</span>（${t.code}）· ${t.tier}</span>
+      <span>${t.q&&t.q.price?fmt(t.q.price,2)+' <span class="'+cls(t.q.pct)+'">'+(t.q.pct>0?"+":"")+t.q.pct.toFixed(2)+"%</span>":fmt(t.close_latest,2)}</span>
+      <span class="rs">當週 ${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"} ·
+      近20日 ${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"} ·
+      ${t.reason}${t.note.length?"｜"+t.note.join("、"):""}</span></div>`).join("")}
+    <div class="hint" style="margin-top:10px">組合包共 8 檔占 80%，現金保留 20%。依梯級、當週與近20日表現、試撮強弱配比例；跳空過大自動扣分。08:00 先給組合，08:45 試撮後調整。研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
 }
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
