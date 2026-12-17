@@ -910,25 +910,25 @@ function renderDays(){
 }
 const STRATEGIES=[
  {name:"核心進攻 · 半導體與 AI 供應鏈",color:"#2563eb",alloc:45,
-  stance:"12/16爆量V轉、ASIC與千金股領軍，基本面最強。配置由40%升至45%，分批承接龍頭，漲停股不追高。",
-  entry:"外資連買確認＋指數站回37,000與月線，才再加大；台積電守穩2,000為錨。",
+  stance:"12/17跳空大漲站回38,000點，PCB/CCL、記憶體與權值領軍，配置維持45%；外資轉賣、未站上月線，不再加碼，漲停股不追高。",
+  entry:"外資現貨與期貨同步轉多＋指數站上月線約38,850點，才再加大；台積電守穩2,000為錨。",
   invalid:"月營收年增跌破 30%，或法說下修展望。",
-  codes:["2330","2317","3661","2345","2382","2308","3231"]},
- {name:"防守收息 · 電信與金融",color:"#059669",alloc:25,
-  stance:"V轉日防禦資金退潮、相對落後，配置由30%降至25%保留穩定器角色；估值不便宜，創新高不追。",
+  codes:["2330","2317","3661","2345","2382","2308","3037","2408","2301"]},
+ {name:"防守收息 · 電信與金融",color:"#059669",alloc:20,
+  stance:"防禦資金連日退潮（中華電逆勢下跌），配置由25%降至20%，只留穩定器與獲利居冠的富邦金；央行決議前不追高。",
   entry:"回檔到月線附近、殖利率回到合理區間。",
   invalid:"央行升息超預期，金融股先受壓（留意理監事會）。",
-  codes:["2412","3045","2890","5871"]},
+  codes:["2412","2881"]},
  {name:"波段操作 · 航空與工業電腦",color:"#d97706",alloc:10,
-  stance:"有題材但籌碼進出快，投信主導。短打不長抱，設好停利停損。",
+  stance:"研華、長榮航相對強，配置維持10%；籌碼進出快、投信主導，短打不長抱，設好停利停損。",
   entry:"量增價揚才跟，量縮就退；投信連買確認。",
   invalid:"投信連賣、油價急漲、旺季結束。",
   codes:["2610","2618","2395"]},
- {name:"觀望等待 · 生技、傳產與 PCB",color:"#7a8699",alloc:0,
-  stance:"估值太貴或景氣與關稅雙壓，只觀察不進場，等訊號轉強。",
-  entry:"生技營收連續超預期、傳產原物料落底、PCB 法人回補。",
+ {name:"觀望等待 · 生技、傳產與 PCB",color:"#7a8699",alloc:5,
+  stance:"生技出現連日漲停與營收跳升，配置由0%升至5%小量觀察；估值與併購效應未確認前不重壓。",
+  entry:"生技營收連續超預期且獲利轉正、傳產原物料落底。",
   invalid:"估值未修正前不因跌深搶進。",
-  codes:["6446","3037"]},
+  codes:["6446","1795"]},
 ];
 function renderTiers(){
   const byCode={}; DATA.tiers.forEach(t=>byCode[t.code]=t);
@@ -959,7 +959,7 @@ function renderTiers(){
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
         <span data-live="${t.code}">${liveCell(t.code,t.close_latest,t.pct)}</span>
         <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}</div>`:"";})()
-    +`<div class="hint">現金保留 20%，等指數站回37,000與月線＋外資連買確認後，再往核心進攻移動。</div>`;
+    +`<div class="hint">現金保留 20%，等指數站上月線約38,850點＋外資現貨與期貨同步轉多確認後，再往核心進攻移動。</div>`;
   requestAnimationFrame(()=>requestAnimationFrame(()=>
     document.querySelectorAll(".alloc i").forEach(i=>i.style.width=i.dataset.w+"%")));
 }
