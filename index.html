@@ -294,6 +294,10 @@ table{font-size:12.5px}td,th{padding:7px 8px;vertical-align:top}
 .stock{flex-wrap:nowrap}.stock .nm{white-space:nowrap}
 td{white-space:normal;word-break:break-all}
 #days-table td:nth-child(10),#days-table td:nth-child(11){min-width:180px;white-space:normal}
+.pack{border:1px solid var(--line);margin-bottom:10px}
+.pack-head{width:100%;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:transparent;color:var(--text);font-size:16px;text-align:left}
+.pack-body{display:none;padding:4px 16px 14px}
+.pack.open .pack-body{display:block}
 </style>
 </head>
 <body>
@@ -750,14 +754,24 @@ async function renderPreopen(){
   const el=document.getElementById("preopen"); if(!el) return;
   const po=DATA.preopen;
   if(po && po.date===new Date().toLocaleDateString("sv")){
-    el.innerHTML=`
-    <div style="font-size:15px;margin-bottom:12px"><b>${po.stage}</b> · ${po.updated}<br>${po.index_note}</div>
-    ${po.items.map(t=>`<div class="stock" data-code="${t.code}">
+    const pack=(title,cash,desc,items,open)=>`<div class="pack${open?" open":""}">
+      <button class="pack-head" onclick="this.parentElement.classList.toggle('open')">
+      <span><b>${title}</b> · 現金 ${cash}%</span><span class="hint">${desc} ▾</span></button>
+      <div class="pack-body">${items}</div></div>`;
+    const rows=items=>items.map(t=>`<div class="stock" data-code="${t.code}">
       <span><span class="badge ${t.weight>=15?"b1":"b2"}">${t.weight}%</span>
       <span class="nm">${t.name}</span>（${t.code}）· ${t.type} · ${t.action}（08:00 版 ${t.weight_prev}%）</span>
       <span>試撮 ${fmt(t.trial_price,2)} <span class="${cls(t.trial_pct)}">${t.trial_pct>0?"+":""}${t.trial_pct.toFixed(2)}%</span> · 量 ${t.trial_vol} 張</span>
-      <span class="rs">${t.reason}</span></div>`).join("")}
-    <div class="hint" style="margin-top:10px">現金 ${po.cash}%（08:00 版 ${po.cash_prev}%）。${po.summary}<br>${po.opening}<br>研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
+      <span class="rs">${t.reason}</span></div>`).join("");
+    const atk=po.items.map(t=>({...t,weight:t.code==="3661"?10:Math.round(t.weight*1.4)}));
+    const def=po.items.filter(t=>["2412","2330","2317","2395"].includes(t.code))
+      .map(t=>({...t,weight:t.code==="2412"?20:t.weight}));
+    el.innerHTML=`
+    <div style="font-size:15px;margin-bottom:12px"><b>${po.stage}</b> · ${po.updated}<br>${po.index_note}</div>
+    ${pack("進攻型組合",10,"動能優先，跳空股小量跟",rows(atk),false)}
+    ${pack("平衡型組合",po.cash,"預設推薦，試撮後調整",rows(po.items),false)}
+    ${pack("防守型組合",50,"保本優先，只留權值防守",rows(def),false)}
+    <div class="hint" style="margin-top:10px">${po.summary}<br>${po.opening}<br>研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
     return;
   }
   let quotes=[];
