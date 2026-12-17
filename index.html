@@ -320,7 +320,7 @@ body.light .block h3{color:#fff}
 <div class="panel" id="home-events"></div>
 </div>
 <div class="menu">
-<a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 20 秒更新，異常提醒</div></a>
+<a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 30 秒更新，異常提醒</div></a>
 <a href="#chart" class="cat-chart"><div class="t">走勢圖 →</div><div class="d">走勢、法人累計、每日漲跌、量價四種視角</div></a>
 <a href="#days" class="cat-days"><div class="t">每日資料 →</div><div class="d">逐日指數、法人、事件與隱藏訊號</div></a>
 <a href="#tiers" class="cat-tiers"><div class="t">梯級清單 →</div><div class="d">中長線與短線，分第一至第三梯隊</div></a>
@@ -640,9 +640,15 @@ async function drawIntraday(code){
   const note=document.getElementById("intra-note");
   let pts=[];
   try{
+    const c=await (await fetch(`https://twstocks.jklinrx.workers.dev/?candles=${code}`,{cache:"no-store"})).json();
+    if(Array.isArray(c)&&c.length>=2&&Array.isArray(c[0])) pts=c;
+  }catch(e){}
+  try{
+    if(pts.length<2){
     const y=await (await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${code}.TW?range=1d&interval=5m`)).json();
     const r=y.chart.result[0], ts=r.timestamp||[], cl=r.indicators.quote[0].close||[];
     pts=ts.map((t,i)=>[new Date(t*1000).toLocaleTimeString("zh-TW",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Taipei"}),cl[i]]).filter(p=>p[1]);
+    }
   }catch(e){}
   try{
     if(pts.length<2){
@@ -713,10 +719,11 @@ function renderReports(){
 }
 let _intraCache={t:0,d:null};
 async function fetchIntraday(){
-  if(Date.now()-_intraCache.t<10000&&_intraCache.d) return _intraCache.d;
+  if(Date.now()-_intraCache.t<20000&&_intraCache.d) return _intraCache.d;
   const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
   try{
-    const live=await (await fetch("https://twstocks.jklinrx.workers.dev/",{cache:"no-store"})).json();
+    const want=["IX0001",...((DATA&&DATA.tiers)||[]).filter(t=>t.tier!=="移除").map(t=>t.code)];
+    const live=await (await fetch("https://twstocks.jklinrx.workers.dev/?codes="+[...new Set(want)].join(","),{cache:"no-store"})).json();
     const names={IX0001:"t00"};
     for(const q of live){
       const code=names[q.code]||q.code;
@@ -724,10 +731,15 @@ async function fetchIntraday(){
       if(!price||!q.prev) continue;
       const ex=d.quotes.find(x=>x.code===code);
       const t=new Date(q.time/1000).toTimeString().slice(0,8);
-      const rec={code,name:ex?ex.name:code,price,pct:+(100*(price/q.prev-1)).toFixed(2),time:t,trial:false};
+      const tier=(DATA&&DATA.tiers||[]).find(x=>x.code===code);
+      const rec={code,name:ex?ex.name:(tier?tier.name:code),price,pct:+(100*(price/q.prev-1)).toFixed(2),time:t,trial:false};
       if(ex) Object.assign(ex,rec); else d.quotes.push(rec);
     }
-    d.updated=new Date().toLocaleString("sv").slice(0,16)+"（即時）";
+    const order=["t00",...want.slice(1)];
+    d.quotes.sort((a,b)=>order.indexOf(a.code)-order.indexOf(b.code));
+    const got=live.filter(q=>(q.price||q.close)&&q.prev).length;
+    const lastSeries=Object.values(d.series||{}).map(v=>v.length?v[v.length-1][0]:"").sort().pop()||"";
+    d.updated=new Date().toLocaleString("sv").slice(0,16)+`（即時 ${got} 檔`+(got<want.length?`，其餘走勢至 ${lastSeries}`:"")+"）";
   }catch(e){}
   _intraCache={t:Date.now(),d}; return d;
 }
@@ -861,7 +873,7 @@ async function loadIntra(){
       if(quotes.length) d={updated:new Date().toLocaleString("zh-TW",{hour12:false,timeZone:"Asia/Taipei"}),quotes,alerts:[]};
     }catch(e){}
     if(!d) d=await fetchIntraday();
-    document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）· 交易日 09:00–13:30 每 20 秒更新"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
+    document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）· 交易日 09:00–13:30 每 30 秒更新"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
     document.querySelector("#intra tbody").innerHTML=(d.quotes||[]).map(q=>`<tr><td>${q.name}（${q.code}）</td><td>${fmt(q.price,2)}</td><td class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</td><td>${q.time}</td></tr>`).join("");
     document.getElementById("alerts").innerHTML=(d.alerts||[]).map(a=>`<div class="alert">⚠ ${a}</div>`).join("");
   }catch(e){document.getElementById("intra-updated").textContent="盤中資料讀取失敗";}
@@ -924,7 +936,7 @@ if(window.Chart){
 document.querySelectorAll(".block h3").forEach(el=>{
   const eb=document.createElement("div"); eb.className="eyebrow";
   eb.textContent="LIVE TELEMETRY"; el.parentNode.insertBefore(eb,el);});
-route(); load(); setInterval(loadIntra,20000);
+route(); load(); setInterval(loadIntra,30000);
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 let deferredPrompt=null;
 window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;
