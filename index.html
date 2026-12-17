@@ -607,7 +607,7 @@ function renderExtras(){
      <span class="sector-bar"><i style="width:${Math.abs(s.pct)/max*100}%;background:${s.pct>=0?"#e11d48":"#059669"};${s.pct>=0?"left:50%":"right:50%"}"></i></span>
      <span class="${cls(s.pct)}" style="width:64px;text-align:right">${s.pct>0?"+":""}${s.pct.toFixed(2)}%</span></div>`).join("");
 }
-function openStock(code){
+function openStock(code){ const mode=location.hash==='#intraday'?'live':'daily';
   const t=DATA.tiers.find(x=>x.code===code); if(!t) return;
   const perf=t.close_prev?(t.close_latest/t.close_prev*100-100):0;
   const strat=STRATEGIES.find(s=>s.codes.includes(code));
@@ -627,11 +627,12 @@ function openStock(code){
       <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(t.pct_20d||0)}">${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">相對大盤</div><div class="v ${cls(rel)}">${rel>0?"+":""}${rel.toFixed(2)}%</div><div class="hint">大盤 ${idx.pct.toFixed(2)}%</div></div>
     </div>
-    <div class="block"><h3>當天時刻波動</h3>
+    <div class="block"><h3>${mode==="live"?"當天時刻波動（即時）":"每日收盤走勢（近3個月）"}</h3>
       <div class="panel"><canvas id="intra-chart" height="180" style="width:100%"></canvas>
       <div class="hint" id="intra-note">載入盤中走勢…</div></div></div>
     <div class="block"><h3>為什麼在這一梯隊</h3>
       <div class="panel"><p style="line-height:1.85;font-size:15.5px;margin:0">${t.reason}</p></div></div>
+    ${mode==="live"?`<div class="block"><h3>相關即時消息</h3><div class="panel" id="stock-news">載入中…</div></div>`:""}
     ${strat?`<div class="block"><h3>所屬戰略</h3>
       <div class="panel">
         <p style="margin:0 0 8px;font-size:16px"><b style="color:${strat.color}">${strat.name}</b> · 建議配置 ${strat.alloc}%</p>
@@ -649,7 +650,46 @@ function openStock(code){
       <br><span class="hint">這是研究資訊，不是投資建議，買賣前請自行評估風險。</span></p></div></div>
     <button class="active" onclick="addWatch('${t.code}','${t.name}')">加入自選股</button>`;
   document.getElementById("stock-modal").classList.add("show");
-  drawIntraday(code);
+  mode==='live'?(drawIntraday(code),loadStockNews(t)):drawDaily(code);
+}
+
+async function drawDaily(code){
+  const note=document.getElementById("intra-note"); let pts=[];
+  try{const c=await (await fetch(`https://twstocks.jklinrx.workers.dev/?daily=${code}`)).json();
+    if(Array.isArray(c)) pts=c;}catch(e){}
+  if(pts.length<2){if(note)note.textContent="每日走勢載入中（Worker 需更新支援 daily）";return;}
+  drawPts(pts,note,"每日收盤");
+}
+function drawPts(pts,note,label){
+  const cv=document.getElementById("intra-chart"); if(!cv) return;
+  const W=cv.width=cv.offsetWidth*2,H=cv.height=400,ctx=cv.getContext("2d");
+  const vals=pts.map(p=>p[1]),mn=Math.min(...vals),mx=Math.max(...vals);
+  const pad=(mx-mn)*0.12||1,lo=mn-pad,hi=mx+pad,L=110,R=W-40,T=36,B=H-56;
+  const X=i=>L+(R-L)*i/Math.max(pts.length-1,1),Y=v=>T+(B-T)*(1-(v-lo)/(hi-lo));
+  ctx.font="22px sans-serif";
+  for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4,y=Y(v);
+    ctx.strokeStyle="rgba(100,116,139,.25)";ctx.beginPath();ctx.moveTo(L,y);ctx.lineTo(R,y);ctx.stroke();
+    ctx.fillStyle="#94a3b8";const s=v.toLocaleString(undefined,{maximumFractionDigits:2});
+    ctx.fillText(s,L-ctx.measureText(s).width-10,y+7);}
+  const up=vals[vals.length-1]>=vals[0],col=up?"#f87171":"#4ade80";
+  ctx.save();ctx.beginPath();ctx.rect(L,T,R-L,B-T);ctx.clip();
+  ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(X(i),Y(p[1])):ctx.moveTo(X(i),Y(p[1])));
+  ctx.lineTo(X(pts.length-1),B);ctx.lineTo(X(0),B);ctx.closePath();
+  ctx.fillStyle=up?"rgba(248,113,113,.13)":"rgba(74,222,128,.13)";ctx.fill();
+  ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(X(i),Y(p[1])):ctx.moveTo(X(i),Y(p[1])));
+  ctx.strokeStyle=col;ctx.lineWidth=3.5;ctx.lineJoin="round";ctx.stroke();ctx.restore();
+  ctx.fillStyle="#94a3b8";
+  [0,Math.floor(pts.length/2),pts.length-1].forEach(i=>{const s=String(pts[i][0]).slice(5);
+    ctx.fillText(s,Math.max(L,Math.min(X(i)-ctx.measureText(s).width/2,R-ctx.measureText(s).width)),H-16);});
+  if(note)note.textContent=`${pts[0][0]}–${pts[pts.length-1][0]} · 高 ${mx.toLocaleString()} · 低 ${mn.toLocaleString()} · ${label} ${pts.length} 個點`;
+}
+async function loadStockNews(t){
+  const el=document.getElementById("stock-news"); if(!el) return;
+  try{const d=await (await fetch("data/news.json?t="+Date.now())).json().catch(()=>null);
+    const items=((d&&d.items)||DATA.news||[]).filter(n=>(n.title||"").includes(t.name)||(n.title||"").includes(t.code)).slice(0,5);
+    el.innerHTML=items.length?items.map(n=>`<p style="margin:0 0 10px;line-height:1.6"><a href="${n.url}" target="_blank" style="color:var(--text)">${n.title}</a><br><span class="hint">${n.source||""} ${n.time||""}</span></p>`).join("")
+      :"目前新聞庫沒有這檔的直接消息，看新聞頁重點摘要。";
+  }catch(e){el.textContent="消息載入失敗";}
 }
 async function drawIntraday(code){
   const note=document.getElementById("intra-note");
