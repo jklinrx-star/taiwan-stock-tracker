@@ -1487,13 +1487,13 @@
   }
  ],
  "news": {
-  "updated": "2026-12-18 05:39",
+  "updated": "2026-12-18 06:37",
   "items": [
    {
     "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-    "time": "12/18 03:51",
+    "time": "12/18 05:35",
     "category": "半導體/AI"
    },
    {
@@ -2190,13 +2190,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
-    "time": "12/17 11:08",
-    "category": "半導體/AI"
-   },
-   {
     "title": "台積電前進德州專家：Terafab與三星、英特爾將漸行漸遠| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xSWFFNk5Hemd0RFVaUndocVY0MExST29VRXlEek9nUmpjN0RMbjd5VkE3dXhFdllYN0tMMEJfRFRZaGVoLW1BT1ZyN1lrMHNyZUlrSGM4OWVaQzMyblE?oc=5",
@@ -2628,6 +2621,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/11074/9945023",
     "time": "12/17 05:11",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+    "time": "12/17 05:05",
     "category": "半導體/AI"
    },
    {
@@ -7958,18 +7958,18 @@
     "category": "半導體/AI"
    },
    {
+    "title": "台股逐洞賽｜多空攻防戰資金轉向航運、鋼鐵、生技等族群- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05NWx5ZWhqME5SSWMyMlJVT29BZmFialEzSm9YcjNxMmRrVl96dEtzTVZIZEhKcmg2dDBaR1I3XzNvdXMwc1Z3alJ4dHVxbUdtVDBETUVDUV8yY0lSQ21v?oc=5",
+    "time": "12/08 17:08",
+    "category": "航運/航空"
+   },
+   {
     "title": "台日半導體合作再升級 資誠攜手SEMI布局材料創新與供應鏈協作",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQk5lWGJLOFQwVkt3dktfV2RsSTZFSm1ZMWp5SGRzMVBfUENUUlVlckNDbldidVFIVXBXLV9WZjNTQlJhcVNlN1JDRTJUQlB5UFFHWWRlRU1KZw?oc=5",
     "time": "12/08 16:58",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股逐洞賽｜多空攻防戰資金轉向航運、鋼鐵、生技等族群- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05NWx5ZWhqME5SSWMyMlJVT29BZmFialEzSm9YcjNxMmRrVl96dEtzTVZIZEhKcmg2dDBaR1I3XzNvdXMwc1Z3alJ4dHVxbUdtVDBETUVDUV8yY0lSQ21v?oc=5",
-    "time": "12/08 16:00",
-    "category": "航運/航空"
    },
    {
     "title": "半導體ETF強勢突圍！6檔擠進台股績效前十強- 理財",
@@ -8042,20 +8042,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "《盤中解析》台股早盤大洗三溫暖！ 全場緊盯聯準會與黃仁勳動向- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kLS0wd1BDdzRXcU1fUHh4dHdGVkJtUGhNaExPZ2NveFVmWkp6dVVDUDAzTkkyeDB1WHRLREtRbVI5X2RPRGdhZVZ6cm0yS2tlRlV2dEJoMHRXRF9hNFZN?oc=5",
-    "time": "12/08 16:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "AI投資疑慮升溫台股反彈宜審慎- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SSzI1bjRLWE8zR1NpdkRKLUVZQlVOYmdrRG52TkQ1dzNOSWZyZGNCNmxTdS1FMnRsZ1ZBVUtBUlA3ZG1VTEpPcGpXa1hUdlZYVjcxUmtkWEp1cEdFaXlR?oc=5",
-    "time": "12/08 16:00",
-    "category": "半導體/AI"
-   },
-   {
     "title": "Stabilization fund vows to maintain stock market stability, says no pullback - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZEtUNUtId1hyYWdhVF8wQkx6YWduc01DS0NpZG1SbXlyQy1JeDVfWmpsMjY0OHdNWDJWSHZMWDVmUlpFQnlzaHRlTHE0U2d5czlqV3NMTQ?oc=5",
@@ -8105,6 +8091,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "《盤中解析》台股早盤大洗三溫暖！ 全場緊盯聯準會與黃仁勳動向- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kLS0wd1BDdzRXcU1fUHh4dHdGVkJtUGhNaExPZ2NveFVmWkp6dVVDUDAzTkkyeDB1WHRLREtRbVI5X2RPRGdhZVZ6cm0yS2tlRlV2dEJoMHRXRF9hNFZN?oc=5",
+    "time": "12/08 10:17",
+    "category": "國際/總經"
+   },
+   {
     "title": "輝達醜聞延燒美國會擬推3法案加嚴對中晶片管制| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MekQ1LVAydEpyeDVvdTB4dHZhRFppNkExenRQVXpudGtRZjhLZUYzb0x1S1lLZngwaVVqVHB3U0pCOUV6X21vbHJ4OG5oc0hRNGgwUFJvd0JZdXZFU3Qw?oc=5",
@@ -8123,6 +8116,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XWGFtWTVwQVFIMlllbnFyTDhfT3ZfSjBUaUxTcUdMWTdubFdoVFd2VzF1YmZ4NlhoeWdlZEg1alBxT2Nhb3E3dEh5ajI5RXZMQmgwMHZrV0lPMUJnX2c?oc=5",
     "time": "12/08 07:50",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI投資疑慮升溫台股反彈宜審慎- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SSzI1bjRLWE8zR1NpdkRKLUVZQlVOYmdrRG52TkQ1dzNOSWZyZGNCNmxTdS1FMnRsZ1ZBVUtBUlA3ZG1VTEpPcGpXa1hUdlZYVjcxUmtkWEp1cEdFaXlR?oc=5",
+    "time": "12/08 03:00",
     "category": "半導體/AI"
    },
    {
@@ -8147,17 +8147,17 @@
     "category": "半導體/AI"
    },
    {
+    "title": "《日股》AI、半導體股走弱，日經收跌0.54%",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02QS12WEhfcVJ1c09PQkpIeWVnSUVPcmVCRllMQzlEeTFod0Z3YjNuRzRhMExiMmRYQWR4ZlNuT0JqdFAtSlplSE5PWlFoLTd5ZGZKcTg4UGVkeDlkS1lR?oc=5",
+    "time": "12/07 16:37",
+    "category": "半導體/AI"
+   },
+   {
     "title": "前9月產值衝破1419億 AI引爆半導體化學材料商機自製率逼近6成",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DMDc5ZU9QTHZxbGY2b1B0ZnVVc1hZWkNXWnRxMHlZM3lxTzcycHJOZHpXR2hIR1NIMTNKRC1GeU95bFJCdExlVjhMS21ISm1qNzlqM09WZWtpR2hDbDNB?oc=5",
     "time": "12/07 16:18",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《日股》AI、半導體股走弱，日經收跌0.54%",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02QS12WEhfcVJ1c09PQkpIeWVnSUVPcmVCRllMQzlEeTFod0Z3YjNuRzRhMExiMmRYQWR4ZlNuT0JqdFAtSlplSE5PWlFoLTd5ZGZKcTg4UGVkeDlkS1lR?oc=5",
-    "time": "12/07 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9588,7 +9588,7 @@
     "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-    "time": "12/18 03:51"
+    "time": "12/18 05:35"
    },
    {
     "category": "法人/籌碼",
