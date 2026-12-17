@@ -416,6 +416,21 @@ body.light .block h3{color:#fff}
 <script>
 const fmt=(n,d=0)=>n==null?"—":Number(n).toLocaleString("zh-TW",{minimumFractionDigits:d,maximumFractionDigits:d});
 const cls=n=>n>0?"up":n<0?"down":"";
+let LIVE={};
+const liveCell=(code,close,pct)=>{const q=LIVE[code];
+  if(q) return `${fmt(q.price,2)} <span class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</span> <span class="hint">即時 ${q.time.slice(0,5)}</span>`;
+  if(close==null) return "—";
+  return `${fmt(close,2)} <span class="${cls(pct||0)}">${pct>0?"+":""}${(pct||0).toFixed(2)}%</span>`;};
+function refreshLiveSurfaces(){
+  document.querySelectorAll("[data-live]").forEach(el=>{
+    const t=DATA&&DATA.tiers.find(x=>x.code===el.dataset.live);
+    el.innerHTML=liveCell(el.dataset.live,t?t.close_latest:null,t?t.pct:0);});
+  const idx=LIVE["t00"];
+  if(idx){const n=document.getElementById("hero-num"),k=document.getElementById("hero-k"),pill=document.getElementById("hero-pill");
+    if(n) n.textContent=fmt(idx.price,2);
+    if(k) k.textContent=`加權指數 · 即時 ${idx.time.slice(0,5)}（外資/投信為昨日收盤）`;
+    if(pill) pill.textContent=`${idx.pct>0?"▲":"▼"} ${Math.abs(idx.pct).toFixed(2)}%`;}
+}
 let DATA=null, month="all", sortK="date", sortAsc=false, tierType="all", chartMade=false;
 function route(){
   const p=(location.hash||"#home").slice(1);
@@ -530,10 +545,10 @@ document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{
 function renderHome(){
   const days=DATA.days, last=days[days.length-1];
   document.getElementById("hero").innerHTML=`
-    <div class="k">加權指數 · ${last.date}（${last.weekday}）收盤</div>
+    <div class="k" id="hero-k">加權指數 · ${last.date}（${last.weekday}）收盤</div>
     <div class="big" id="hero-num">${fmt(last.close,2)}</div>
     <div class="row">
-      <span class="pill">${last.pct>0?"▲":"▼"} ${Math.abs(last.pct).toFixed(2)}%</span>
+      <span class="pill" id="hero-pill">${last.pct>0?"▲":"▼"} ${Math.abs(last.pct).toFixed(2)}%</span>
       <span>自高點 ${last.cum_pct.toFixed(2)}%</span>
       <span>外資 ${fmt(last.foreign)} 億</span>
       <span>投信 ${fmt(last.trust)} 億</span>
@@ -547,7 +562,7 @@ function renderHome(){
   const first=DATA.tiers.filter(t=>t.tier.includes("一"));
   document.getElementById("home-tiers").innerHTML=first.map(t=>
     `<div class="tier-chip"><span><b>${t.name}</b>（${t.code}）· ${t.type}</span>
-     <span>${fmt(t.close_latest,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span></div>`).join("");
+     <span data-live="${t.code}">${liveCell(t.code,t.close_latest,t.pct)}</span></div>`).join("");
   const ma20v=days.slice(-20).reduce((s,d)=>s+d.close,0)/20;
   const closes=days.map(d=>d.close); let g=0,l=0;
   for(let j=closes.length-14;j<closes.length;j++){const d=closes[j]-closes[j-1]; if(d>0)g+=d; else l-=d;}
@@ -606,8 +621,8 @@ function openStock(code){
       <button onclick="document.getElementById('stock-modal').classList.remove('show')">關閉</button>
     </div>
     <div class="stats" style="margin-top:16px">
-      <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_latest,2)}</div><div class="hint">${t.price_date||DATA.updated||""}</div></div>
-      <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</div></div>
+      <div class="stat"><div class="k">${LIVE[t.code]?"即時價":"最新收盤"}</div><div class="v">${fmt(LIVE[t.code]?LIVE[t.code].price:t.close_latest,2)}</div><div class="hint">${LIVE[t.code]?"即時 "+LIVE[t.code].time.slice(0,5):(t.price_date||DATA.updated||"")}</div></div>
+      <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(LIVE[t.code]?LIVE[t.code].pct:t.pct)}">${(LIVE[t.code]?LIVE[t.code].pct:t.pct)>0?"+":""}${(LIVE[t.code]?LIVE[t.code].pct:t.pct).toFixed(2)}%</div></div>
       <div class="stat"><div class="k">當週漲跌</div><div class="v ${cls(t.pct_week||0)}">${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(t.pct_20d||0)}">${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">相對大盤</div><div class="v ${cls(rel)}">${rel>0?"+":""}${rel.toFixed(2)}%</div><div class="hint">大盤 ${idx.pct.toFixed(2)}%</div></div>
@@ -691,7 +706,7 @@ function renderWatch(){
   document.getElementById("watch-list").innerHTML=w.length?w.map(x=>{
     const t=DATA&&DATA.tiers.find(t=>t.code===x.code);
     return `<div class="tier-chip"><span><b>${x.name}</b>（${x.code}）${t?" · "+t.tier:""}</span>
-      <span>${t?fmt(t.close_latest,2)+' <span class="'+cls(t.pct)+'">'+(t.pct>0?"+":"")+t.pct.toFixed(2)+"%</span>":""}
+      <span><span data-live="${x.code}">${liveCell(x.code,t?t.close_latest:null,t?t.pct:0)}</span>
       <button onclick="removeWatch('${x.code}')">移除</button></span></div>`;}).join("")
     :'<div class="hint">還沒有自選股，輸入代號加入，或從梯級清單點股票加入。</div>';
 }
@@ -722,7 +737,8 @@ async function fetchIntraday(){
   if(Date.now()-_intraCache.t<20000&&_intraCache.d) return _intraCache.d;
   const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
   try{
-    const want=["IX0001",...((DATA&&DATA.tiers)||[]).filter(t=>t.tier!=="移除").map(t=>t.code)];
+    const want=[...new Set(["IX0001",...((DATA&&DATA.tiers)||[]).filter(t=>t.tier!=="移除").map(t=>t.code),
+      ...getWatch().map(x=>x.code)])].slice(0,25);
     const live=await (await fetch("https://twstocks.jklinrx.workers.dev/?codes="+[...new Set(want)].join(","),{cache:"no-store"})).json();
     const names={IX0001:"t00"};
     for(const q of live){
@@ -737,11 +753,16 @@ async function fetchIntraday(){
     }
     const order=["t00",...want.slice(1)];
     d.quotes.sort((a,b)=>order.indexOf(a.code)-order.indexOf(b.code));
+    LIVE={}; for(const q of live){const price=q.price||q.close;
+      if(price&&q.prev) LIVE[names[q.code]||q.code]={code:names[q.code]||q.code,price,
+        pct:+(100*(price/q.prev-1)).toFixed(2),time:new Date(q.time/1000).toTimeString().slice(0,8)};}
+    const tierCodes=new Set(((DATA&&DATA.tiers)||[]).filter(t=>t.tier!=="移除").map(t=>t.code));
+    d.quotes=d.quotes.filter(q=>q.code==="t00"||tierCodes.has(q.code));
     const got=live.filter(q=>(q.price||q.close)&&q.prev).length;
     const lastSeries=Object.values(d.series||{}).map(v=>v.length?v[v.length-1][0]:"").sort().pop()||"";
     d.updated=new Date().toLocaleString("sv").slice(0,16)+`（即時 ${got} 檔`+(got<want.length?`，其餘走勢至 ${lastSeries}`:"")+"）";
   }catch(e){}
-  _intraCache={t:Date.now(),d}; return d;
+  _intraCache={t:Date.now(),d}; refreshLiveSurfaces(); return d;
 }
 async function renderPreopen(){
   const el=document.getElementById("preopen"); if(!el) return;
@@ -850,10 +871,20 @@ function renderTiers(){
       ${stocks.map(t=>`<div class="stock" data-code="${t.code}">
         <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
-        <span>${fmt(t.close_latest,2)} <span class="${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</span></span>
+        <span data-live="${t.code}">${liveCell(t.code,t.close_latest,t.pct)}</span>
         <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}
     </div>`;
-  }).join("")+`<div class="hint">現金保留 20%，等指數站回37,000與月線＋外資連買確認後，再往核心進攻移動。</div>`;
+  }).join("")+(()=>{const assigned=new Set(STRATEGIES.flatMap(x=>x.codes));
+    const rest=DATA.tiers.filter(t=>t.tier!=="移除"&&!assigned.has(t.code))
+      .sort((a,b)=>tierOrder(a.tier)-tierOrder(b.tier));
+    return rest.length?`<div class="strat" style="--c:#38bdf8"><h3>梯級清單 · 尚未歸入戰略</h3>
+      <div class="stance">新進梯級、戰略歸屬待盤後報告確認的標的，先即時追蹤不漏看。</div>
+      ${rest.map(t=>`<div class="stock" data-code="${t.code}">
+        <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
+        <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
+        <span data-live="${t.code}">${liveCell(t.code,t.close_latest,t.pct)}</span>
+        <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}</div>`:"";})()
+    +`<div class="hint">現金保留 20%，等指數站回37,000與月線＋外資連買確認後，再往核心進攻移動。</div>`;
   requestAnimationFrame(()=>requestAnimationFrame(()=>
     document.querySelectorAll(".alloc i").forEach(i=>i.style.width=i.dataset.w+"%")));
 }
