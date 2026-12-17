@@ -415,7 +415,7 @@ td{white-space:normal;word-break:break-all}
 <script>
 const fmt=(n,d=0)=>n==null?"—":Number(n).toLocaleString("zh-TW",{minimumFractionDigits:d,maximumFractionDigits:d});
 const cls=n=>n>0?"up":n<0?"down":"";
-let DATA=null, month="all", sortK="date", sortAsc=true, tierType="all", chartMade=false;
+let DATA=null, month="all", sortK="date", sortAsc=false, tierType="all", chartMade=false;
 function route(){
   const p=(location.hash||"#home").slice(1);
   const page=["home","intraday","chart","days","tiers","news","watch","report"].includes(p)?p:"home";
