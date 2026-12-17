@@ -587,7 +587,7 @@ function renderExtras(){
   const us=((DATA.extras||{}).us)||[];
   document.getElementById("home-us").innerHTML=us.map(u=>
     `<div class="stat"><div class="k">${u.name}</div><div class="v" style="font-size:20px">${fmt(u.price,2)}</div>
-     <div class="${cls(u.pct)}">${u.pct>0?"+":""}${u.pct.toFixed(2)}%</div></div>`).join("");
+     <div class="${cls(u.pct)}">${u.pct>0?"+":""}${u.pct.toFixed(2)}%</div><div class="hint">${u.date||""}</div></div>`).join("");
   const secs=((DATA.extras||{}).sectors)||[];
   const max=Math.max(...secs.map(s=>Math.abs(s.pct)),1);
   document.getElementById("home-sectors").innerHTML=secs.map(s=>
