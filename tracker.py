@@ -2,7 +2,7 @@
 """盤中追蹤：交易日 09:00-13:30 每 15 分鐘抓加權指數與第一梯隊個股報價，
 寫入 data/intraday.json，異常（關鍵價位/大漲跌）記入 alerts。
 資料來源：證交所 MIS 公開報價（可能延遲數分鐘）。"""
-import json, urllib.request
+import json, os, urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -30,6 +30,25 @@ def fetch():
         except Exception as e:
             print("fetch retry", attempt, e)
     return []
+
+def fetch_fugle(codes):
+    """Fugle 即時行情（需 FUGLE_API_KEY 環境變數）。"""
+    key = os.environ.get("FUGLE_API_KEY", "")
+    if not key:
+        return []
+    out = []
+    for code in codes:
+        sym = "IX0001" if code == "t00" else code
+        u = f"https://api.fugle.tw/marketdata/v1.0/stock/intraday/quote/{sym}"
+        try:
+            req = urllib.request.Request(u, headers={"X-API-KEY": key})
+            d = json.load(urllib.request.urlopen(req, timeout=15))
+            out.append({"c": code, "z": str(d.get("lastPrice") or d.get("closePrice") or "-"),
+                        "y": str(d.get("previousClose") or 0), "t": (d.get("lastUpdated") or "")[11:19],
+                        "b": "", "a": "", "pz": "-"})
+        except Exception as e:
+            print("fugle failed", code, e)
+    return out
 
 def _positive(values):
     out = []
@@ -83,7 +102,7 @@ def main():
         print("非交易時段，略過")
         return
     quotes, alerts = [], []
-    raw = fetch()
+    raw = fetch_fugle([c for c, _, _ in WATCH]) or fetch()
     series = {}
     try:
         old = json.loads(Path("data/intraday.json").read_text())
