@@ -706,7 +706,7 @@ async function renderPreopen(){
   const el=document.getElementById("preopen"); if(!el) return;
   let quotes=[];
   try{ const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
-       quotes=d.quotes||[]; }catch(e){}
+       quotes=(d.updated&&d.updated.startsWith(new Date().toLocaleDateString("sv")))?(d.quotes||[]):[]; }catch(e){}
   const qmap={}; quotes.forEach(q=>qmap[q.code]=q);
   const scored=DATA.tiers.map(t=>{
     const q=qmap[t.code];
@@ -729,7 +729,7 @@ async function renderPreopen(){
     ${scored.map((t,i)=>`<div class="stock" data-code="${t.code}">
       <span><span class="badge ${i===0?"b1":"b2"}">推薦 ${i+1}</span>
       <span class="nm">${t.name}</span>（${t.code}）· ${t.tier}</span>
-      <span>${t.q?fmt(t.q.price,2)+' <span class="'+cls(t.q.pct)+'">'+(t.q.pct>0?"+":"")+t.q.pct.toFixed(2)+"%</span>":fmt(t.close_1215,2)}</span>
+      <span>${t.q&&t.q.price?fmt(t.q.price,2)+' <span class="'+cls(t.q.pct)+'">'+(t.q.pct>0?"+":"")+t.q.pct.toFixed(2)+"%</span>":fmt(t.close_1215,2)}</span>
       <span class="rs">當週 ${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"} ·
       近20日 ${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"} ·
       ${t.reason}${t.note.length?"｜"+t.note.join("、"):""}</span></div>`).join("")}
