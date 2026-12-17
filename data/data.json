@@ -1426,8 +1426,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-17 12:16",
+  "updated": "2026-12-17 12:46",
   "items": [
+   {
+    "title": "TSMC plans US$22.6 billion 2nm chip fab in Texas - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TRmtXbkM1OE8xeWUxUEpLcjZOYWcyZHE2c1J1UkRKdkRueExoQ0FIU1RiWWNVakYtZXhPRGJ3Mm1kckJNRFRkYlhVajVvblllUGo5TzJ4OA?oc=5",
+    "time": "12/17 12:27",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "電子權值股領軍 台股飆漲逾1,433點重返38,000點",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haTFCejNOZWZBNHVyUGk1X3RGTndlbW92eHJ3MHpQUzRVcy1ha2Fid3RSTVJmeVp0NF9HbE1LbVZPSE9nUHZfQVF0Z1pxTVJEU1J2N2I5dFFZX0NwR1Q4?oc=5",
+    "time": "12/17 12:24",
+    "category": "大盤/產業"
+   },
    {
     "title": "台積電前進德州馬斯克Terafab可望成大客戶！專家曝三星、英特爾面臨新變數- 產業",
     "source": "工商時報",
@@ -1455,6 +1469,13 @@
     "link": "https://money.udn.com/money/story/5607/9945722",
     "time": "12/17 11:50",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkZPOHBUbjlsSmtuUXM0UGZaU1dhLWd3blBKNzNCdXZWVENwU1VRYUJrZHFzWkpleXFSVGRudW9ueDBIRXBLdmNJWWdIbDFzaTZHSjdJX2V3Z0tlMUdsYWt6ajFfVzl0RUFFbmtUTmtHU0Z6d0FCUWE3aVpyTXFkVC1sZ0dJb3Q5UjRFYV9zVks2X1g1Rm1aVnRPU0xNWkFRY3JVZ1M1eU1pT0dmUUJyQg?oc=5",
+    "time": "12/17 11:44",
+    "category": "大盤/產業"
    },
    {
     "title": "Shopline涉中資違法在台營運經部籲勿以假外資規避審查| 產經",
@@ -1520,13 +1541,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkZPOHBUbjlsSmtuUXM0UGZaU1dhLWd3blBKNzNCdXZWVENwU1VRYUJrZHFzWkpleXFSVGRudW9ueDBIRXBLdmNJWWdIbDFzaTZHSjdJX2V3Z0tlMUdsYWt6ajFfVzl0RUFFbmtUTmtHU0Z6d0FCUWE3aVpyTXFkVC1sZ0dJb3Q5UjRFYV9zVks2X1g1Rm1aVnRPU0xNWkFRY3JVZ1M1eU1pT0dmUUJyQg?oc=5",
-    "time": "12/17 10:56",
-    "category": "大盤/產業"
-   },
-   {
     "title": "多頭回神台指期強彈千點- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5paGtTNkhnQ3YzNTFrTU5uR0pSV1o3UFFfdTU2QlhCLXlKMUxFM0ZDVGRKR1R1R2ZaaEpxLU5HdzNZQm9GVi1HaTBLT1BHRHdJVHNVZllaZDVkT2dPZE00?oc=5",
@@ -1584,6 +1598,13 @@
    },
    {
     "title": "阮清華：股市穩定符國家利益盼有共識提高國安基金規模| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qWWNseTVGazRRVXlNeTBzVm9OVWVwaDRJYk5BcXVXR1V2bFpHd24yQ0pnWkpMbmR0dnBVWVRGb1dmSDNyNzB5NzdqcWdlNnZnZ0EwMzM4Ri01a2RzQ1E?oc=5",
+    "time": "12/17 10:32",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台股市值飆阮清華：國安基金5000億捉襟見肘盼有共識提高規模| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qWWNseTVGazRRVXlNeTBzVm9OVWVwaDRJYk5BcXVXR1V2bFpHd24yQ0pnWkpMbmR0dnBVWVRGb1dmSDNyNzB5NzdqcWdlNnZnZ0EwMzM4Ri01a2RzQ1E?oc=5",
     "time": "12/17 10:32",
@@ -2472,13 +2493,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
-    "time": "12/16 11:32",
-    "category": "大盤/產業"
-   },
-   {
     "title": "台積電赴美設廠再下一城 經長信心喊話：指數由黑翻紅、震盪逾1700點",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OcjctNGFlcVFZTFZmNThBazdaMGNKZktvRzJ4UzJNclRjUGZSWlowVnFLcWpleS0wTW9IcW9paHdmWUdhS0h4U20tcGlKZFl0VFhrZHpkb09sTXJBREtZ?oc=5",
@@ -2504,6 +2518,13 @@
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LanZtRWw5TXZESDQ5VFF2WDB2NjlIX2cxRnlIS2FHYTdEYUxyMk9NZGl1Mk9nWmppNFlkZ2ZDLTZkUmhfVXVuRVZ4N1pwcExpUEpBOEV3WmZreWtPdVFfVTBqTmx2UzlTQWZ5NEt3Y1RrOUNTdElR0gFfQVVfeXFMT2JQRGRFdUJRSThEaHhuVVFkWWFwcUFQOWJ5Z0NoMm45cDFsRUZUYXhkSDhvdjZQaTFqblE3cHNlbjBCZXJPV3BrTjRmVVo1dTNCbnh3VHcya2J0Q1hYd00?oc=5",
     "time": "12/16 11:24",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+    "time": "12/16 11:23",
     "category": "大盤/產業"
    },
    {
@@ -3347,6 +3368,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHRLMENqYUM0VmE0bnI5c3ZZZ2RRaW1LOEtPODBNdHlPT2JrOENUZnk0SHVCZ2VGMHhzMElHeVNfNTlrMFhGUVdXZnVXQnFKeXZFd0Vrd1hsMU85VWdvWm5ST3AxMGZURjZuN2duSm5LamxlcGtFa3NURjBIMHVpODR4VFc1bi1mZHZiNHNnbTIzVDA0M3ZEUmx0NmdOZ001YUJhX3lzTkxRUlBxNW9rM3FfNA?oc=5",
+    "time": "12/15 15:38",
+    "category": "半導體/AI"
+   },
+   {
     "title": "新加坡報告：明年經濟成長估3.8% AI泡沫為風險| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rWGNDWVNfRHlzUWlmVkpMWFdxRFFrR3RCOG9JMHdGRDBGS2swa2xWZlN6dG5KWXdhd1JMVW9URU14RHZQZkJOcHJQRVhmLURWWFhMWnoxbGF3Z3Ffd1J3?oc=5",
@@ -3860,7 +3888,7 @@
    {
     "title": "AI伺服器商機持續擴大！緯創、鴻海搶單告捷廣達、仁寶、英業達同步受惠- 日報",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aMWY5VU1HemZXSkZ2MHRKTnJpTmJkMVNPTUxBdEZKQnJvVVRhQXR3eko4MXBvMVhZb2dfWVdualI4VWtQRlFvdWJKYXZ4eEp6WllqeTJKM1VWMUx3WDlR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxc0NkTkkxVlB1SkZnNDBVUHAtdjQwNVZyY2hreWR3Z2dhV3FXTUFvTS1IdHpIMTNlS2NnRGlSOEltRWg2ckpkOHRwZGgxUThUeTk4bVowczV5dnpvQVZB?oc=5",
     "time": "12/15 03:00",
     "category": "半導體/AI"
    },
@@ -5818,6 +5846,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Cactus and chips is TSMC's Arizona special dish - Nikkei Asia",
+    "source": "Nikkei Asia",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN3B5Z19nNlJkdFRkaHNfR2x1dExMcXVJdTRxVEdLT25CVlBzbWdEeWs0YVljX1VkcURrY2o0MFJaeklkZDdmTFhxdURGR2hZUEVXTXp5Y0NjS0lkcHhMVTFkUFllSWtueHlUZTZWS3hoRXRuLUw2LVpwb1ZHUUtDYTM3cHlpVUE?oc=5",
+    "time": "12/10 16:46",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台股逐洞賽｜短線尚未擺脫修正壓力待市場出現明確轉折訊號- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81SUEwNUg5b1FtRUluME90WGUtX2g1TVYtZXhWMUxGTHlZX0JqQzVEeFMydnhZQkd1cHJSTDl6QWU2ampNREJSbkRLTl9oQkhEZ0RYUFBFV0pkWUFEeFU0?oc=5",
@@ -6175,6 +6210,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "《半導體》聯發科AI大單吃不完！第二ASIC專案更猛 外資喊7100元",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1INkZGMXNVOHJiemd5Z09nQ3NxSUFEUFVsdHB6M3piOEczRE1XOUw4OXF2WXB1SkV0c2IwNkpxOGlHdTJ0M0tZdGp6R0ZNLTE2dWlVdl9TT0pERzc5WHdR?oc=5",
+    "time": "12/10 09:34",
+    "category": "半導體/AI"
+   },
+   {
     "title": "台股早盤強彈逾900點收復39000關卡台積電衝2160元秒填息| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WT2RQd3VJcmlXRXFoSnZtVzVfRVRZQ2xZQmxkVE9vWElKQkFuWlU2UFRUTVMtc3pxS1FZbF9pYTU2bl9NN3hrMC1ZZTVObmVvRGRCdUhlRUtMazNFaUE?oc=5",
@@ -6287,6 +6329,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "中山大學半導體學院進駐棧六庫陳其邁：人才是產業關鍵| 地方",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NmdaaF9CRVRpNGVvemxoSlRzOWY4b0kyM1FGWEVvMDZOaEx4NVBFQUZfNmhyVlN5Ymd4R2c3ZWIxT3Zvc0N5VzgzSWtMc1dBMjc5Y1gwMURqcW9YS1Bz?oc=5",
+    "time": "12/09 15:03",
+    "category": "半導體/AI"
+   },
+   {
     "title": "《半導體》AI大單火力猛！創意營收再登頂股價上演反攻秀- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UbWV6eGJ3QWtBempqX3pqS3U2YmVieVBSVFJKYTMtb3pOLUhnX2VVdktvZzdmNFk4VHNIdUlwaGQ4WGpXb2dubkdId0U0cTlMcWNYNXk5cWg5dWU1MGZn?oc=5",
@@ -6299,6 +6348,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNE5GUG14bEk2LXFsNERLMmltNU5IUFdaRTh4cFNPSFRfNHd3ZnhFVk5DV3dHXzYyTDc4ZWMxZnhfQ3FONTUxQW9fb2NmMGQ5M2ZnMUJvM3Y1QkJNM3c?oc=5",
     "time": "12/09 11:54",
     "category": "半導體/AI"
+   },
+   {
+    "title": "觀望氣氛升溫台指期早盤跌勢擴大- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92X3R2MHhZYVI0TE10TEJwUnFBSXJBeWF1N0ZrQk5nU1ludXFKUmhlaVMxWnA5Z3MyOS1DMVp1MkZZTGkxNm1IZ3dGN01QNU1Ia3JIVzVvN3ZqLXp3WkJv?oc=5",
+    "time": "12/09 10:49",
+    "category": "法人/籌碼"
    },
    {
     "title": "《光電股》能率攜手日系大廠巴川控股切入半導體與AI散熱材料領域- 證券",
@@ -6336,6 +6392,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "台股逐洞賽｜多空攻防戰資金轉向航運、鋼鐵、生技等族群- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05NWx5ZWhqME5SSWMyMlJVT29BZmFialEzSm9YcjNxMmRrVl96dEtzTVZIZEhKcmg2dDBaR1I3XzNvdXMwc1Z3alJ4dHVxbUdtVDBETUVDUV8yY0lSQ21v?oc=5",
+    "time": "12/08 17:08",
+    "category": "航運/航空"
+   },
+   {
     "title": "台日半導體合作再升級 資誠攜手SEMI布局材料創新與供應鏈協作",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQk5lWGJLOFQwVkt3dktfV2RsSTZFSm1ZMWp5SGRzMVBfUENUUlVlckNDbldidVFIVXBXLV9WZjNTQlJhcVNlN1JDRTJUQlB5UFFHWWRlRU1KZw?oc=5",
@@ -6347,6 +6410,13 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11T0J0SGx0blFDcmFGZVVGUnRoMjNUV2txS2ctYV9WUjJkVGh6UVdsY3Y1VHRqQ0pZV2RmakEyYzRVVmUzTkxJYTdPLXQ4Zm12UWZaVzVZOC1CNGhIYkFF?oc=5",
     "time": "12/08 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《港股》華爾街投銀點火 AI股、晶片股衝高 恆指暫漲0.87%",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yYkNuTkNKMHd4T2tuZ01iSG92UUVpZUdJcnRhS0tlRnZVY1N0aTEtcmp4a3ZxWVhyb3Vfa0tjTWh2ZnZfbUtmczNTZjI0OFQ5OVAxM2ZELVR3bWtmeGRZ?oc=5",
+    "time": "12/08 12:30",
     "category": "半導體/AI"
    },
    {
@@ -6369,6 +6439,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RWVM2LWxxOFk1Rk1ULTNZVEdRaVM0SHlIWW9OeURzYmJUdnV1dFh2TkxMSkRSaGZaWkdkY0tVd2NlQTBna1ptSjFUMjE3cVhoZW9EYzlrSkRPVm15UFE?oc=5",
     "time": "12/08 09:20",
     "category": "大盤/產業"
+   },
+   {
+    "title": "AI族群承壓法人：台股關注輝達事件後續發展- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTVNTMHRQUWQzUVBUYzZqdEQ3LVZIZHJZb0trVUtTVDFTQjNiSlBOcEdxZGxGWkFyMW9jR3NqVF9ucFFBcE5IUUNCaC14dVh4OUc5WHBEMnVOcW1MN1dn?oc=5",
+    "time": "12/08 08:56",
+    "category": "半導體/AI"
    },
    {
     "title": "AI族群承壓法人：台股關注輝達事件後續發展| 證券",
@@ -6430,7 +6507,21 @@
     "title": "台積電收史上第3大跌點 台股重挫2077點失守39000點",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JUVF1TWJiWFJRUmQ3b3JtTkF5RW9iQUZIdDR0RS1MTGtqcXd2OEpzLWY1d1BqcVlWb0xEOG9URnhzaE9ESWhYcXo0cUd4dG9aTl9OOFdGVTdyUm12ekE?oc=5",
-    "time": "12/07 14:56",
+    "time": "12/07 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股40K保衛戰開打！輝達利空未散高盛送暖喊買台積電、世芯等7大台廠- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wTWVSNWEzUjJjUXkxOEY5aW9ibTV5Wnd6VUJycFh0MTlvMGg3NmNCY3I3bkh5T1BtbFN6VFJicFlNVWZ5ck1zY1I1VXVPcXFKTFJNUUNIcktKWFhtM09N?oc=5",
+    "time": "12/07 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《半導體》AI算力競賽進入下半場！聯發科、世芯-KY迎順風- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12RGlPeWQtX1h6eWs4NFBBS0tlcEpkeHRBcDRNQWlkdVhhMDRkOVZWeHo2aTRFVmFqM1A5d1hpRDBLRm5GMlFJMDdzZ2tnTXY1WFJaT0dKRUg5d3dCUjh3?oc=5",
+    "time": "12/07 10:34",
     "category": "半導體/AI"
    },
    {
@@ -6439,6 +6530,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlY0IwVlFkZURWMlVtbEVpaW5xaEprMXYyZDdaZzlqcElTbTFyYlg4NC1kSW54aXdqN2VTUkN3VnVTUWxid2FPMHNGd1JyZW14RU9JWEd0TnhkZ1F1VVNV?oc=5",
     "time": "12/07 07:16",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股回神主動ETF表現更勝一籌- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoUzM4aHFybUJQUWhHVUdzT3ZrZXZPSUZBYllzWjduTXlKc3k1aGxVT2ZLUFJ0Q25kZjk2cDJmaGdvTUl6ZFB0dktpdE1jRGYxb0JHaDVaYm40SmVhcnFR?oc=5",
+    "time": "12/07 03:00",
+    "category": "大盤/產業"
    },
    {
     "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg.com",
@@ -6476,11 +6574,25 @@
     "category": "大盤/產業"
    },
    {
+    "title": "摩爾定律走到盡頭！高盛揭AI半導體下一波暴利藏在這5大領域- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZeTlkdktsZF9jVmtFNGhQRnd2NjdEWHZKMHc4WU1MbXVFRnJIMnpVNUJNVEtOcTYtOXRvcVR1Y2ZhZjlJSXZsN2xVWTFZRjhnbGlJQ0dIZThEZjJEcjFZ?oc=5",
+    "time": "12/06 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "台股該換打法了！專家看AI狂牛變慢牛謝金河揭2027投資守則- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQW5nSG43UUhRT2lIYkEzeDhPaWtOYmpQZ0xUR2F3OGdsdVpYVHcxb0tVbDRkOU10U1pXTGlaeUtnOVB0dDdRbnk4UVJqSWZOWGFDcWluN0VxUlZyZHU4?oc=5",
     "time": "12/06 07:18",
     "category": "半導體/AI"
+   },
+   {
+    "title": "東陽本土法人加持- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RZEFJV1JkdkI4RmR5MXlqTUFPeGlyTzktSlJfX1NlcXNxeThNSG1RZTFiX0ljVjZBd2Jma2JFbzNVaVNBa0NfbExwXzdHemE0M1RMV2piNHlyMmVoOEc0?oc=5",
+    "time": "12/06 03:00",
+    "category": "法人/籌碼"
    },
    {
     "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
@@ -6502,6 +6614,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91VWRldERqRjRZRnoyNENmLXlhdjRWaXNYRFJHb0E4WUJSVllvQ2JUN0YwVkhNUlVxdlc4T0drV0I4dEhTYzhpa0ZSMzNpZmhFakRNSHM5N2ozMzNqM3JJ?oc=5",
     "time": "12/05 16:00",
     "category": "半導體/AI"
+   },
+   {
+    "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing - Nikkei Asia",
+    "source": "Nikkei Asia",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDhsVDZNeFpNSjNsNG04OW9tZ2k5b2QzcHFxSF9fRFBJYU80bGN1OW5SdUJnbWxkOHFXR293UjJwaEpQcjk5Y3VzVU5BMkpleVhPMFZPZFRUaHg3cnFiM0hZdkpETDBnb2ZoOEJ1UUlHcjRUOFByNmJhSi1EU2RMMHdKTi12YlMyQjBUcE95Rmo3eXI2SjdBQTE3ZnNvbUF0Z2ktd1hTZzlaYk5DVmpIUEdzR1lDSHlBbWU4?oc=5",
+    "time": "12/05 16:00",
+    "category": "大盤/產業"
    },
    {
     "title": "台經社深度剖析NVIDIA治理風暴與台灣AI供應鏈洗牌契機",
@@ -6564,6 +6683,34 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wb1hMd3BUa0pSLUp0QUtwdWRjLTR0MUZoczNzSEF6WWxuaU0zUFl6VGNEVUZlV1JkZ1R3ZkJjVTZRN2ZXU3dTS29EZDhoWmtWUUt3UWptM0tHYVV0RHAw?oc=5",
     "time": "12/04 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "摩根大通看好台、韓持續受惠AI投資擴張| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KcXlZM0duQ2lGamVhQnRXWTNkNjNwVU1Fa2V6UWVFMjBrTTgtb1JaYUZ0REdsYlcxRm52b1NRRE9YRFVTSDhmNElpSTJUcE54LTN0MHlvRjRNYjQ0bkNj?oc=5",
+    "time": "12/04 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "追價意願不足台指期開高走低- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaSzdSVmVpMjVUUnN3Qm1OeTJCV1F0bmRHSWE2dXJ4NEp5S3J2THphNHdRZ3FFZ0gwakxoY21lUWlxcE54OHJIcjdhYVpOSWJ1aWFXZ2dhZ2F3aVJKTHhB?oc=5",
+    "time": "12/04 16:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "《熱門族群》AI晶片供不應求到2028！外資點名台積電、聯發科四大首選- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZWV2U1lwZ19POEYxS3pDd19PcllIQkNfLUs3YWJhcEtRQkVmTUt1SVVpX2hZNjlaSzFTN3F0QXR2UG9jVkRtdTZlWHJ4Q3Jxa3dJaGxxeFRFdHVqU3pN?oc=5",
+    "time": "12/04 13:09",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《半導體》世芯-KY一路旺到2028年!外資首評買進、喊價5774元",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTRm5FeUVuaWNCa2p1Rk9vTGdMV3FPY3R4bVg4UFNXbFR2Q3gyNHRvYU1PVkxhU1A2MFdZcDFTN1ZjUXVnLXM2eF9haFA5YThJNl9PX2VlUGY4ZlItR2tr?oc=5",
+    "time": "12/04 09:49",
     "category": "半導體/AI"
    },
    {
@@ -7402,6 +7549,13 @@
   ],
   "highlights": [
    {
+    "category": "大盤/產業",
+    "title": "TSMC plans US$22.6 billion 2nm chip fab in Texas - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TRmtXbkM1OE8xeWUxUEpLcjZOYWcyZHE2c1J1UkRKdkRueExoQ0FIU1RiWWNVakYtZXhPRGJ3Mm1kckJNRFRkYlhVajVvblllUGo5TzJ4OA?oc=5",
+    "time": "12/17 12:27"
+   },
+   {
     "category": "半導體/AI",
     "title": "台積電前進德州馬斯克Terafab可望成大客戶！專家曝三星、英特爾面臨新變數- 產業",
     "source": "工商時報",
@@ -7414,13 +7568,6 @@
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVVXWG9XOWVpQWFsN19odnRTSUNZWmhYUzBtdWhPSVNMX1RXUTdQbkI0cXB6SkZBNk9uTlRpa3QwSDZwZV9VVDRZMHFBUHpfcGJuNWFBSGNxXzRBWWdidU8xRUg3Wi10YzFod0lHcmRLQzl6TmF5VVpNcnVNaTk3bdIBX0FVX3lxTE52WWRKbkFvdEhMVVViZDVuQ2RWdlJEWUR1SkVCNHBqVlJrY3FsbkhIcUpIZ0pZSXE5ckFhWG53TGxXa3ZNTG1RbndVUW1TdlR0SHRlQkRGZzlHZFA4aU1J?oc=5",
     "time": "12/17 11:54"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "電子權值股領軍　台股飆漲逾1433點重返38000點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9945511",
-    "time": "12/17 11:00"
    },
    {
     "category": "國際/總經",
