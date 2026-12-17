@@ -1487,8 +1487,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-18 01:36",
+  "updated": "2026-12-18 02:44",
   "items": [
+   {
+    "title": "Character.AI gets court approval to sell its business for $25 million - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5",
+    "time": "12/18 02:26",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Nvidia shares jump as Lutnick defends China chip controls - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
+    "time": "12/18 02:24",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
+    "time": "12/18 01:39",
+    "category": "大盤/產業"
+   },
    {
     "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case - Reuters",
     "source": "Reuters",
@@ -1574,6 +1595,20 @@
     "category": "國際/總經"
    },
    {
+    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
+    "time": "12/17 20:02",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5",
+    "time": "12/17 19:49",
+    "category": "大盤/產業"
+   },
+   {
     "title": "外資轉賣超96億元　減碼主動式ETF與金融股",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9946949",
@@ -1620,6 +1655,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rbmdhUXhsbW45Q3FhZEVYbzRtTDFCVWwtbEFRdERVekkwZWFnYnEtc0FLR2JBbGNFeGUycTVYX0hLeFhoYTV5NTJmbThhd0xPWjNHYzdDMFhyb0VFNVE?oc=5",
     "time": "12/17 18:26",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlE2MkJOQzVnd0M4U3o5aUplYktCYUctU0xFOHRSOWo2V1NpdTVuSzZUN1lXaEtFQmtZVVIwRlBzdVpOSnFhNlZ6Vk5IMDBiYzl6T1pJaWJ0SUU2RlMxb01XTlFxMTRjMXNNNHQ0UlFSc1pSaWVfdnIzNXRqM2tKRi01bEVNMFR1cEhjOTQtLTBtZkFpb2NRSmtR?oc=5",
+    "time": "12/17 18:23",
     "category": "大盤/產業"
    },
    {
@@ -1700,6 +1742,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Taiwan's Kinmen islands, a Cold War relic on the frontline with China - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0hVMC1sSFVRZ3dndnBsMjdUa3dvY1JMZkFTaFQxb3VmMXJjQWlYNXd1VkN6UEpnMVhSWDRmTE5waE5YVkw4V1owZVBNUzdVTTJIOVJ0LV9ON2NEbnR3bGRXWlZjeU5JYjA4cGRtcTJ3TlU5S1l4SlR4Z3N4LWFFQlNuaXIxTWl5X014dTZadUZmQ3Brak9BR1liWFNRbkNSLUtZc0c1VjlDZw?oc=5",
+    "time": "12/17 16:43",
+    "category": "大盤/產業"
+   },
+   {
     "title": "政院設小組護草鴞棲地沙崙園區最快明年第3季交地台積電| 政治",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4WC1BY3FUMjFfdHdVVU9abjBndmhKOVU0NE9fbk9XckEzVGRhNm9mekwwaGJ3ekYwcHE0RWQ2WXMxTXFmbTE2TTVYTnl0Y0p2cGtBbFF1YlNHQ054X204?oc=5",
@@ -1733,6 +1782,13 @@
     "link": "https://money.udn.com/money/story/5607/9946373",
     "time": "12/17 15:37",
     "category": "大盤/產業"
+   },
+   {
+    "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+    "time": "12/17 15:23",
+    "category": "半導體/AI"
    },
    {
     "title": "市場對AI領域恢復樂觀態度日股收漲| 證券",
@@ -1838,6 +1894,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yTF91YURKUzFOOFQ5TFVWYV94aTk2WGhUblRDc3hNR0NreUNSV09WMFFvRDNPU0ZKZVlod1dIc3JqSkZWck5HNmpXVGVEX05BZ3hmOGpJWFU1UGwwcVE?oc=5",
     "time": "12/17 14:08",
     "category": "大盤/產業"
+   },
+   {
+    "title": "Databricks' valuation soars to $236 billion as investors chase AI growth - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5",
+    "time": "12/17 14:07",
+    "category": "半導體/AI"
    },
    {
     "title": "《半導體》營運展望樂觀台勝科落底強彈- 證券",
@@ -2020,6 +2083,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5haTFCejNOZWZBNHVyUGk1X3RGTndlbW92eHJ3MHpQUzRVcy1ha2Fid3RSTVJmeVp0NF9HbE1LbVZPSE9nUHZfQVF0Z1pxTVJEU1J2N2I5dFFZX0NwR1Q4?oc=5",
     "time": "12/17 12:24",
     "category": "大盤/產業"
+   },
+   {
+    "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5",
+    "time": "12/17 12:18",
+    "category": "半導體/AI"
    },
    {
     "title": "台積電前進德州馬斯克Terafab可望成大客戶！專家曝三星、英特爾面臨新變數- 產業",
@@ -2267,6 +2337,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5",
+    "time": "12/17 09:47",
+    "category": "大盤/產業"
+   },
+   {
     "title": "耐特掛牌上市漲逾7% 家登等夥伴力挺半導體材料出貨擴大",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/11074/9945264",
@@ -2414,6 +2491,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUhOdEVuc1BmNWp2QUtPNFJOWFkwWjNXQTB3Z3lMUFBnVElxYkpBOG12YkdHZEJHWWRKbGV1TG5OYWItYmFhVEFncGZ4TER5dlEzeGdfRGZ2S2VRQUNHVlRNTW41MjFsZEVFNVl0T3F6QnJfMXZXeFNTSGc1NzNCOU9Sc3poazJWT20zTGs2akpiRlhFeXVnRmtlRjA1MUpGQ056cUJ0WF9GcVhWM2tPaXNvUmN0Zw?oc=5",
+    "time": "12/17 08:07",
+    "category": "半導體/AI"
+   },
+   {
     "title": "台積電選定德州建新廠美國務院：樂見加碼投資| 政治",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMb2owU1ZwekJpR3ZuOTRfc0NkMnhOSzZWTDVjOS1TS0FQdC1TckxzVEExMnFtQUp3TVBHTGgtSU11dThTYlRjUnJ1ZTM1NHVxUXMzMGozUW9JTlhXT1VB?oc=5",
@@ -2440,6 +2524,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZZ1hueUxDek4xMklSS0Q2ZGtKNDRuYS0xZ2h0NWtFaU1DZGduM0RNZFZ5Xy1GLTdjSExySDRyQ3d1dWR0bjNWNm9RWUcybGJUQ1RJdDB6NkRnaWk3THpr?oc=5",
     "time": "12/17 07:45",
     "category": "大盤/產業"
+   },
+   {
+    "title": "Incoming US House Speaker Jeffries backs mandatory AI safety tests - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
+    "time": "12/17 07:33",
+    "category": "半導體/AI"
    },
    {
     "title": "12／17盤前｜台股破底翻電源雙雄等12檔外資放口袋這檔航空股也飛進名單- 證券",
@@ -2645,6 +2736,20 @@
     "category": "大盤/產業"
    },
    {
+    "title": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2F0Z1lKWE5UelpCbXl4eGpMR3VNYTlFVlcxZ0lJenE5c0xIWm9lcGk5U0k5Q3NKaTE3OF9oQ0Q2UW0ydzRpTzFRZXR2UGZXV1pFb2dtcl9IWTdFWWlnSVJTUEdzcWNiQ1k5UEdyNlhlRE1UcmFCcHcwd01qU3BpUVJ1MjdhajRoTXg0Xy1JMDF3dG00VkVSNmt4bmZUZmItOWtiZldlTVNCZlo1cWhGT1ZsTzAzSV9lUXhsTURDdXhzbzgwZmNHamdLUjVJZllHN3JMR0p1cw?oc=5",
+    "time": "12/17 00:44",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Adobe launches AI agent to help brands sell via personal shopping agents - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5",
+    "time": "12/17 00:05",
+    "category": "半導體/AI"
+   },
+   {
     "title": "AI類股反彈回升美國股市開盤走揚| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uQkVDU2FKWmVzVUNVOVlIbDNfZENQbFBiak5wZ0NVV3o2UUlhSHVuVnEzRjJyWGNucE9kNW5ocTVoVDFaWWZlcXRTV0gyWHBxSkpMTEM1SU1MdWFEWGc?oc=5",
@@ -2659,6 +2764,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "AI anxiety moves from layoff worries to existential fears - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
+    "time": "12/16 22:18",
+    "category": "半導體/AI"
+   },
+   {
     "title": "跨入AI賽道台鋼謝裕民：全力前進拚彎道超車| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTHJNUHJDem8yelZ6Y1NJYWRtbEZxMC1uWnFSdlByRjBsWEJuNUV2eE5ZS1pueTUwbXVDNHRMUHowWnd3Vjd6RVM5ZFN3SGR4ZEJDbTNKVmpNVVdjUlE?oc=5",
@@ -2670,6 +2782,20 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3QnZndDZxRGpIZXBRVTVaNUtlRnVqbnE1X0d5cDZCeUtBVHRGR095b2JoTl9MSl93UkFxRVBHRGtubVVWVmZ6VTVnTnI4N3dEUzhJVVJqT0lWYWxRQnc?oc=5",
     "time": "12/16 21:51",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Poland's EMP and Taiwan's Foxconn sign EV production hub joint venture - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanN5S0Vkd0hLVjB3NGxFWjdrZzFZbHpOTlptNDJoRm5raU1DMVoyUzkwSXRwa00tUHdYQUxWdzZrYlE0RXRMRWRNenRVNmVRRVdVUm4yVzNoQUtOMWhRVWhMcmNqNG16dUtFeGZwOXVrY3dUdEI3TWw1bWZQcnNwUjZESEV1VUkzOThxQ2ZzMkdYSFlnQ2FWblJzNDB0dzFxTDU1Vzd1TVpsS2pEOXc?oc=5",
+    "time": "12/16 21:19",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+    "time": "12/16 20:47",
     "category": "半導體/AI"
    },
    {
@@ -3142,6 +3268,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
+    "time": "12/16 13:35",
+    "category": "半導體/AI"
+   },
+   {
     "title": "央行理監事會明舉行林伯豐主張不應升息| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TU0N3bVFSY1Z1RlpBb1Y5czl5VjFMcThSVkhsMFZZcTgycUFrSFo5X3U2MlpnM0N6a0NtekhFdUlseHVrUDE4LTlaUkhsNGZUeWZxd1Q4SWxKTjZoeEE?oc=5",
@@ -3555,6 +3688,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+    "time": "12/16 07:09",
+    "category": "半導體/AI"
+   },
+   {
     "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
@@ -3583,10 +3723,24 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Lutnick blames Biden as US senators scrutinize his China chip record - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5",
+    "time": "12/16 04:42",
+    "category": "大盤/產業"
+   },
+   {
     "title": "Watch Absci Plunges After Hair-Loss Drug Made with AI Disappoints - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelNDUnFXb3NXaE56bjRFcFJMWHR5MmlaX0NOaHB0cmJOUTVkQ0dkVWd1bDVoeUJFMHNfVmNMVzBRc25aTG5GcHhVZGl5YTg2aExWcTNLVTFGLVRPTjdiU2J1UUVVR0Q4V2liMjlOUmhxR3haTFFyc0hpLTBUelF0UDRqYUx0UkcxLTBoYWptMWdBN0Raa2pRZ212UmxzbzRUeWpHSFNsZ2I4ZnZOMWc?oc=5",
     "time": "12/16 03:55",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "金融時報：輝達售亞馬遜AI晶片給予最長1年付款期| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43MDhhelJYR0RWT0dzYWlKbWFLVzJseEFjMUU3Z1ZqX1B3aUhjYXNCYmtpMjlyYzV2RzB0c09sc3dxa1lHaWNER2RWemh3RW1fSUJhRTk1d2Z4SmNHeG4w?oc=5",
+    "time": "12/16 03:41",
     "category": "半導體/AI"
    },
    {
@@ -3679,6 +3833,20 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fWk8wU3pfT1BrTTRrVHkwWmdKR0lOZldPejRkaTJ5dXZjOFpFMmFDcWRXVERDRDJLaDdkdV9CcVp1U25QSUc0MkwtZTM2M0JMeHc0dm5YZXVmQdIBX0FVX3lxTFBHT0ZBeElKams1aWQ0ejFOZEptbDgwTHgzRmd5MU9vM2h3NG5RN25qZmE4M1FFcVhyLUFsUFN1Vl93M3ZuYnpNT1c5LVZsSnVEWi1vMGFvd3pSNGxvbVRN?oc=5",
     "time": "12/16 01:00",
     "category": "國際/總經"
+   },
+   {
+    "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+    "time": "12/16 00:34",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZUFaWkNyeVdmQXN5NFpRcmk3VUw3MDA0NHB2aDNJNEg4Wkd1OUJOaHdqYlVKSk1pSFczVGI3SjAzQkQ3UFd4S1g1ZHU2R0UybVo3NV9rbUFtOVVfZ3lJdE1jTFVHLWs5LUtYZjY4SGJnU1hlbGh3QVJKUlFwWk5KbEUyVDhVZTJaWlNqb1R1SEM0bUwzRWdRc09mTVJESDFEOXJzbUdKZ2VyNDZHQ1ZoWVc4Qmx5Tk85SThoYXY5UlJWMHZ5Mjlub21yOA?oc=5",
+    "time": "12/16 00:30",
+    "category": "大盤/產業"
    },
    {
     "title": "法人看亞股 明年投資機會多元 台韓陸表現有望領先其他新興、成熟市場",
@@ -3807,6 +3975,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI投資疑慮加升息隱憂 亞股收低台韓股挫逾2%",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RVW9VTHpmMlowN2JINlFuVFh6OWVlR05FSEdsMUJmMXdOLVJkXzhUWXdDUEhWdzV2cmJRUHJiLS1XYnVtT1g4WnRxMVZma3FOek5WcFJJcGgyRWxHUWc?oc=5",
+    "time": "12/15 18:49",
+    "category": "國際/總經"
+   },
+   {
     "title": "夏普龜山第2工廠將易主成瑞薩電子半導體廠| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXRTBkQVp4ZDFsbXJSQlRhSjdNTFZXNXpSeTJHR05GYzVGaTZqOURfUWxUVXd4MmtOZW5feXFSUWwyLXRCd185d0tJWDg4bk1TNTIySW9lb0x0OFRkdFE?oc=5",
@@ -3826,6 +4001,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91N3c1Szg4eEhRWHRmcExwcGtsc2lGWEdlME1rdmNQQ3ZWNVhpX3RKbDRRR09OdmtYblAyMXFxWHlmbmJGMUYxZWtLTHJfR3NsaEhPMDRReGMyN0JYYlhR?oc=5",
     "time": "12/15 17:35",
     "category": "大盤/產業"
+   },
+   {
+    "title": "勞動部發布指引企業用AI若業務未變不得直接資遣| 生活",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BcGJaLS14ei00TXRtRzh1ZGtPb3ZMbEdCdkpqb3FTdG8zWDNWSmFhR1h1YkhaRkdkUUVDN0VUQTVwZ3NDOUVuVEpVaGlaLWtlZnJJQVRIalRvaFU2aklj?oc=5",
+    "time": "12/15 17:34",
+    "category": "半導體/AI"
    },
    {
     "title": "《金融股》台股11月重挫拖累壽險獲利 富邦金前11月EPS 8.76元",
@@ -4190,6 +4372,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VUVlXQ1ZzWGlUUVZlMFZNb19UMUp3RWE4RVlLMEtpS2NXUFZvNFVPeHRIWFJVaXRhamNnV1dGTW5NUXQwMEMwSDhvaDRVZTZwVTUtRXRyT3JWaFNBX09V?oc=5",
     "time": "12/15 15:30",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Shanghai vice mayor visits Taiwan for last remaining high-level dialogue - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNekwzNHZLRWI3UWtCcWhUS0NCNFgzTkdZRFBLMlN5eTdaRUh1ejlUTEpHeDNhWGxQQ1hHRHMtQ0p1WjgtQy1lMmcxUzhVS1VnZ0l2Y1ZvWTNjN05SUWhMTFlFYk54RVBMN2pmb2JHQU94S3htUThPOGFBa3Y4ejdFNGRaVXdUT0ZGejRhQWVpZ1FKYk00dW00d2FiYXBhQTJ1SGlHMTF6TzV0elRVZUtzbllCR2dXRm9LU29QNzFB?oc=5",
+    "time": "12/15 15:27",
+    "category": "大盤/產業"
    },
    {
     "title": "AI與半導體類股賣壓籠罩　日韓股雙雙收低",
@@ -4871,10 +5060,24 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+    "time": "12/14 19:11",
+    "category": "半導體/AI"
+   },
+   {
     "title": "AI監測蜂巢生態捷克理工大學揭開蜜蜂鮮為人知習性| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mTXBDay1wMG84ai1EWlRjTVUxSXI3emJQdTRWcTBseG52aENESEVuRjV3dU4wMnFFSVlmenJsZXhTS05CbU1kYXktSE1YZDNrSnhPQkFpZ0k2TlZqUDA4?oc=5",
     "time": "12/14 19:08",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+    "time": "12/14 19:06",
     "category": "半導體/AI"
    },
    {
@@ -5172,6 +5375,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "Taiwan says US military exchanges form 'cornerstone' of regional peace - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1RDX2NKd0gzbmFHWEh4WXFSOVRGTDRfZ2NLbVFFNmNueUVRYUkwbGRLQmZLUGFEVlJwWTlLMUJuZ19tZ0o4c09DbUxUenA4MFJiRlQxb2o0eW1SWWF2R09ycW5SUFJCZEk0dXdRQTRrZlkzMFRVaVJ0aUtia2U0bXJ6NVA2UW1YOGNHSWV3WWRqYXdTWXFmbWE0SDBPVU9FMFpsaTllckNheWlXM1V4MVk2Zw?oc=5",
+    "time": "12/14 14:26",
+    "category": "大盤/產業"
+   },
+   {
     "title": "外資上週減碼台股1298億元 今年累計賣超近3.6兆",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMbjF4WlVEaTlOamlxMjNXNUV6eVZtWUd1cnJIUWRtcnpBREE3ckI3c3l4RWY0UjZJT2dNdktEOFNybkI0WHJNT3c5cy1tMHpTVkZ3OU4zTFVKZW9ydHc?oc=5",
@@ -5282,6 +5492,13 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IZkRZOHRmeFZoYzVLcHhLRkZQQmRFQUxmMS1GY2R6X2hvVFFUV1JJWXQxYTdJam9XTWczNklTRGh3eVY3QUNMYUc1eEJxa0Y3dC1wNXN0SF9tUdIBX0FVX3lxTE94eG4xaXVXa0dpcldpUVktRnFJNERKQ2M3M3dCRFNrQUo3YklsTS1Qd0xjR0drWlpIQWwtdk9iV1JUZEhFVzFKYUMyZXBFb0pxd2hyVFFBM1hDNGxOWmw0?oc=5",
     "time": "12/14 12:37",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "China to open new Xiamen airport just across from Taiwan in January - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHdSSVMtVkd3NDFuM1JYVS1ma3lUdmhKTFRVd3U4X3BhaGlxRXpaa2RscW5YWC05MllUZkw0cTM3T1ZocDcteVVfUjhpR0k2ZDRha0RpVmlULTFXbFJjeDBWT0h5THAtRXRaVEQ5OXYxUGlJQ1JqN292Zi1KUDRKenJheHVwN1MwU19qZTdEaVpwU0ljTmlGbVlReWdBb3FDY0VNdWZtQQ?oc=5",
+    "time": "12/14 12:36",
+    "category": "大盤/產業"
    },
    {
     "title": "電力沒問題！國科會主委：台積電明確表達進駐龍科三期意願- 要聞",
@@ -6194,6 +6411,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "OpenAI sets up first mainland China subsidiary - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+    "time": "12/11 17:26",
+    "category": "半導體/AI"
+   },
+   {
     "title": "President Lai announces Taiwan Smart Nation Action Plan - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFZmhoMUV2OGZvdGNOYzFOdldyZmpBamtIdWlwdEdoMjZkdGhDWGpQS2pHN05jX2RiQUlXSGU0akdjMTAzckxEQ3JMcVg5MlNld2J0RlpBRQ?oc=5",
@@ -6516,6 +6740,13 @@
     "category": "國際/總經"
    },
    {
+    "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw?oc=5",
+    "time": "12/11 08:30",
+    "category": "半導體/AI"
+   },
+   {
     "title": "美股費半挫4.69% 投顧：台股留意權值股賣壓與資金輪動| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tTXRMQTZaZ1Z4amVheTlsUjJCNXZ5Q0cxQWFCY3JYT1VsT2JBbVE2T2staTVnU1c5MzFhQVc0Qkh0c1Mzclp0dEFrdW9Yb0w0RTBfWmt0bTIteHRmT2c?oc=5",
@@ -6552,6 +6783,13 @@
    },
    {
     "title": "Rowan Pauses Texas Data Center, Adding to AI Build-Out Concerns - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2NXLUprSml4VU1hS2VjM19yLUVoSXN1SU9meUY4dlg0d0VYaU00RXRUUEhGcV80X1VxX1Nvd3NiUVVTMzdyLU02SmJ5VkVKdEozbEFhamRGRXpwd0pxeGRZSEkzblFrZFl5T05zSF94alBtTE9hSlUxZzlzM0N6X3E1RC1mTDVHeGJLNFBvcWJlTWoyN1lQd2wwajZQZWZpbVRXN01QODBINmhjbUFKZXNLcU5CUmJpeXR3X0dR?oc=5",
+    "time": "12/11 04:42",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Rowan Pauses Texas Data Center, Adding to AI Build-Out Concerns - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2NXLUprSml4VU1hS2VjM19yLUVoSXN1SU9meUY4dlg0d0VYaU00RXRUUEhGcV80X1VxX1Nvd3NiUVVTMzdyLU02SmJ5VkVKdEozbEFhamRGRXpwd0pxeGRZSEkzblFrZFl5T05zSF94alBtTE9hSlUxZzlzM0N6X3E1RC1mTDVHeGJLNFBvcWJlTWoyN1lQd2wwajZQZWZpbVRXN01QODBINmhjbUFKZXNLcU5CUmJpeXR3X0dR?oc=5",
     "time": "12/11 04:42",
@@ -7006,13 +7244,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5",
-    "time": "12/10 13:40",
-    "category": "半導體/AI"
-   },
-   {
     "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5",
@@ -7458,6 +7689,13 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JRVp0aFNYWEkzYjZ1V2w3UnVSbFNEVGlCTjJoY0RRZXIyZzA1V205Y1VnMUFjaEVrajVtZW9COE83Nk5TbkJscmRwOFdBdjVKelVfckU3MDhhRkFOamlB?oc=5",
     "time": "12/09 16:05",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5",
+    "time": "12/09 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9192,11 +9430,18 @@
   ],
   "highlights": [
    {
-    "category": "大盤/產業",
-    "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case - Reuters",
+    "category": "半導體/AI",
+    "title": "Character.AI gets court approval to sell its business for $25 million - Reuters",
     "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
-    "time": "12/18 01:11"
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5",
+    "time": "12/18 02:26"
+   },
+   {
+    "category": "大盤/產業",
+    "title": "Nvidia shares jump as Lutnick defends China chip controls - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
+    "time": "12/18 02:24"
    },
    {
     "category": "國際/總經",
@@ -9204,13 +9449,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9947422",
     "time": "12/18 00:02"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "臻鼎董座沈慶芳：載板還會缺很久 看好AI與光通訊前景",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9947005",
-    "time": "12/17 23:32"
    },
    {
     "category": "法人/籌碼",
