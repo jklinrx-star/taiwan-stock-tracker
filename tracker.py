@@ -23,8 +23,13 @@ def fetch():
     chans = "|".join(c for _, _, c in WATCH + [x for x in tier_codes() if x[0] not in {w[0] for w in WATCH}])
     url = f"https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch={chans}&json=1&delay=0"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r).get("msgArray", [])
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.load(r).get("msgArray", [])
+        except Exception as e:
+            print("fetch retry", attempt, e)
+    return []
 
 def _positive(values):
     out = []
@@ -43,8 +48,8 @@ def price(q):
     z = _positive([q.get("z", "-")])
     if z:
         return z[0]
-    bids = _positive(q.get("b", "").split("_"))
-    asks = _positive(q.get("a", "").split("_"))
+    bids = _positive((q.get("b") or "").split("_"))
+    asks = _positive((q.get("a") or "").split("_"))
     if bids and asks:
         return (bids[0] + asks[0]) / 2
     if bids:
@@ -64,8 +69,10 @@ def backfill(series):
             r = json.load(urllib.request.urlopen(req, timeout=15))["chart"]["result"][0]
             pts = [[datetime.fromtimestamp(t, TPE).strftime("%H:%M"), round(c, 2)]
                    for t, c in zip(r.get("timestamp", []), r["indicators"]["quote"][0]["close"]) if c]
-            if len(pts) > len(series.get(code, [])):
-                series[code] = pts
+            merged = {p[0]: p[1] for p in pts}
+            for tm, v in series.get(code, []):
+                merged[tm] = v
+            series[code] = [[k, merged[k]] for k in sorted(merged)]
         except Exception:
             pass
     return series
@@ -90,11 +97,16 @@ def main():
             continue
         trial = _positive([q.get("pz", "-")])
         p = trial[0] if trial and now.strftime("%H:%M") < "09:00" else price(q)
-        prev = float(q.get("y", 0) or 0)
+        try:
+            prev = float(q.get("y", 0) or 0)
+        except (TypeError, ValueError):
+            continue
         if p is None or not prev:
             continue
         pct = (p / prev - 1) * 100
-        series.setdefault(code, []).append([now.strftime("%H:%M"), round(p, 2)])
+        pts = series.setdefault(code, [])
+        if not pts or pts[-1][0] != now.strftime("%H:%M"):
+            pts.append([now.strftime("%H:%M"), round(p, 2)])
         if code not in {w[0] for w in WATCH}:
             continue
         quotes.append({"code": code, "name": name, "price": round(p, 2),

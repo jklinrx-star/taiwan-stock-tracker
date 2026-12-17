@@ -31,6 +31,10 @@ def update_tiers(tiers, today=None):
             closes = [c for _, c in hist]
             last = closes[-1]
             base = [c for dt, c in hist if dt <= prev_friday.isoformat()]
+            t["close_latest"] = last
+            t["close_prev"] = closes[-2] if len(closes) >= 2 else last
+            t["pct"] = round((last / t["close_prev"] - 1) * 100, 2)
+            t["price_date"] = hist[-1][0]
             t["pct_week"] = round((last / base[-1] - 1) * 100, 2) if base else None
             t["pct_5d"] = round((last / closes[-6] - 1) * 100, 2) if len(closes) >= 6 else None
             t["pct_20d"] = round((last / closes[-21] - 1) * 100, 2) if len(closes) >= 21 else None

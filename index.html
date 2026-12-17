@@ -400,7 +400,7 @@ td{white-space:normal;word-break:break-all}
 <div class="controls">
 <input id="watch-input" inputmode="numeric" placeholder="股票代號，例如 2330">
 <button id="watch-add" class="active">加入</button>
-<button id="notify-btn">開啟異常通知</button>
+<button id="notify-btn">異常通知說明</button>
 </div>
 <div id="watch-list"></div>
 </section>
@@ -609,7 +609,7 @@ function openStock(code){
       <button onclick="document.getElementById('stock-modal').classList.remove('show')">關閉</button>
     </div>
     <div class="stats" style="margin-top:16px">
-      <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_latest,2)}</div><div class="hint">12/16</div></div>
+      <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_latest,2)}</div><div class="hint">${t.price_date||DATA.updated||""}</div></div>
       <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</div></div>
       <div class="stat"><div class="k">當週漲跌</div><div class="v ${cls(t.pct_week||0)}">${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(t.pct_20d||0)}">${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"}</div></div>
@@ -654,7 +654,7 @@ async function drawIntraday(code){
       pts=(d.series&&d.series[code])||[];
     }
   }catch(e){}
-  if(!pts.length){ if(note) note.textContent="今天盤中資料累積中，09:00 開盤後每 15 分鐘更新一個點。"; return; }
+  if(!pts.length){ if(note) note.textContent="今天盤中資料累積中，09:00 開盤後每 5 分鐘一個點。"; return; }
   const cv=document.getElementById("intra-chart"); if(!cv) return;
   const W=cv.width=cv.offsetWidth*2, H=cv.height=360, ctx=cv.getContext("2d");
   const vals=pts.map(p=>p[1]), mn=Math.min(...vals), mx=Math.max(...vals), pad=(mx-mn)*0.15||1;

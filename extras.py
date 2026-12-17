@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """抓類股強弱（證交所 MI_INDEX）與美股/ADR（Yahoo Finance），供儀表板使用。"""
-import json, urllib.request
+import json, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 
 TPE = timezone(timedelta(hours=8))
@@ -20,7 +20,7 @@ def sectors(date_str):
     out = []
     for table in d.get("tables", []):
         for row in table.get("data", []):
-            if row[0] in SECTORS:
+            if row[0].endswith("類指數"):
                 pct = float(row[4])
                 out.append({"name": row[0].replace("類指數", ""), "close": float(row[1].replace(",", "")), "pct": pct})
     out.sort(key=lambda x: -x["pct"])
@@ -31,10 +31,13 @@ def us_market():
     for sym, name in US:
         try:
             d = fetch_json(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=5d&interval=1d")
-            meta = d["chart"]["result"][0]["meta"]
+            r = d["chart"]["result"][0]
+            closes = [c for c in r["indicators"]["quote"][0]["close"] if c]
+            ts = [t for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c]
+            pct = (closes[-1] / closes[-2] - 1) * 100 if len(closes) >= 2 else 0
             out.append({"symbol": sym, "name": name,
-                        "price": round(meta["regularMarketPrice"], 2),
-                        "pct": round(meta.get("regularMarketChangePercent", 0), 2)})
+                        "price": round(closes[-1], 2), "pct": round(pct, 2),
+                        "date": datetime.fromtimestamp(ts[-1], TPE).strftime("%Y-%m-%d")})
         except Exception as e:
             print("us failed", sym, e)
     return out
