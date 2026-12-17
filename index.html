@@ -255,7 +255,7 @@ footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 </style>
 <style>
 nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
-nav a{flex:0 0 auto;font-size:14px;padding:8px 10px}
+nav a{flex:1 1 auto;font-size:12.5px;padding:8px 4px;text-align:center;white-space:nowrap}
 .stock:hover{background:#16263f!important}
 body.light .stock:hover{background:#eef4ff!important}
 .warn,.notice{background:#3a2f10!important;color:#fde68a!important}
@@ -268,12 +268,13 @@ body.light .warn,body.light .notice{background:#fef3c7!important;color:#92400e!i
 table{font-size:12.5px}td,th{padding:7px 8px;vertical-align:top}
 .chartbox{height:44vh!important;min-height:300px!important}
 .stock{flex-wrap:nowrap}.stock .nm{white-space:nowrap}
-td{white-space:normal;word-break:break-all}
+td{white-space:nowrap}.tablewrap{overflow-x:auto}
 #days-table td:nth-child(10),#days-table td:nth-child(11){min-width:180px;white-space:normal}
 .pack{border:1px solid var(--line);margin-bottom:10px}
 .pack-head{width:100%;display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:transparent;color:var(--text);font-size:16px;text-align:left}
 .pack-body{display:none;padding:4px 16px 14px}
 .pack.open .pack-body{display:block}
+body.light .block h3{color:#fff}
 </style>
 </head>
 <body>
@@ -530,7 +531,7 @@ function renderHome(){
   const days=DATA.days, last=days[days.length-1];
   document.getElementById("hero").innerHTML=`
     <div class="k">加權指數 · ${last.date}（${last.weekday}）收盤</div>
-    <div class="big" id="hero-num">0</div>
+    <div class="big" id="hero-num">${fmt(last.close,2)}</div>
     <div class="row">
       <span class="pill">${last.pct>0?"▲":"▼"} ${Math.abs(last.pct).toFixed(2)}%</span>
       <span>自高點 ${last.cum_pct.toFixed(2)}%</span>
@@ -538,10 +539,6 @@ function renderHome(){
       <span>投信 ${fmt(last.trust)} 億</span>
     </div>
     <div class="k" style="margin-top:12px">${last.event}</div>`;
-  const hn=document.getElementById("hero-num"), t0=performance.now();
-  const tick=t=>{const p=Math.min(1,(t-t0)/900), e=1-Math.pow(1-p,3);
-    hn.textContent=fmt(last.close*e,2); if(p<1) requestAnimationFrame(tick);};
-  requestAnimationFrame(tick);
   document.getElementById("spark")&&new Chart(document.getElementById("spark"),{type:"line",
     data:{labels:days.map(d=>d.date.slice(5)),datasets:[{data:days.map(d=>d.close),
       borderColor:"#22d3ee",backgroundColor:"rgba(34,211,238,.14)",fill:true,pointRadius:0,borderWidth:2,tension:.25}]},
