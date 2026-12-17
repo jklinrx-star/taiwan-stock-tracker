@@ -1487,8 +1487,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-17 23:40",
+  "updated": "2026-12-18 00:45",
   "items": [
+   {
+    "title": "央行升息、鬆綁房市管制 法人點名這兩大族群受惠",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9947422",
+    "time": "12/18 00:02",
+    "category": "國際/總經"
+   },
    {
     "title": "臻鼎董座沈慶芳：載板還會缺很久 看好AI與光通訊前景",
     "source": "經濟日報",
@@ -9080,6 +9087,13 @@
   ],
   "highlights": [
    {
+    "category": "國際/總經",
+    "title": "央行升息、鬆綁房市管制 法人點名這兩大族群受惠",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9947422",
+    "time": "12/18 00:02"
+   },
+   {
     "category": "半導體/AI",
     "title": "臻鼎董座沈慶芳：載板還會缺很久 看好AI與光通訊前景",
     "source": "經濟日報",
@@ -9099,13 +9113,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/11074/9946988",
     "time": "12/17 23:24"
-   },
-   {
-    "category": "國際/總經",
-    "title": "央行升息半碼並鬆綁房市管制 法人：台股衝擊有限、金融與營建股受惠",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9946995",
-    "time": "12/17 20:08"
    },
    {
     "category": "金融/政策",
