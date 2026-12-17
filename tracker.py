@@ -49,7 +49,7 @@ def price(q):
 
 def main():
     now = datetime.now(TPE)
-    if now.weekday() >= 5 or not ("09:00" <= now.strftime("%H:%M") <= "13:35"):
+    if now.weekday() >= 5 or not ("08:30" <= now.strftime("%H:%M") <= "13:35"):
         print("非交易時段，略過")
         return
     quotes, alerts = [], []
@@ -57,12 +57,15 @@ def main():
         q = next((x for x in fetch() if x.get("c") == code), None)
         if not q:
             continue
-        p, prev = price(q), float(q.get("y", 0) or 0)
+        trial = _positive([q.get("pz", "-")])
+        p = trial[0] if trial and now.strftime("%H:%M") < "09:00" else price(q)
+        prev = float(q.get("y", 0) or 0)
         if p is None or not prev:
             continue
         pct = (p / prev - 1) * 100
         quotes.append({"code": code, "name": name, "price": round(p, 2),
-                       "pct": round(pct, 2), "time": q.get("t", "")})
+                       "pct": round(pct, 2), "time": q.get("t", ""),
+                       "trial": bool(trial and now.strftime("%H:%M") < "09:00")})
         if code in LEVELS and p < LEVELS[code]:
             alerts.append(f"{now:%m/%d %H:%M} {name} {p:,.2f}，跌破 {LEVELS[code]:,} 關卡")
         if code != "t00" and abs(pct) >= THRESH.get(code, 3.0):
