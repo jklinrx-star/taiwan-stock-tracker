@@ -522,20 +522,26 @@ document.querySelectorAll("[data-chart]").forEach(b=>b.onclick=()=>{
 });
 let newsCat="all";
 function renderNews(){
-  const hl=((DATA.news||{}).highlights)||[];
+  const news=(DATA&&DATA.news)||{items:[],highlights:[]};
+  document.getElementById("news-updated").textContent=
+    "中央社、經濟日報、工商時報與國外可靠來源 · 每小時更新 · 近一個月重要新聞"+(news.updated?" · 最後更新 "+news.updated:"");
+  const today=new Date().toLocaleDateString("sv").slice(5).replace("-","/");
+  const item=i=>`<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
+     <div class="news-meta"><span>${i.source}</span><span>${i.time}</span><span class="badge b2">${i.category}</span></div></div>`;
+  const section=(title,items,open)=>`<div class="pack${open?" open":""}">
+    <button class="pack-head" onclick="this.parentElement.classList.toggle('open')">
+    <span><b>${title}</b>（${items.length}）</span><span class="hint">點開 ▾</span></button>
+    <div class="pack-body">${items.map(item).join("")||'<div class="hint">暫無</div>'}</div></div>`;
+  const hl=news.highlights||[];
   document.getElementById("news-highlights").innerHTML=hl.map(i=>
     `<div class="event-item"><span class="dt">${i.category}</span>
      <span><a href="${i.link}" target="_blank" rel="noopener" style="color:var(--text);text-decoration:none"><b>${i.title}</b></a>
      <br><span style="color:var(--muted)">${i.source} · ${i.time}</span></span></div>`).join("")
     ||'<div class="hint">尚無重點</div>';
-  const news=(DATA&&DATA.news)||{items:[]};
-  document.getElementById("news-updated").textContent=
-    "來源：中央社、經濟日報、工商時報 · 每日盤後自動整理"+(news.updated?" · 最後更新 "+news.updated:"");
-  const items=news.items.filter(i=>newsCat==="all"||i.category===newsCat);
-  document.getElementById("news-list").innerHTML=items.length?items.map(i=>
-    `<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
-     <div class="news-meta"><span>${i.source}</span><span>${i.time}</span><span class="badge b2">${i.category}</span></div></div>`).join("")
-    :'<div class="hint">這個分類目前沒有新聞。</div>';
+  const cats=["半導體/AI","工業電腦/電子","法人/籌碼","國際/總經","金融/政策","航運/航空","電信/傳產","生技/綠能","大盤/產業"];
+  document.getElementById("news-list").innerHTML=
+    section("今日新聞",news.items.filter(i=>(i.time||"").startsWith(today)),true)+
+    cats.map(c=>section(c,news.items.filter(i=>i.category===c),false)).join("");
 }
 document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{
   newsCat=b.dataset.cat;
