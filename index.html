@@ -319,7 +319,7 @@ td{white-space:normal;word-break:break-all}
 <div class="panel" id="home-events"></div>
 </div>
 <div class="menu">
-<a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 15 分鐘更新，異常提醒</div></a>
+<a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 20 秒更新，異常提醒</div></a>
 <a href="#chart" class="cat-chart"><div class="t">走勢圖 →</div><div class="d">走勢、法人累計、每日漲跌、量價四種視角</div></a>
 <a href="#days" class="cat-days"><div class="t">每日資料 →</div><div class="d">逐日指數、法人、事件與隱藏訊號</div></a>
 <a href="#tiers" class="cat-tiers"><div class="t">梯級清單 →</div><div class="d">中長線與短線，分第一至第三梯隊</div></a>
@@ -716,7 +716,7 @@ function renderReports(){
 }
 let _intraCache={t:0,d:null};
 async function fetchIntraday(){
-  if(Date.now()-_intraCache.t<30000&&_intraCache.d) return _intraCache.d;
+  if(Date.now()-_intraCache.t<15000&&_intraCache.d) return _intraCache.d;
   const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
   _intraCache={t:Date.now(),d}; return d;
 }
@@ -836,8 +836,21 @@ function renderTiers(){
 }
 async function loadIntra(){
   try{
-    const d=await fetchIntraday();
-    document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）· 交易日 09:00–13:30 每 15 分鐘更新"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
+    let d=null;
+    try{
+      const chans=["tse_t00.tw","tse_2330.tw","tse_2317.tw","tse_3661.tw","tse_2395.tw"].join("|");
+      const m=await (await fetch(`https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch=${chans}&json=1&delay=0`)).json();
+      const names={t00:"加權指數","2330":"台積電","2317":"鴻海","3661":"世芯-KY","2395":"研華"};
+      const quotes=(m.msgArray||[]).map(q=>{
+        const pos=v=>{const x=parseFloat(v);return x>0?x:null};
+        const p=pos(q.z)||pos((q.b||"").split("_")[0])||pos((q.a||"").split("_")[0])||pos(q.pz);
+        const prev=parseFloat(q.y); if(!p||!prev) return null;
+        return {code:q.c,name:names[q.c]||q.n,price:p,pct:(p/prev-1)*100,time:q.t};
+      }).filter(Boolean);
+      if(quotes.length) d={updated:new Date().toLocaleString("zh-TW",{hour12:false,timeZone:"Asia/Taipei"}),quotes,alerts:[]};
+    }catch(e){}
+    if(!d) d=await fetchIntraday();
+    document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）· 交易日 09:00–13:30 每 20 秒更新"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
     document.querySelector("#intra tbody").innerHTML=(d.quotes||[]).map(q=>`<tr><td>${q.name}（${q.code}）</td><td>${fmt(q.price,2)}</td><td class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</td><td>${q.time}</td></tr>`).join("");
     document.getElementById("alerts").innerHTML=(d.alerts||[]).map(a=>`<div class="alert">⚠ ${a}</div>`).join("");
   }catch(e){document.getElementById("intra-updated").textContent="盤中資料讀取失敗";}
@@ -900,7 +913,7 @@ if(window.Chart){
 document.querySelectorAll(".block h3").forEach(el=>{
   const eb=document.createElement("div"); eb.className="eyebrow";
   eb.textContent="LIVE TELEMETRY"; el.parentNode.insertBefore(eb,el);});
-route(); load(); setInterval(loadIntra,60000);
+route(); load(); setInterval(loadIntra,20000);
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 let deferredPrompt=null;
 window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;
