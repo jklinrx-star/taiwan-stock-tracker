@@ -121,7 +121,7 @@ def main():
         prevs = {}
         try:
             d = json.loads(Path("data/data.json").read_text())
-            prevs = {t["code"]: t.get("close_prev") or t.get("close_latest") for t in d.get("tiers", [])}
+            prevs = {t["code"]: t.get("close_latest") for t in d.get("tiers", [])}
             prevs["t00"] = d["days"][-1]["close"]
         except Exception:
             pass
