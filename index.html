@@ -967,7 +967,7 @@ if(window.Chart){
 document.querySelectorAll(".block h3").forEach(el=>{
   const eb=document.createElement("div"); eb.className="eyebrow";
   eb.textContent="LIVE TELEMETRY"; el.parentNode.insertBefore(eb,el);});
-route(); load(); setInterval(loadIntra,30000);
+route(); load(); setInterval(()=>{if(!document.hidden)loadIntra();},30000);
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 let deferredPrompt=null;
 window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;
