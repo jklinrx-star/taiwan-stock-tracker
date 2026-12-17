@@ -643,9 +643,16 @@ async function drawIntraday(code){
   const note=document.getElementById("intra-note");
   let pts=[];
   try{
+    const y=await (await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${code}.TW?range=1d&interval=5m`)).json();
+    const r=y.chart.result[0], ts=r.timestamp||[], cl=r.indicators.quote[0].close||[];
+    pts=ts.map((t,i)=>[new Date(t*1000).toLocaleTimeString("zh-TW",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Taipei"}),cl[i]]).filter(p=>p[1]);
+  }catch(e){}
+  try{
+    if(pts.length<2){
     const d=await fetchIntraday();
     if(d.updated&&d.updated.startsWith(new Date().toLocaleDateString("sv")))
       pts=(d.series&&d.series[code])||[];
+    }
   }catch(e){}
   if(!pts.length){ if(note) note.textContent="今天盤中資料累積中，09:00 開盤後每 15 分鐘更新一個點。"; return; }
   const cv=document.getElementById("intra-chart"); if(!cv) return;
@@ -660,7 +667,7 @@ async function drawIntraday(code){
   ctx.fillStyle="#94a3b8";
   ctx.fillText(pts[0][0],30,H-14);
   const lt=pts[pts.length-1][0]; ctx.fillText(lt,W-30-ctx.measureText(lt).width,H-14);
-  if(note) note.textContent=`${pts[0][0]}–${lt} · 高 ${mx.toLocaleString()} · 低 ${mn.toLocaleString()} · 每 15 分鐘一個點`;
+  if(note) note.textContent=`${pts[0][0]}–${lt} · 高 ${mx.toLocaleString()} · 低 ${mn.toLocaleString()} · 每 5 分鐘一個點，自開盤起`;
 }
 document.body.appendChild(document.getElementById("stock-modal"));
 document.addEventListener("click",e=>{
