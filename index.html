@@ -330,7 +330,7 @@ body.light .block h3{color:#fff}
 <section class="page" id="page-intraday">
 <div class="page-head cat-intra"><h2>盤中即時追蹤</h2></div>
 <div class="hint" id="intra-updated">讀取中…</div>
-<div class="tablewrap"><table id="intra"><thead><tr><th>標的</th><th>價格</th><th>漲跌幅</th><th>時間</th></tr></thead><tbody></tbody></table></div>
+<div class="tablewrap"><table id="intra"><thead><tr><th>標的（點看基本面）</th><th>當天走勢</th><th>價格</th><th>漲跌幅</th><th>時間</th></tr></thead><tbody></tbody></table></div>
 <div id="alerts"></div>
 </section>
 <section class="page" id="page-chart">
@@ -888,6 +888,13 @@ function renderTiers(){
   requestAnimationFrame(()=>requestAnimationFrame(()=>
     document.querySelectorAll(".alloc i").forEach(i=>i.style.width=i.dataset.w+"%")));
 }
+
+function spark(pts,up){
+  if(!pts||pts.length<2) return "";
+  const vs=pts.map(p=>p[1]),mn=Math.min(...vs),mx=Math.max(...vs),rg=(mx-mn)||1;
+  const path=pts.map((p,i)=>`${(i/(pts.length-1)*90).toFixed(1)},${(26-(p[1]-mn)/rg*24).toFixed(1)}`).join(" ");
+  return `<svg width="90" height="28" viewBox="0 0 90 28"><polyline points="${path}" fill="none" stroke="${up?"#f87171":"#34d399"}" stroke-width="1.8"/></svg>`;
+}
 async function loadIntra(){
   try{
     let d=null;
@@ -905,7 +912,7 @@ async function loadIntra(){
     }catch(e){}
     if(!d) d=await fetchIntraday();
     document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）· 交易日 09:00–13:30 每 30 秒更新"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
-    document.querySelector("#intra tbody").innerHTML=(d.quotes||[]).map(q=>`<tr><td>${q.name}（${q.code}）</td><td>${fmt(q.price,2)}</td><td class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</td><td>${q.time}</td></tr>`).join("");
+    document.querySelector("#intra tbody").innerHTML=(d.quotes||[]).map(q=>`<tr class="stock" data-code="${q.code}" style="cursor:pointer"><td>${q.name}（${q.code}）</td><td>${spark((d.series||{})[q.code],q.pct>=0)}</td><td>${fmt(q.price,2)}</td><td class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</td><td>${q.time}</td></tr>`).join("");
     document.getElementById("alerts").innerHTML=(d.alerts||[]).map(a=>`<div class="alert">⚠ ${a}</div>`).join("");
   }catch(e){document.getElementById("intra-updated").textContent="盤中資料讀取失敗";}
 }
