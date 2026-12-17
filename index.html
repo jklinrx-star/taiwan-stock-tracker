@@ -719,7 +719,9 @@ async function renderPreopen(){
            else if(q.pct<-2){score-=10;note.push("試撮偏弱");} }
     if((t.pct_week||0)>12) note.push("當週漲多，留意追高");
     return {...t,score,q,note};
-  }).sort((a,b)=>b.score-a.score).slice(0,3);
+  }).sort((a,b)=>b.score-a.score).slice(0,8);
+  const tot=scored.reduce((s,t)=>s+Math.max(t.score,5),0);
+  scored.forEach(t=>t.weight=Math.round(Math.max(t.score,5)/tot*80));
   const idx=qmap["t00"];
   el.innerHTML=`
     <div style="font-size:15px;margin-bottom:12px">
@@ -727,13 +729,13 @@ async function renderPreopen(){
       "盤前試撮 08:30–09:00 更新；非試撮時段顯示依前幾天表現的開盤推薦。"}
     </div>
     ${scored.map((t,i)=>`<div class="stock" data-code="${t.code}">
-      <span><span class="badge ${i===0?"b1":"b2"}">推薦 ${i+1}</span>
+      <span><span class="badge ${i===0?"b1":"b2"}">${t.weight}%</span>
       <span class="nm">${t.name}</span>（${t.code}）· ${t.tier}</span>
       <span>${t.q&&t.q.price?fmt(t.q.price,2)+' <span class="'+cls(t.q.pct)+'">'+(t.q.pct>0?"+":"")+t.q.pct.toFixed(2)+"%</span>":fmt(t.close_1215,2)}</span>
       <span class="rs">當週 ${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"} ·
       近20日 ${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"} ·
       ${t.reason}${t.note.length?"｜"+t.note.join("、"):""}</span></div>`).join("")}
-    <div class="hint" style="margin-top:10px">依梯級、當週與近20日表現、試撮強弱排序；跳空過大自動扣分。研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
+    <div class="hint" style="margin-top:10px">組合包共 8 檔占 80%，現金保留 20%。依梯級、當週與近20日表現、試撮強弱配比例；跳空過大自動扣分。08:00 先給組合，08:45 試撮後調整。研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
 }
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
