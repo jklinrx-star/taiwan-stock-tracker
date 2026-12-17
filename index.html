@@ -207,10 +207,8 @@ h3 .dot{animation:pulse 2s ease-in-out infinite}
 .stat .k,.hint,.news-meta{letter-spacing:.04em}
 .stat .v{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.5px}
 .panel,.strat,.menu a{overflow:hidden}
-.panel::after,.menu a::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;
- background:linear-gradient(105deg,transparent,rgba(255,255,255,.09),transparent);
- transform:skewX(-18deg);transition:left .7s ease;pointer-events:none}
-.panel:hover::after,.menu a:hover::after{left:130%}
+
+
 nav a{font-size:14px;letter-spacing:.06em;padding:10px 4px}
 .badge{font-family:ui-monospace,Menlo,monospace;letter-spacing:.05em}
 ::-webkit-scrollbar{width:8px;height:8px}
@@ -758,7 +756,7 @@ async function renderPreopen(){
     ${scored.map((t,i)=>`<div class="stock" data-code="${t.code}">
       <span><span class="badge ${i===0?"b1":"b2"}">${t.weight}%</span>
       <span class="nm">${t.name}</span>（${t.code}）· ${t.tier}</span>
-      <span>${t.q&&t.q.price?fmt(t.q.price,2)+' <span class="'+cls(t.q.pct)+'">'+(t.q.pct>0?"+":"")+t.q.pct.toFixed(2)+"%</span>":fmt(t.close_1215,2)}</span>
+      <span>${t.q&&t.q.price?fmt(t.q.price,2)+' <span class="'+cls(t.q.pct)+'">'+(t.q.pct>0?"+":"")+t.q.pct.toFixed(2)+"%</span>":fmt(t.close_latest,2)}</span>
       <span class="rs">當週 ${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"} ·
       近20日 ${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"} ·
       ${t.reason}${t.note.length?"｜"+t.note.join("、"):""}</span></div>`).join("")}
