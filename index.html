@@ -276,6 +276,23 @@ header{position:relative}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
+
+<style>
+nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;font-size:14px;padding:8px 10px}
+.stock:hover{background:#16263f!important}
+body.light .stock:hover{background:#eef4ff!important}
+.warn,.notice{background:#3a2f10!important;color:#fde68a!important}
+body.light .warn,body.light .notice{background:#fef3c7!important;color:#92400e!important}
+#home-temp .panel{width:100%}
+.stats{grid-template-columns:repeat(2,1fr)}
+@media(min-width:700px){.stats{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+#stock-sheet .stats{grid-template-columns:repeat(2,1fr)!important}
+#stock-sheet .stat{width:auto}
+table{font-size:12.5px}td,th{padding:7px 8px;vertical-align:top}
+.chartbox{height:52vh!important;min-height:340px!important}
+.stock{flex-wrap:nowrap}.stock .nm{white-space:nowrap}
+</style>
 </head>
 <body>
 <div class="aurora"><i></i><i></i><i></i></div>
@@ -628,7 +645,7 @@ function openStock(code){
     <div class="stats" style="margin-top:16px">
       <div class="stat"><div class="k">最新收盤</div><div class="v">${fmt(t.close_latest,2)}</div><div class="hint">12/16</div></div>
       <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(t.pct)}">${t.pct>0?"+":""}${t.pct.toFixed(2)}%</div></div>
-      <div class="stat"><div class="k">當週漲跌</div><div class="v ${cls(t.pct_week||0)}">${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"}</div></div></div>
+      <div class="stat"><div class="k">當週漲跌</div><div class="v ${cls(t.pct_week||0)}">${t.pct_week==null?"—":(t.pct_week>0?"+":"")+t.pct_week.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(t.pct_20d||0)}">${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">相對大盤</div><div class="v ${cls(rel)}">${rel>0?"+":""}${rel.toFixed(2)}%</div><div class="hint">大盤 ${idx.pct.toFixed(2)}%</div></div>
     </div>
