@@ -58,7 +58,6 @@ td.hid{color:#475569}
 .alert{background:#3a2f10;color:#fde68a;border:1px solid #fde68a;border-radius:12px;padding:12px 16px;margin-top:10px;font-size:14px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .chartbox{position:relative;height:72vh;min-height:520px}
-
 .news-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
 .news-item a{color:var(--text);text-decoration:none;font-size:15.5px;font-weight:600;line-height:1.5}
 .news-item a:hover{color:var(--accent)}
@@ -89,14 +88,11 @@ td.hid{color:#475569}
 .stock{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-top:1px solid var(--line);font-size:15px;flex-wrap:wrap}
 .stock .nm{font-weight:700}.stock .rs{color:var(--muted);font-size:13px;width:100%;line-height:1.55}
 @media(max-width:640px){.cond{grid-template-columns:1fr}}
-
-/* 動畫 */
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
 @keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
 .page.show{animation:rise .35s ease both}
 .hero{animation:pop .45s ease both}
-
 .stats .stat:nth-child(2){animation-delay:.05s}.stats .stat:nth-child(3){animation-delay:.1s}
 .stats .stat:nth-child(4){animation-delay:.15s}.stats .stat:nth-child(5){animation-delay:.2s}
 .stats .stat:nth-child(6){animation-delay:.25s}
@@ -113,8 +109,6 @@ nav a{transition:color .2s,border-color .2s}
 .stat:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.08)}
 .stock{transition:background .15s}.stock:hover{background:#f7faff}
 tbody tr{transition:background .15s}
-
-/* 滾動進場 */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
 .reveal.in{opacity:1;transform:none}
 html{scroll-behavior:smooth}
@@ -134,8 +128,6 @@ body.dark .sector-bar{background:#263650}
 .modal.show{display:flex}
 .sheet{background:var(--card);color:var(--text);width:100%;max-height:86vh;overflow:auto;border-radius:20px 20px 0 0;padding:24px;animation:rise .3s ease both}
 .stock{cursor:pointer}
-
-/* 科技未來風 */
 :root{--bg:#050914;--card:rgba(16,26,48,.72);--text:#e6f0ff;--muted:#8fa8c8;--line:rgba(94,234,212,.16);
 --accent:#22d3ee;--accent2:#a78bfa}
 body{background:
@@ -175,8 +167,6 @@ body.light nav{background:rgba(255,255,255,.9)}
 body.light button{background:#fff;color:var(--text)}body.light button.active{color:#fff}
 body.light input,body.light select{background:#fff;color:var(--text)}
 body.light th{background:#f1f5f9;color:var(--text)}body.light .cond div{background:#fbfcfd}
-
-/* HUD 與粒子 */
 #bg-particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
 .panel,.strat,.hero{position:relative}
 .panel::before,.panel::after,.strat::before,.strat::after{content:"";position:absolute;width:18px;height:18px;pointer-events:none}
@@ -189,8 +179,6 @@ h3 .dot{animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.8)}}
 .alloc i{background:linear-gradient(90deg,var(--c),#22d3ee);box-shadow:0 0 14px var(--c)}
 .sector-bar i{box-shadow:0 0 10px currentColor}
-
-/* 2026 任務控制風：極光、漸層髮絲邊框、眉標、光掃 */
 .aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
 .aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 18s ease-in-out infinite alternate}
 .aurora i:nth-child(1){width:55vw;height:55vw;left:-15vw;top:-20vw;background:#0e7490}
@@ -207,8 +195,6 @@ h3 .dot{animation:pulse 2s ease-in-out infinite}
 .stat .k,.hint,.news-meta{letter-spacing:.04em}
 .stat .v{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.5px}
 .panel,.strat,.menu a{overflow:hidden}
-
-
 nav a{font-size:14px;letter-spacing:.06em;padding:10px 4px}
 .badge{font-family:ui-monospace,Menlo,monospace;letter-spacing:.05em}
 ::-webkit-scrollbar{width:8px;height:8px}
@@ -216,8 +202,6 @@ nav a{font-size:14px;letter-spacing:.06em;padding:10px 4px}
 ::-webkit-scrollbar-track{background:transparent}
 body.light .aurora{display:none}
 body.light .panel,body.light .strat,body.light .stat,body.light .news-item,body.light .menu a{background:#fff;border:1px solid #e2e8f0}
-
-/* 無漸層、資訊辨識優先 */
 .aurora{display:none}
 body{background:#070d1a}
 h1{background:none;color:#e6f0ff;-webkit-text-fill-color:#e6f0ff}
@@ -231,8 +215,6 @@ button.active{background:#0891b2;box-shadow:none}
 .eyebrow{color:#38bdf8}
 .stat .k{color:#7dd3fc;font-size:12.5px}
 .block h3{font-size:17px}
-
-/* 形狀變化：切角、斜邊、六角、圓形 */
 .hero{border-radius:0;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,28px 100%,0 calc(100% - 28px))}
 .panel,.strat{border-radius:0;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px))}
 .stat{border-radius:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
@@ -251,24 +233,19 @@ input,select{border-radius:0}
  clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}
 .alloc,.sector-bar{border-radius:0}
 .alloc i,.sector-bar i{border-radius:0}
-
 h1{font-family:"Orbitron","Noto Sans TC",sans-serif;font-weight:900;letter-spacing:.14em;
  font-size:clamp(24px,6vw,34px);color:#e6f0ff;
  text-shadow:3px 3px 0 #0891b2,-1px -1px 0 rgba(56,189,248,.5)}
 .page-head h2,.block h3{font-family:"Orbitron","Noto Sans TC",sans-serif;font-weight:700;letter-spacing:.08em}
-
 header{text-align:center}
 header .sub{text-align:center}
 h1{font-size:clamp(34px,10vw,52px);text-align:center;margin:10px 0 4px}
-
 header{position:relative}
 .head-icons{position:absolute;right:0;top:14px;display:flex;gap:8px}
 .icon-btn{width:42px;height:42px;display:flex;align-items:center;justify-content:center;padding:0;color:#7dd3fc}
 .icon-btn:active{transform:rotate(180deg)}
-
 .head-icons{flex-direction:column!important;flex-wrap:nowrap;align-items:center;top:6px}
 .icon-btn{flex:0 0 42px}
-
 .sheet{background:#0a1428}
 #stock-sheet .stats{grid-template-columns:1fr 1fr}
 .modal{background:rgba(3,7,17,.88)}
@@ -276,7 +253,6 @@ header{position:relative}
 footer{color:var(--muted);font-size:13px;line-height:1.7;margin-top:36px}
 @media(max-width:640px){input{min-width:100%}.stat .v{font-size:20px}}
 </style>
-
 <style>
 nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
 nav a{flex:0 0 auto;font-size:14px;padding:8px 10px}
@@ -323,7 +299,6 @@ td{white-space:normal;word-break:break-all}
 <a href="#watch" data-p="watch">自選股</a>
 <a href="#report" data-p="report">每日報告</a>
 </nav>
-
 <section class="page" id="page-home">
 <div class="hero" id="hero"></div>
 <div class="block">
@@ -331,12 +306,10 @@ td{white-space:normal;word-break:break-all}
 <div class="panel" id="preopen"></div>
 </div>
 <div class="stats" id="cards"></div>
-
 <div class="block">
 <h3><span class="dot" style="background:#d97706"></span>第一梯隊（優先看）</h3>
 <div id="home-tiers"></div>
 </div>
-
 <div class="block">
 <h3><span class="dot" style="background:#e11d48"></span>市場溫度與關鍵價位</h3>
 <div id="home-temp"></div>
@@ -345,8 +318,6 @@ td{white-space:normal;word-break:break-all}
 <h3><span class="dot" style="background:#7c3aed"></span>明日關卡</h3>
 <div class="panel" id="home-events"></div>
 </div>
-
-
 <div class="menu">
 <a href="#intraday" class="cat-intra"><div class="t">盤中追蹤 →</div><div class="d">交易日 09:00–13:30 每 15 分鐘更新，異常提醒</div></a>
 <a href="#chart" class="cat-chart"><div class="t">走勢圖 →</div><div class="d">走勢、法人累計、每日漲跌、量價四種視角</div></a>
@@ -355,14 +326,12 @@ td{white-space:normal;word-break:break-all}
 <a href="#news" class="cat-news"><div class="t">每日新聞 →</div><div class="d">中央社、經濟日報、工商時報自動整理</div></a>
 </div>
 </section>
-
 <section class="page" id="page-intraday">
 <div class="page-head cat-intra"><h2>盤中即時追蹤</h2></div>
 <div class="hint" id="intra-updated">讀取中…</div>
 <div class="tablewrap"><table id="intra"><thead><tr><th>標的</th><th>價格</th><th>漲跌幅</th><th>時間</th></tr></thead><tbody></tbody></table></div>
 <div id="alerts"></div>
 </section>
-
 <section class="page" id="page-chart">
 <div class="page-head cat-chart"><h2>加權指數走勢</h2></div>
 <div class="hint">紅漲綠跌為台股慣例。切換不同角度看這波跌勢。</div>
@@ -386,7 +355,6 @@ td{white-space:normal;word-break:break-all}
 <div class="panel" id="home-sectors"></div>
 </div>
 </section>
-
 <section class="page" id="page-days">
 <div class="page-head cat-days"><h2>每日資料</h2></div>
 <div class="hint">依月份切換、搜尋事件關鍵字、篩選隱藏訊號；點欄位標題可排序。</div>
@@ -406,13 +374,11 @@ td{white-space:normal;word-break:break-all}
 <th data-k="close_pos">收盤位置</th><th data-k="vol_ratio">量能比</th><th>當日事件/題材</th><th>隱藏訊號（推測）</th>
 </tr></thead><tbody></tbody></table></div>
 </section>
-
 <section class="page" id="page-tiers">
 <div class="page-head cat-tiers"><h2>產業戰略 × 梯級清單</h2></div>
 <div class="hint">依產業分四種戰略，每種戰略內的股票再分梯級：第一梯隊優先看、第二梯隊有一個明顯缺點、第三梯隊只觀察不追。資金配置為研究框架，非投資建議。</div>
 <div id="strategy"></div>
 </section>
-
 <section class="page" id="page-news">
 <div class="page-head cat-news"><h2>每日新聞整理</h2></div>
 <div class="hint" id="news-updated">讀取中…</div>
@@ -428,7 +394,6 @@ td{white-space:normal;word-break:break-all}
 </div>
 <div id="news-list"></div>
 </section>
-
 <section class="page" id="page-watch">
 <div class="page-head" style="--c:#e11d48"><h2>自選股</h2></div>
 <div class="hint">輸入股票代號加入追蹤，存在你的手機裡。盤中異常提醒會一併涵蓋第一梯隊與自選股。</div>
@@ -439,15 +404,12 @@ td{white-space:normal;word-break:break-all}
 </div>
 <div id="watch-list"></div>
 </section>
-
 <section class="page" id="page-report">
 <div class="page-head" style="--c:#38bdf8"><h2>每日報告與復盤</h2></div>
 <div class="hint">每天盤後自動更新：結論、每日復盤、明日關卡。完整標的與梯級在梯級清單頁。</div>
 <div id="report-list"></div>
 </section>
-
 <div class="modal" id="stock-modal"><div class="sheet" id="stock-sheet"></div></div>
-
 <footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
 </div>
 <script>
@@ -564,7 +526,6 @@ document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{
   document.querySelectorAll("[data-cat]").forEach(x=>x.classList.toggle("active",x===b));
   renderNews();
 });
-
 function renderHome(){
   const days=DATA.days, last=days[days.length-1];
   document.getElementById("hero").innerHTML=`
@@ -618,7 +579,6 @@ function renderHome(){
     `<div class="news-item"><a href="${i.link}" target="_blank" rel="noopener">${i.title}</a>
      <div class="news-meta"><span>${i.source}</span><span>${i.time}</span><span class="badge b2">${i.category}</span></div></div>`).join("");
 }
-
 function renderExtras(){
   const ev=DATA.events||[];
   document.getElementById("home-events").innerHTML=ev.map(e=>
@@ -683,7 +643,7 @@ async function drawIntraday(code){
   const note=document.getElementById("intra-note");
   let pts=[];
   try{
-    const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
+    const d=await fetchIntraday();
     if(d.updated&&d.updated.startsWith(new Date().toLocaleDateString("sv")))
       pts=(d.series&&d.series[code])||[];
   }catch(e){}
@@ -735,10 +695,8 @@ document.getElementById("notify-btn").onclick=async()=>{
   alert(p==="granted"?"通知已開啟，盤中異常會提醒你":"通知未開啟，可到瀏覽器設定允許");};
 const darkBtn=document.getElementById("dark-toggle");
 if(localStorage.getItem("light")==="1") document.body.classList.add("light");
-
 darkBtn.onclick=()=>{const on=document.body.classList.toggle("light");
   localStorage.setItem("light",on?"1":"0"); };
-
 function renderReports(){
   const list=DATA.reports||[];
   document.getElementById("report-list").innerHTML=list.slice().reverse().map(r=>`
@@ -749,7 +707,12 @@ function renderReports(){
       <div class="block"><h3>明日關卡</h3><p style="line-height:1.85">${r.tomorrow}</p></div>
     </div>`).join("")||'<div class="hint">尚無報告</div>';
 }
-
+let _intraCache={t:0,d:null};
+async function fetchIntraday(){
+  if(Date.now()-_intraCache.t<30000&&_intraCache.d) return _intraCache.d;
+  const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
+  _intraCache={t:Date.now(),d}; return d;
+}
 async function renderPreopen(){
   const el=document.getElementById("preopen"); if(!el) return;
   const po=DATA.preopen;
@@ -775,7 +738,7 @@ async function renderPreopen(){
     return;
   }
   let quotes=[];
-  try{ const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
+  try{ const d=await fetchIntraday();
        quotes=(d.updated&&d.updated.startsWith(new Date().toLocaleDateString("sv")))?(d.quotes||[]):[]; }catch(e){}
   const qmap={}; quotes.forEach(q=>qmap[q.code]=q);
   const scored=DATA.tiers.map(t=>{
@@ -866,7 +829,7 @@ function renderTiers(){
 }
 async function loadIntra(){
   try{
-    const d=await (await fetch("data/intraday.json?t="+Date.now())).json();
+    const d=await fetchIntraday();
     document.getElementById("intra-updated").textContent=d.updated?("最後更新："+d.updated+"（台北時間）· 交易日 09:00–13:30 每 15 分鐘更新"):"尚無盤中資料，下一個交易日 09:00 起自動追蹤";
     document.querySelector("#intra tbody").innerHTML=(d.quotes||[]).map(q=>`<tr><td>${q.name}（${q.code}）</td><td>${fmt(q.price,2)}</td><td class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</td><td>${q.time}</td></tr>`).join("");
     document.getElementById("alerts").innerHTML=(d.alerts||[]).map(a=>`<div class="alert">⚠ ${a}</div>`).join("");
@@ -876,7 +839,6 @@ document.querySelectorAll("[data-month]").forEach(b=>b.onclick=()=>{month=b.data
 document.getElementById("q").oninput=()=>{renderDays();setupReveal();};
 document.getElementById("signal").onchange=renderDays;
 document.querySelectorAll("#days th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortAsc=sortK===k?!sortAsc:true;sortK=k;renderDays();});
-
 const revealIO=new IntersectionObserver(entries=>{
   entries.forEach((e,i)=>{
     if(e.isIntersecting){
@@ -890,7 +852,6 @@ function setupReveal(){
   document.querySelectorAll(".stat,.menu a,.strat,.news-item,.tier-chip,.panel,.tablewrap,.block,.hero,.cond div")
     .forEach(el=>{ if(!el.classList.contains("in")){ el.classList.add("reveal"); revealIO.observe(el);} });
 }
-
 // 背景粒子星塵
 (function(){
   const c=document.getElementById("bg-particles"),x=c.getContext("2d");
@@ -929,7 +890,6 @@ if(window.Chart){
     chart.ctx.shadowColor=ds.borderColor||"#22d3ee";},
     afterDatasetDraw(chart){chart.ctx.restore();}});
 }
-
 document.querySelectorAll(".block h3").forEach(el=>{
   const eb=document.createElement("div"); eb.className="eyebrow";
   eb.textContent="LIVE TELEMETRY"; el.parentNode.insertBefore(eb,el);});
@@ -938,7 +898,6 @@ if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 let deferredPrompt=null;
 window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;
   const b=document.getElementById("install");b.style.display="";b.onclick=async()=>{b.style.display="none";deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;};});
-
 </script>
 </body>
 </html>
