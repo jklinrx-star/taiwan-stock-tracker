@@ -628,7 +628,7 @@ function openStock(code){ const mode=location.hash==='#intraday'?'live':'daily';
       <div class="stat"><div class="k">相對大盤</div><div class="v ${cls(rel)}">${rel>0?"+":""}${rel.toFixed(2)}%</div><div class="hint">大盤 ${idx.pct.toFixed(2)}%</div></div>
     </div>
     <div class="block"><h3>${mode==="live"?"當天時刻波動（即時）":"每日收盤走勢（近3個月）"}</h3>
-      <div class="panel"><canvas id="intra-chart" height="180" style="width:100%"></canvas>
+      <div class="panel"><canvas id="intra-chart" height="360" style="width:100%;touch-action:pan-y"></canvas>
       <div class="hint" id="intra-note">載入盤中走勢…</div></div></div>
     <div class="block"><h3>為什麼在這一梯隊</h3>
       <div class="panel"><p style="line-height:1.85;font-size:15.5px;margin:0">${t.reason}</p></div></div>
@@ -653,16 +653,29 @@ function openStock(code){ const mode=location.hash==='#intraday'?'live':'daily';
   mode==='live'?(drawIntraday(code),loadStockNews(t)):drawDaily(code);
 }
 
+
+let _dailyPts=null,_dailyView=null;
+function drawDailyView(){
+  if(!_dailyPts) return;
+  const [s,e]=_dailyView;
+  drawPts(_dailyPts.slice(s,e),document.getElementById("intra-note"),"每日收盤（左右拉看歷史）");
+}
 async function drawDaily(code){
   const note=document.getElementById("intra-note"); let pts=[];
   try{const c=await (await fetch(`https://twstocks.jklinrx.workers.dev/?daily=${code}`)).json();
     if(Array.isArray(c)) pts=c.slice().sort((a,b)=>String(a[0]).localeCompare(String(b[0])));}catch(e){}
   if(pts.length<2){if(note)note.textContent="每日走勢載入中（Worker 需更新支援 daily）";return;}
-  drawPts(pts,note,"每日收盤");
+  _dailyPts=pts;_dailyView=[Math.max(0,pts.length-40),pts.length];drawDailyView();
+  const cv=document.getElementById("intra-chart");let dragX=null;
+  cv.onpointerdown=e=>{dragX=e.clientX;cv.setPointerCapture(e.pointerId);};
+  cv.onpointermove=e=>{if(dragX===null)return;const dx=e.clientX-dragX;
+    if(Math.abs(dx)>24){const shift=dx>0?-3:3;let[s,en]=_dailyView;const len=en-s;
+      s=Math.max(0,Math.min(pts.length-len,s+shift));_dailyView=[s,s+len];dragX=e.clientX;drawDailyView();}};
+  cv.onpointerup=()=>dragX=null;
 }
 function drawPts(pts,note,label){
   const cv=document.getElementById("intra-chart"); if(!cv) return;
-  const W=cv.width=cv.offsetWidth*2,H=cv.height=400,ctx=cv.getContext("2d");
+  const W=cv.width=cv.offsetWidth*2,H=cv.height=800,ctx=cv.getContext("2d");
   const vals=pts.map(p=>p[1]),mn=Math.min(...vals),mx=Math.max(...vals);
   const pad=(mx-mn)*0.12||1,lo=mn-pad,hi=mx+pad,L=110,R=W-40,T=36,B=H-56;
   const X=i=>L+(R-L)*i/Math.max(pts.length-1,1),Y=v=>T+(B-T)*(1-(v-lo)/(hi-lo));
@@ -714,7 +727,7 @@ async function drawIntraday(code){
   }catch(e){}
   if(!pts.length){ if(note) note.textContent="今天盤中資料累積中，09:00 開盤後每 5 分鐘一個點。"; return; }
   const cv=document.getElementById("intra-chart"); if(!cv) return;
-  const W=cv.width=cv.offsetWidth*2, H=cv.height=400, ctx=cv.getContext("2d");
+  const W=cv.width=cv.offsetWidth*2, H=cv.height=800, ctx=cv.getContext("2d");
   const vals=pts.map(p=>p[1]), mn=Math.min(...vals), mx=Math.max(...vals);
   const pad=(mx-mn)*0.12||mx*0.005||1, lo=mn-pad, hi=mx+pad;
   const L=110,R=W-40,T=36,B=H-56;
