@@ -117,6 +117,21 @@ def main():
         if code != "t00" and abs(pct) >= THRESH.get(code, 3.0):
             alerts.append(f"{now:%m/%d %H:%M} {name} 盤中 {pct:+.2f}%，價格 {p:,.2f}")
     series = backfill(series)
+    if not quotes:
+        prevs = {}
+        try:
+            d = json.loads(Path("data/data.json").read_text())
+            prevs = {t["code"]: t.get("close_prev") or t.get("close_latest") for t in d.get("tiers", [])}
+            prevs["t00"] = d["days"][-1]["close"]
+        except Exception:
+            pass
+        for code, name, _ in WATCH:
+            pts = series.get(code, [])
+            if pts and prevs.get(code):
+                p = pts[-1][1]
+                quotes.append({"code": code, "name": name, "price": p,
+                               "pct": round((p / prevs[code] - 1) * 100, 2),
+                               "time": pts[-1][0] + ":00", "trial": False})
     out = {"updated": now.strftime("%Y-%m-%d %H:%M"), "quotes": quotes, "alerts": alerts, "series": series}
     Path("data/intraday.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(json.dumps(out, ensure_ascii=False))
