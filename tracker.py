@@ -10,11 +10,17 @@ TPE = timezone(timedelta(hours=8))
 WATCH = [("t00", "加權指數", "tse_t00.tw"), ("2330", "台積電", "tse_2330.tw"),
          ("2317", "鴻海", "tse_2317.tw"), ("3661", "世芯-KY", "tse_3661.tw"),
          ("2395", "研華", "tse_2395.tw")]
+def tier_codes():
+    try:
+        d = json.loads(Path("data/data.json").read_text())
+        return [(t["code"], t["name"], f"tse_{t['code']}.tw") for t in d.get("tiers", [])]
+    except Exception:
+        return []
 LEVELS = {"t00": 37000, "2330": 2000}
 THRESH = {"3661": 5.0}
 
 def fetch():
-    chans = "|".join(c for _, _, c in WATCH)
+    chans = "|".join(c for _, _, c in WATCH + [x for x in tier_codes() if x[0] not in {w[0] for w in WATCH}])
     url = f"https://mis.twse.com.tw/stock/api/getStockInfo.jsp?ex_ch={chans}&json=1&delay=0"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=20) as r:
@@ -53,8 +59,16 @@ def main():
         print("非交易時段，略過")
         return
     quotes, alerts = [], []
-    for code, name, _ in WATCH:
-        q = next((x for x in fetch() if x.get("c") == code), None)
+    raw = fetch()
+    series = {}
+    try:
+        old = json.loads(Path("data/intraday.json").read_text())
+        if str(old.get("updated", "")).startswith(now.strftime("%Y-%m-%d")):
+            series = old.get("series", {})
+    except Exception:
+        pass
+    for code, name, _ in WATCH + [x for x in tier_codes() if x[0] not in {w[0] for w in WATCH}]:
+        q = next((x for x in raw if x.get("c") == code), None)
         if not q:
             continue
         trial = _positive([q.get("pz", "-")])
@@ -63,6 +77,9 @@ def main():
         if p is None or not prev:
             continue
         pct = (p / prev - 1) * 100
+        series.setdefault(code, []).append([now.strftime("%H:%M"), round(p, 2)])
+        if code not in {w[0] for w in WATCH}:
+            continue
         quotes.append({"code": code, "name": name, "price": round(p, 2),
                        "pct": round(pct, 2), "time": q.get("t", ""),
                        "trial": bool(trial and now.strftime("%H:%M") < "09:00")})
@@ -70,7 +87,7 @@ def main():
             alerts.append(f"{now:%m/%d %H:%M} {name} {p:,.2f}，跌破 {LEVELS[code]:,} 關卡")
         if code != "t00" and abs(pct) >= THRESH.get(code, 3.0):
             alerts.append(f"{now:%m/%d %H:%M} {name} 盤中 {pct:+.2f}%，價格 {p:,.2f}")
-    out = {"updated": now.strftime("%Y-%m-%d %H:%M"), "quotes": quotes, "alerts": alerts}
+    out = {"updated": now.strftime("%Y-%m-%d %H:%M"), "quotes": quotes, "alerts": alerts, "series": series}
     Path("data/intraday.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print(json.dumps(out, ensure_ascii=False))
 

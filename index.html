@@ -634,6 +634,9 @@ function openStock(code){
       <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(t.pct_20d||0)}">${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"}</div></div>
       <div class="stat"><div class="k">相對大盤</div><div class="v ${cls(rel)}">${rel>0?"+":""}${rel.toFixed(2)}%</div><div class="hint">大盤 ${idx.pct.toFixed(2)}%</div></div>
     </div>
+    <div class="block"><h3>當天時刻波動</h3>
+      <div class="panel"><canvas id="intra-chart" height="180" style="width:100%"></canvas>
+      <div class="hint" id="intra-note">載入盤中走勢…</div></div></div>
     <div class="block"><h3>為什麼在這一梯隊</h3>
       <div class="panel"><p style="line-height:1.85;font-size:15.5px;margin:0">${t.reason}</p></div></div>
     ${strat?`<div class="block"><h3>所屬戰略</h3>
@@ -653,6 +656,30 @@ function openStock(code){
       <br><span class="hint">這是研究資訊，不是投資建議，買賣前請自行評估風險。</span></p></div></div>
     <button class="active" onclick="addWatch('${t.code}','${t.name}')">加入自選股</button>`;
   document.getElementById("stock-modal").classList.add("show");
+  drawIntraday(code);
+}
+async function drawIntraday(code){
+  const note=document.getElementById("intra-note");
+  let pts=[];
+  try{
+    const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
+    if(d.updated&&d.updated.startsWith(new Date().toLocaleDateString("sv")))
+      pts=(d.series&&d.series[code])||[];
+  }catch(e){}
+  if(!pts.length){ if(note) note.textContent="今天盤中資料累積中，09:00 開盤後每 15 分鐘更新一個點。"; return; }
+  const cv=document.getElementById("intra-chart"); if(!cv) return;
+  const W=cv.width=cv.offsetWidth*2, H=cv.height=360, ctx=cv.getContext("2d");
+  const vals=pts.map(p=>p[1]), mn=Math.min(...vals), mx=Math.max(...vals), pad=(mx-mn)*0.15||1;
+  const X=i=>30+(W-60)*i/Math.max(pts.length-1,1), Y=v=>20+(H-70)*(1-(v-mn+pad)/(mx-mn+2*pad));
+  ctx.strokeStyle="#334155"; ctx.fillStyle="#94a3b8"; ctx.font="22px sans-serif";
+  [mx,(mx+mn)/2,mn].forEach(v=>{ctx.beginPath();ctx.moveTo(30,Y(v));ctx.lineTo(W-30,Y(v));ctx.stroke();
+    ctx.fillText(v.toLocaleString(undefined,{maximumFractionDigits:2}),34,Y(v)-6);});
+  ctx.strokeStyle=vals[vals.length-1]>=vals[0]?"#f87171":"#4ade80"; ctx.lineWidth=4; ctx.beginPath();
+  pts.forEach((p,i)=>i?ctx.lineTo(X(i),Y(p[1])):ctx.moveTo(X(i),Y(p[1]))); ctx.stroke();
+  ctx.fillStyle="#94a3b8";
+  ctx.fillText(pts[0][0],30,H-14);
+  const lt=pts[pts.length-1][0]; ctx.fillText(lt,W-30-ctx.measureText(lt).width,H-14);
+  if(note) note.textContent=`${pts[0][0]}–${lt} · 高 ${mx.toLocaleString()} · 低 ${mn.toLocaleString()} · 每 15 分鐘一個點`;
 }
 document.body.appendChild(document.getElementById("stock-modal"));
 document.addEventListener("click",e=>{
