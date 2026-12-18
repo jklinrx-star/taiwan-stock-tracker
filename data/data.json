@@ -1487,13 +1487,41 @@
   }
  ],
  "news": {
-  "updated": "2026-12-18 16:02",
+  "updated": "2026-12-18 16:52",
   "items": [
+   {
+    "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948911",
+    "time": "12/18 16:45",
+    "category": "工業電腦/電子"
+   },
+   {
+    "title": "大大寬頻攻AI高速連網商機　上市首日收漲",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9948871",
+    "time": "12/18 16:30",
+    "category": "半導體/AI"
+   },
    {
     "title": "大大寬頻每股53.17元掛牌上市 要成為 AI 應用的最後一哩路",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9948785",
     "time": "12/18 15:51",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股連3漲卻爆量收黑K！外資買超208億分析師揭後市3大隱憂- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdEh5WGlGOXFqYjQ1ZG9LVU1iTjQ2QmxjSXhvQmcyaGhfOVhYV2hoM0RVRG1mY0FiSUhZNGVDamxSQ2xZRDBYanduUUpzVmpQelR1QndVaWd1Y2tQWjRV?oc=5",
+    "time": "12/18 15:31",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "通寶半導體送件申請創新板上市 今年第11家",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KS2dFamhIMTFmVk1zd0VadWlUTXFQckJHUHNidDlDNExoOGoyV25XR2hBdmp0UGx5STY0NDJGRzlJTjFJd2JpWE5lQVNLZEp4ZVVrZFZQYkxOMkx3Y1E?oc=5",
+    "time": "12/18 15:23",
     "category": "半導體/AI"
    },
    {
@@ -1523,6 +1551,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAweG5HSExfWHlWRVY2allCOHlYUktNaTVNNFdmNnlZVXFYRXhoZ2t0dXMtOHY4QXczLUpLQTR4NmJTeVVqOUdoX2l3NnVPRjk1Rm5HWHhnOGU5Vk5HVVE?oc=5",
     "time": "12/18 15:10",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+    "time": "12/18 15:06",
+    "category": "半導體/AI"
    },
    {
     "title": "台股39000點得而復失　週線上漲1622點",
@@ -1557,13 +1592,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLWDZ2VE5Hd1JJTGhYOW5udm9jc3NZQml6WVhaTjFiNEhIYW9zUi1JS3Y1MjBiTURDU0Jqa1l5aGMyb1pYbTV3X1Y2WmlZSU9ndXFUTVhFaXhqcFZmNmc?oc=5",
     "time": "12/18 14:20",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "調查：遇心理困擾逾6成台灣人問AI 信任度僅3成",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTFlKNnVwb281VENVT0hESWV1cU94aEFBc1VRcjlTRE1LSnNhTzQtbUo2RzZQMWs2S0E3NHQ4TW9EU2s5RnhoMGQ4UlZuMGdBLWxMZy1yNGhXQlFKRFJz?oc=5",
-    "time": "12/18 14:16",
     "category": "半導體/AI"
    },
    {
@@ -1641,6 +1669,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EX1NHTW91TFFfTHIwdUtSUVh3Mlg5a2hYSmdnRmR2YkhaUVFhcTZybjZWeVgwWTVJc1BudWwxMi1JUm9zbVdWQXBiMWhfcEtwbXFmdkJxallhNU53RkJB?oc=5",
     "time": "12/18 13:13",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "調查：遇心理困擾逾6成台灣人問AI 信任度僅3成",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTFlKNnVwb281VENVT0hESWV1cU94aEFBc1VRcjlTRE1LSnNhTzQtbUo2RzZQMWs2S0E3NHQ4TW9EU2s5RnhoMGQ4UlZuMGdBLWxMZy1yNGhXQlFKRFJz?oc=5",
+    "time": "12/18 13:04",
     "category": "半導體/AI"
    },
    {
@@ -1850,6 +1885,13 @@
     "title": "台積電大漲65元台股開盤跳空漲逾千點強勢站回月線- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92dDlIcm52ZWVNY0dGdnlSY0RVTzh6VmVydTJveHlwTGV1Y2xoVXJ0TVIzamdSa1Z1QVRVVkpjT3hBbWJiYXAzenpaaDljbnhiSWV5OURGdUZDX3h5NGpR?oc=5",
+    "time": "12/18 09:10",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "傳輝達海外伺服器「只租不賣」每小時先收5美元再分帳| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVTlVSE4wRHU5QkJGd24xa3pSdXA4ZmRNM1pJZGVhZUF5dG1vUHlRV0dTTmxwUDZtZF9zUlRjMUFFMjAtY2ZfRWZnSGVGNjNSdVJPLUY1WHIxTmYxdmRB?oc=5",
     "time": "12/18 09:10",
     "category": "半導體/AI"
    },
@@ -3374,6 +3416,13 @@
    },
    {
     "title": "Luckey’s Erebor Bank Strikes Taiwan Fund Deal to Counter China - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVRrbDNZSzZoNi1oenJwTG5oTUF4Ymk0aEctYkdaanBzX0tOb2RjNk5ET2Zfc3djRU9ONTZXdldpLWZoZ3kzR3RCQW5uby1xbVlmVXVXWjFTSzZ6YVplUkU2YVV6NVpHTUQxblR3V3l5XzRueXc1bEJLLU9adWlVX3F2LVVRYUJsNkUzMFNiMXBtTy1FakhqRThjd1pWY1JPaVVIdzlHWEFueVhlRTFrSXprcw?oc=5",
+    "time": "12/17 01:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Luckey’s Erebor Bank Strikes Taiwan Fund Deal to Counter China - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVRrbDNZSzZoNi1oenJwTG5oTUF4Ymk0aEctYkdaanBzX0tOb2RjNk5ET2Zfc3djRU9ONTZXdldpLWZoZ3kzR3RCQW5uby1xbVlmVXVXWjFTSzZ6YVplUkU2YVV6NVpHTUQxblR3V3l5XzRueXc1bEJLLU9adWlVX3F2LVVRYUJsNkUzMFNiMXBtTy1FakhqRThjd1pWY1JPaVVIdzlHWEFueVhlRTFrSXprcw?oc=5",
     "time": "12/17 01:00",
@@ -8777,6 +8826,13 @@
     "category": "國際/總經"
    },
    {
+    "title": "Fed決策前夕資金縮手！資安股狂飆近10％ 台股中華資安、精誠等6檔商機曝光- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TSlBEalBFWWxwTENfVmJMV05VZnJoNmdER29Xb0ktOUVsZzlsd0dQdkFvNFhqNENiNzhLcTNfNDhTOGpUVlhvTXBBVVMtN1dfQVZSOFpYVkI5eGhpb1gw?oc=5",
+    "time": "12/09 16:00",
+    "category": "國際/總經"
+   },
+   {
     "title": "中山大學半導體學院進駐棧六庫陳其邁：人才是產業關鍵| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NmdaaF9CRVRpNGVvemxoSlRzOWY4b0kyM1FGWEVvMDZOaEx4NVBFQUZfNmhyVlN5Ymd4R2c3ZWIxT3Zvc0N5VzgzSWtMc1dBMjc5Y1gwMURqcW9YS1Bz?oc=5",
@@ -8831,13 +8887,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TjZtX3FXaWtYTEhRS2dVeHRSLUVqeTVUZnRSOHZ4blJjcUJkSmJla1BpRVJVSkpIX1cyTXNMb0M1VDlPZ3djRW9pUFlITFlZNnZRTlJFSE4zeGphekxN?oc=5",
     "time": "12/09 09:26",
     "category": "大盤/產業"
-   },
-   {
-    "title": "Fed決策前夕資金縮手！資安股狂飆近10％ 台股中華資安、精誠等6檔商機曝光- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TSlBEalBFWWxwTENfVmJMV05VZnJoNmdER29Xb0ktOUVsZzlsd0dQdkFvNFhqNENiNzhLcTNfNDhTOGpUVlhvTXBBVVMtN1dfQVZSOFpYVkI5eGhpb1gw?oc=5",
-    "time": "12/09 09:03",
-    "category": "國際/總經"
    },
    {
     "title": "《鋼鐵股》整合加速進軍AI半導體久陽搶攻次世代光通訊晶片設計- 證券",
@@ -9839,71 +9888,29 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMUhLc1RGRDJFRVVBSWtDVGxDTVQtLXdxRGs1YXV1TWR6aW9yOE10WHJhb1l6djJpbFdqcjFjNXZxbXlJZVd6Tk10WmJrS1ljcEhfVWxIcUVDdTFKS1U0?oc=5",
     "time": "12/03 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "半導體材料夯 耐特寫最強11月",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Xb2hUYjRQZ1d4eEdvbnRGMFh1bmZhTHZHNTJzdkR5b2ZLZkNicVNDSGRjYW9KSkQtOFp6dE9GX1RrbHpSVUp4S3U3Q042M3FBcUQ3Y0FGeWc2bFF6WThN?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "企業推AI代理卡關AWS副總裁：關鍵是缺語意而非資料| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41cXQ0MHBqeGl3dmNKX0k0bWc1RlFvOUVUNlFiYk9feG1wZkFQQTBiaWpwU1ZodklUUmxITW1FbzJDM21QN3ZxMVJyZ3NtZ19YNmozeW5Ibk8tYld0SlE?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "CNBC：輝達晶片助訓練中國衛星AI 遭伊朗用於鎖定美軍目標| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3dXBuZHJGLXRnamlzV1BxOVd5Ujl5M05lck03TFk2TW5acHU3Q3NNV0JHNlNQZVVOd1VyNkhsUzIwY2tIVmJkZUdJN1NyNlFNTlFmQUd0LXlxY3VQZWtv?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台指期夜盤上漲法人：輝達晶片轉運中國發展受矚| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZZ09Qekw3cjRwSE9uaGZjellOYmlRS2R6UzItc1ZIOHQ3NG4ybUxCcmQ1ME9XOUx3ejlhZVdIVlhtRm5YUGc5Vk5EWGN1NjhLS25SU2UxckVyTzRwUlE?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AWS：亞洲缺工與製造實力推動AI走進真實世界| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rMjdiOWJLMjdoY3BfZGt1VGY2X3JlWGs0YW1FUUJ1NERuekIwRUtOSF9RU2ljeTNCU3BkNmhHZ1cwRElJSTBKS1gtekp6MWxtNFlJNGszR2NPZWRzYnc?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《日股》AI股氣勢如虹 日經晨收漲逾800點",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XZ3VyR0VvaTd0VGpueUlpU0VvTWQ3RHQ1UUtmMlRKbk1MQ2trVnl2aU12aHpFYy01UVZJOFFlV0oxNnotVVhZbWNnVEQ3bVVja05kMjZEMkN5Y01UMnk4?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《半導體》世芯-KY迎三大成長動能外資看好未來五年喊買- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRlZuTG5ZVy1NRHRwU1p5dGx2ODh5OVI3aXJhelJvU2h3MjZwWkIzZWJvZTVhUjFJT3pJU1M2M0NBY3I2N2NKRFpTd3N4cVlvcDI3SHlic29jdm5Nd3ZZ?oc=5",
-    "time": "12/03 10:50",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
-    "category": "半導體/AI",
-    "title": "大大寬頻每股53.17元掛牌上市 要成為 AI 應用的最後一哩路",
+    "category": "工業電腦/電子",
+    "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9948785",
-    "time": "12/18 15:51"
+    "link": "https://money.udn.com/money/story/5607/9948911",
+    "time": "12/18 16:45"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "大大寬頻攻AI高速連網商機　上市首日收漲",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9948871",
+    "time": "12/18 16:30"
    },
    {
     "category": "法人/籌碼",
-    "title": "三大法人買超台股205.01億元",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948711",
-    "time": "12/18 15:21"
+    "title": "台股連3漲卻爆量收黑K！外資買超208億分析師揭後市3大隱憂- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdEh5WGlGOXFqYjQ1ZG9LVU1iTjQ2QmxjSXhvQmcyaGhfOVhYV2hoM0RVRG1mY0FiSUhZNGVDamxSQ2xZRDBYanduUUpzVmpQelR1QndVaWd1Y2tQWjRV?oc=5",
+    "time": "12/18 15:31"
    },
    {
     "category": "大盤/產業",
@@ -9918,13 +9925,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9948429",
     "time": "12/18 13:51"
-   },
-   {
-    "category": "金融/政策",
-    "title": "央行鬆綁信用管制　營建股走揚、京城欣巴巴漲停",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948319",
-    "time": "12/18 13:00"
    }
   ]
  },
