@@ -1487,8 +1487,43 @@
   }
  ],
  "news": {
-  "updated": "2026-12-18 14:56",
+  "updated": "2026-12-18 16:02",
   "items": [
+   {
+    "title": "大大寬頻每股53.17元掛牌上市 要成為 AI 應用的最後一哩路",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9948785",
+    "time": "12/18 15:51",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "三大法人買超台股205.01億元",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948711",
+    "time": "12/18 15:21",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台積電文教基金會攜手親子天下教育創新中心 Build Her Path本學年前進六所高中",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXWm5qTnAyeWt0dlNVbW10SEJUN3Bpa1FMcXFPeU9Sd01DUDBRZ2F3aGtFM3d0czN1Uk5JcG5tajFsWmp2c2JObmM2TzZ2MGZRSjlUYTBB?oc=5",
+    "time": "12/18 15:16",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "外資轉買超207億元！台股爆1.02兆元大量、劇震1,278點 台積電獨撐收高",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948691",
+    "time": "12/18 15:15",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "三大法人買超台股205.01億元| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAweG5HSExfWHlWRVY2allCOHlYUktNaTVNNFdmNnlZVXFYRXhoZ2t0dXMtOHY4QXczLUpLQTR4NmJTeVVqOUdoX2l3NnVPRjk1Rm5HWHhnOGU5Vk5HVVE?oc=5",
+    "time": "12/18 15:10",
+    "category": "法人/籌碼"
+   },
    {
     "title": "台股39000點得而復失　週線上漲1622點",
     "source": "經濟日報",
@@ -8735,6 +8770,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "美聯準會決策前夕觀望濃台股盤中跌逾480點、塑膠股抗跌| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQRXZuYkN0ZE1DdlVNRFZJSV9ndHdObGd4Z1NScC1zNjhiZk5pMW9aWGZRZXRRNEJuNV9VLURGemlzMHVtTk9JWDhjRXV3NWNkYm9KYVhsNl9fdUd3N2c?oc=5",
+    "time": "12/09 16:00",
+    "category": "國際/總經"
+   },
+   {
     "title": "中山大學半導體學院進駐棧六庫陳其邁：人才是產業關鍵| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NmdaaF9CRVRpNGVvemxoSlRzOWY4b0kyM1FGWEVvMDZOaEx4NVBFQUZfNmhyVlN5Ymd4R2c3ZWIxT3Zvc0N5VzgzSWtMc1dBMjc5Y1gwMURqcW9YS1Bz?oc=5",
@@ -8761,13 +8803,6 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNE5GUG14bEk2LXFsNERLMmltNU5IUFdaRTh4cFNPSFRfNHd3ZnhFVk5DV3dHXzYyTDc4ZWMxZnhfQ3FONTUxQW9fb2NmMGQ5M2ZnMUJvM3Y1QkJNM3c?oc=5",
     "time": "12/09 11:54",
     "category": "半導體/AI"
-   },
-   {
-    "title": "美聯準會決策前夕觀望濃台股盤中跌逾480點、塑膠股抗跌| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQRXZuYkN0ZE1DdlVNRFZJSV9ndHdObGd4Z1NScC1zNjhiZk5pMW9aWGZRZXRRNEJuNV9VLURGemlzMHVtTk9JWDhjRXV3NWNkYm9KYVhsNl9fdUd3N2c?oc=5",
-    "time": "12/09 11:05",
-    "category": "國際/總經"
    },
    {
     "title": "台股三周兩度暴跌逾2,000點！AI反彈又急殺00401A布局金融紡織分散科技風險- 理財",
@@ -9853,44 +9888,23 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRlZuTG5ZVy1NRHRwU1p5dGx2ODh5OVI3aXJhelJvU2h3MjZwWkIzZWJvZTVhUjFJT3pJU1M2M0NBY3I2N2NKRFpTd3N4cVlvcDI3SHlic29jdm5Nd3ZZ?oc=5",
     "time": "12/03 10:50",
     "category": "半導體/AI"
-   },
-   {
-    "title": "《盤中解析》台達電急拉漲停台股開低走高短多續揚- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ORXdIdEEzZWFIUDloSEtBbnhzaUh0UWVzSFdqSjRoUVAzSkFXWHVkQWZmVWt4REFiY0dqUVRuTjVVdDNidnhnOG9Mb3RjeC0wSGIyVHZLWm4tcjNkVU9F?oc=5",
-    "time": "12/03 10:30",
-    "category": "工業電腦/電子"
-   },
-   {
-    "title": "《美股掃瞄》AI股再遭狙擊 費半下挫2.6% Fed超鷹？債息升破5%",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vM01NaGN6aXIzVzk5dnEtN1V5NW1MVVI2NGtmREZacktBZlFyN3JRZXUxRDQ3ZTRieTNlMzlFS3o0VmsyTE5XUkdqQU9qeFVXWjRNeEMxWE8xTnZXc0VV?oc=5",
-    "time": "12/03 09:37",
-    "category": "國際/總經"
-   },
-   {
-    "title": "《日股》AI、半導體股續撐盤，日經收漲0.46%",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PLWVmUGV0dGttQnZXS1VMOEF6QmVoci1rNnJzTG9xUHdPVl82M04xZU5LTjhDVzZvSjBQSmhOb3FGLWlyWXJjcUx0bFkzcmEyblVjck1yM1pSWFkyUHBn?oc=5",
-    "time": "12/02 16:29",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOXFTRi0yMXUyZFhObEh1NHUySUpGcFNEVHc5eFdrUEVpVXlRRXpTY3ZzdXFLbDhnbWZ3S1NlNjJ0MGFyTU1WNUlWTXBiNmoySFhZTkN3dVlscDAwNGc?oc=5",
-    "time": "12/02 16:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "AI股反彈乏力美股標普500、那指開低| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOdjRLV2t2ZjlaY1hjT2NmYVB5MXhyc3ZFT0FwZzItd3lsY040bXJLX3RuSmpJMFJmeVVZS2VaenRVaGdTYkJCTXhPUVo5eklrbVhwQVhCRE5wTkZLV2c?oc=5",
-    "time": "12/02 16:00",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "大大寬頻每股53.17元掛牌上市 要成為 AI 應用的最後一哩路",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9948785",
+    "time": "12/18 15:51"
+   },
+   {
+    "category": "法人/籌碼",
+    "title": "三大法人買超台股205.01億元",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948711",
+    "time": "12/18 15:21"
+   },
    {
     "category": "大盤/產業",
     "title": "台股39000點得而復失　週線上漲1622點",
@@ -9899,25 +9913,11 @@
     "time": "12/18 14:54"
    },
    {
-    "category": "半導體/AI",
-    "title": "凱基金控展現AI軟實力 金融科技展驅動智富未來",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnYlBZZGpxVUF3U2pTazFsOElMQUFBX21iNDUzWlJEVTlxalJzb0RtN0c5NDhKcTQ4SC03dTdQaUxjRURKV0hxSGV1RGtfbnl2Q2lESjV3?oc=5",
-    "time": "12/18 14:49"
-   },
-   {
     "category": "國際/總經",
     "title": "美股四巫日 VS. 富時指數調整生效 台股收盤上漲170點爆量突破兆元",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9948429",
     "time": "12/18 13:51"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "兼具政策鬆綁及高殖利率題材 法人調高達麗目標價",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948373",
-    "time": "12/18 13:17"
    },
    {
     "category": "金融/政策",
