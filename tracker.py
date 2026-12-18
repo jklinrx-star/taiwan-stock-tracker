@@ -86,8 +86,10 @@ def backfill(series):
         try:
             req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
             r = json.load(urllib.request.urlopen(req, timeout=15))["chart"]["result"][0]
+            today = datetime.now(TPE).date()
             pts = [[datetime.fromtimestamp(t, TPE).strftime("%H:%M"), round(c, 2)]
-                   for t, c in zip(r.get("timestamp", []), r["indicators"]["quote"][0]["close"]) if c]
+                   for t, c in zip(r.get("timestamp", []), r["indicators"]["quote"][0]["close"])
+                   if c and datetime.fromtimestamp(t, TPE).date() == today]
             merged = {p[0]: p[1] for p in pts}
             for tm, v in series.get(code, []):
                 merged[tm] = v
