@@ -849,17 +849,16 @@ async function renderPreopen(){
       <div class="pack-body">${items}</div></div>`;
     const rows=items=>items.map(t=>`<div class="stock" data-code="${t.code}">
       <span><span class="badge ${t.weight>=15?"b1":"b2"}">${t.weight}%</span>
-      <span class="nm">${t.name}</span>（${t.code}）· ${t.type} · ${t.action}（08:00 版 ${t.weight_prev}%）</span>
-      <span>試撮 ${fmt(t.trial_price,2)} <span class="${cls(t.trial_pct)}">${t.trial_pct>0?"+":""}${t.trial_pct.toFixed(2)}%</span> · 量 ${t.trial_vol} 張</span>
+      <span class="nm">${t.name}</span>（${t.code}）· ${t.type}${t.tier?" · "+t.tier:""} · ${t.action}${t.weight_prev!=null&&t.weight_prev!==t.weight?"（08:00 版 "+t.weight_prev+"%）":""}</span>
+      <span>${t.trial_price!=null?`試撮 ${fmt(t.trial_price,2)} <span class="${cls(t.trial_pct)}">${t.trial_pct>0?"+":""}${Number(t.trial_pct).toFixed(2)}%</span> · 量 ${t.trial_vol} 張`:`昨收 ${fmt(t.prev_close,2)}${t.pct_week!=null?` · 當週 ${t.pct_week>0?"+":""}${Number(t.pct_week).toFixed(2)}% · 近20日 ${t.pct_20d>0?"+":""}${Number(t.pct_20d).toFixed(2)}%`:""}`}</span>
       <span class="rs">${t.reason}</span></div>`).join("");
-    const atk=po.items.map(t=>({...t,weight:t.code==="3661"?10:Math.round(t.weight*1.4)}));
-    const def=po.items.filter(t=>["2412","2330","2317","2395"].includes(t.code))
-      .map(t=>({...t,weight:t.code==="2412"?20:t.weight}));
+    const pkgs=(po.packages&&po.packages.length)?po.packages:[
+      {name:"進攻型",cash:10,desc:"動能優先，跳空股小量跟",logic:"",items:po.items.map(t=>({...t,weight:t.code==="3661"?10:Math.round(t.weight*1.4)}))},
+      {name:"平衡型（預設推薦）",cash:po.cash,desc:"預設推薦，試撮後調整",logic:"",items:po.items},
+      {name:"防守型",cash:50,desc:"保本優先，只留權值防守",logic:"",items:po.items.filter(t=>["2412","2330","2317","2395"].includes(t.code)).map(t=>({...t,weight:t.code==="2412"?20:t.weight}))}];
     el.innerHTML=`
     <div style="font-size:15px;margin-bottom:12px"><b>${po.stage}</b> · ${po.updated}<br>${po.index_note}</div>
-    ${pack("進攻型組合",10,"動能優先，跳空股小量跟",rows(atk),false)}
-    ${pack("平衡型組合",po.cash,"預設推薦，試撮後調整",rows(po.items),false)}
-    ${pack("防守型組合",50,"保本優先，只留權值防守",rows(def),false)}
+    ${pkgs.map(p=>pack(p.name+"組合",p.cash,p.desc,(p.logic?`<div class="hint" style="margin:4px 0 8px">${p.logic}</div>`:"")+rows(p.items),false)).join("")}
     <div class="hint" style="margin-top:10px">${po.summary}<br>${po.opening}<br>研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
     return;
   }
