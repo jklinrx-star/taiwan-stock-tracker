@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "peak": {
   "date": "2026-10-06",
   "close": 49822.55
@@ -1170,6 +1170,28 @@
    "vol_ratio": 0.932,
    "foreign_streak": -1,
    "hidden": "指數站回38,000與10日線但仍低於月線約38,850點；投信主導、外資轉賣且期貨淨空單再破10萬口，反彈籌碼未全面轉多（推測）"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "五",
+   "close": 38437.38,
+   "chg": 170.15,
+   "pct": 0.44,
+   "cum_pct": -22.85,
+   "turnover": 10436.06,
+   "foreign": 207.71,
+   "trust": -20.51,
+   "dealer": 17.81,
+   "total": 205.02,
+   "event": "費半漲8.65%、輝達漲11.75%帶動開高衝上39,409點，獲利了結與Micron盤後跌拖累記憶體/PCB重挫，指數一度翻黑、終場漲170.15點收38,437.38點，月線得而復失；外資轉買207.71億，機器人與營建（央行房市鬆綁）領漲，富時調整使成交值放大",
+   "open": 39030.44,
+   "high": 39409.04,
+   "low": 38131.29,
+   "amp": 3.34,
+   "close_pos": 0.239,
+   "vol_ratio": 1.3,
+   "foreign_streak": 1,
+   "hidden": "外資現貨轉買但指數收盤位置僅0.24、櫃買跌1.14%，權值撐盤與中小型/PCB記憶體賣壓並存，籌碼分歧未解；站上月線約38,970點與外資連買前不追高（推測）"
   }
  ],
  "tiers": [
@@ -1178,219 +1200,290 @@
    "tier": "第一梯隊",
    "code": "2330",
    "name": "台積電",
-   "close_prev": 2020,
-   "close_latest": 2090,
-   "pct": 3.47,
+   "close_prev": 2090.0,
+   "close_latest": 2125.0,
+   "pct": 1.67,
    "status": "核心",
-   "reason": "11月營收年增63.5%、本益比約21.3倍，收2,090元站穩2,000元；ADR溢價仍高、短線漲多",
-   "pct_week": 3.98,
-   "pct_20d": -3.91
+   "reason": "11月營收年增63.5%、收2,125元獨撐大盤（貢獻約284點）；月線未站上、ADR盤後回落",
+   "pct_week": 5.72,
+   "pct_20d": 6.25,
+   "price_date": "2026-12-18",
+   "pct_5d": 5.72
   },
   {
    "type": "中長線基本面型",
    "tier": "第一梯隊",
    "code": "2317",
    "name": "鴻海",
-   "close_prev": 212,
-   "close_latest": 216,
-   "pct": 1.89,
+   "close_prev": 216.0,
+   "close_latest": 222.5,
+   "pct": 3.01,
    "status": "核心",
-   "reason": "11月營收年增49.3%、本益比約13.1倍；今日漲幅落後大盤、毛利率低",
-   "pct_week": 4.85,
-   "pct_20d": -2.26
+   "reason": "收222.5元為當日最高、漲3.01%強於大盤，11月營收年增49.3%、本益比約13.5倍；毛利率低",
+   "pct_week": 8.01,
+   "pct_20d": 5.95,
+   "price_date": "2026-12-18",
+   "pct_5d": 8.01
   },
   {
    "type": "中長線基本面型",
    "tier": "第二梯隊",
    "code": "2308",
    "name": "台達電",
-   "close_prev": 971,
-   "close_latest": 1035,
-   "pct": 6.59,
+   "close_prev": 1035.0,
+   "close_latest": 1050.0,
+   "pct": 1.45,
    "status": "觀察",
-   "reason": "連2日強漲收1,035元、11月營收年增42.4%；本益比約31.1倍、毛利率下滑，不追高",
-   "pct_week": 8.38,
-   "pct_20d": -2.36
+   "reason": "收1,050元漲1.45%、11月營收年增42.4%；本益比約31倍、毛利率下滑，不追高",
+   "pct_week": 9.95,
+   "pct_20d": 16.67,
+   "price_date": "2026-12-18",
+   "pct_5d": 9.95
   },
   {
    "type": "中長線基本面型",
    "tier": "第二梯隊",
-   "code": "2345",
-   "name": "智邦",
-   "close_prev": 1700,
-   "close_latest": 1830,
-   "pct": 7.65,
-   "status": "觀察",
-   "reason": "11月營收年增106.6%、今日漲7.65%收1,830元；波動大、法人分歧",
-   "pct_week": 19.22,
-   "pct_20d": 28.88
+   "code": "2382",
+   "name": "廣達",
+   "close_prev": 270.5,
+   "close_latest": 281.0,
+   "pct": 3.88,
+   "status": "由第三梯隊升上",
+   "reason": "收281元漲3.88%明顯強於大盤、本益比約11.4倍估值低；AI伺服器毛利率偏低",
+   "pct_week": 7.46,
+   "pct_20d": 11.51,
+   "price_date": "2026-12-18",
+   "pct_5d": 7.46
   },
   {
    "type": "中長線基本面型",
    "tier": "第二梯隊",
-   "code": "2408",
-   "name": "南亞科",
-   "close_prev": 300,
-   "close_latest": 317.5,
-   "pct": 5.83,
-   "status": "12/17新增",
-   "reason": "11月營收年增365.4%創新高、Q3毛利率85.7%、本益比約6.3倍；景氣高峰與Micron財報變數大",
-   "pct_week": 4.79,
-   "pct_20d": 8.18
+   "code": "2049",
+   "name": "上銀",
+   "close_prev": 320.5,
+   "close_latest": 348.0,
+   "pct": 8.58,
+   "status": "12/18新增（雙屬性）",
+   "reason": "11月營收29.02億元年增33%創新高、Q3 EPS 3.48元毛利率36.3%、訂單能見度至2027年中；連2日大漲、本益比約39倍不追",
+   "pct_week": 21.04,
+   "pct_20d": 43.51,
+   "price_date": "2026-12-18",
+   "pct_5d": 21.04
   },
   {
    "type": "中長線基本面型",
    "tier": "第三梯隊",
-   "code": "2382",
-   "name": "廣達",
-   "close_prev": 264,
-   "close_latest": 270.5,
-   "pct": 2.46,
+   "code": "2345",
+   "name": "智邦",
+   "close_prev": 1830.0,
+   "close_latest": 1840.0,
+   "pct": 0.55,
    "status": "由第二梯隊降下",
-   "reason": "本益比約11.0倍估值低；連日漲幅落後大盤、相對強度弱",
-   "pct_week": 3.45,
-   "pct_20d": 2.07
+   "reason": "11月營收年增106.6%但當週已大漲、今日僅漲0.55%落後；估值與波動高，只觀察",
+   "pct_week": 19.87,
+   "pct_20d": 49.59,
+   "price_date": "2026-12-18",
+   "pct_5d": 19.87
   },
   {
    "type": "中長線基本面型",
    "tier": "第三梯隊",
    "code": "2881",
    "name": "富邦金",
-   "close_prev": 122.5,
-   "close_latest": 130.5,
-   "pct": 6.53,
-   "status": "12/17新增",
-   "reason": "前11月EPS 8.76元居金控之冠、今日漲6.53%；11月單月獲利僅2.2億元、壽險評價波動大",
-   "pct_week": 10.13,
-   "pct_20d": -11.82
+   "close_prev": 130.5,
+   "close_latest": 128.5,
+   "pct": -1.53,
+   "status": "觀察",
+   "reason": "前11月EPS 8.76元居冠；今日跌1.53%、11月單月獲利僅2.2億元，金融相對弱",
+   "pct_week": 8.44,
+   "pct_20d": -5.86,
+   "price_date": "2026-12-18",
+   "pct_5d": 8.44
   },
   {
    "type": "中長線基本面型",
    "tier": "第三梯隊",
-   "code": "6446",
-   "name": "藥華藥",
-   "close_prev": 1220,
-   "close_latest": 1260,
-   "pct": 3.28,
-   "status": "觀察",
-   "reason": "高成長、今日漲3.28%；本益比約57.5倍，估值高只觀察",
-   "pct_week": -1.95,
-   "pct_20d": 1.2
+   "code": "2408",
+   "name": "南亞科",
+   "close_prev": 317.5,
+   "close_latest": 289.0,
+   "pct": -8.98,
+   "status": "由第二梯隊降下",
+   "reason": "11月營收年增365.4%、Q3毛利率85.7%；Micron財報利多出盡、今日重挫8.98%失守300元，先觀察止跌",
+   "pct_week": -4.62,
+   "pct_20d": 9.26,
+   "price_date": "2026-12-18",
+   "pct_5d": -4.62
   },
   {
    "type": "短線強勢型",
    "tier": "第一梯隊",
    "code": "2395",
    "name": "研華",
-   "close_prev": 687,
-   "close_latest": 706,
-   "pct": 2.77,
+   "close_prev": 706.0,
+   "close_latest": 776.0,
+   "pct": 9.92,
    "status": "核心",
-   "reason": "工業電腦龍頭連日相對強、收706元；盤中高727元回落、高檔追高風險",
-   "pct_week": 8.79,
-   "pct_20d": 19.87
-  },
-  {
-   "type": "短線強勢型",
-   "tier": "第一梯隊",
-   "code": "3037",
-   "name": "欣興",
-   "close_prev": 597,
-   "close_latest": 656,
-   "pct": 9.88,
-   "status": "由第三梯隊升上",
-   "reason": "漲停收656元、11月營收年增71.1%創新高、外資至12/16連3買；投信連9賣、漲停不追",
-   "pct_week": 8.61,
-   "pct_20d": -0.91
+   "reason": "漲停收776元創高、機器人/工業電腦領漲；連3日大漲當週漲幅大，嚴禁追高",
+   "pct_week": 19.57,
+   "pct_20d": 49.23,
+   "price_date": "2026-12-18",
+   "pct_5d": 19.57
   },
   {
    "type": "短線強勢型",
    "tier": "第二梯隊",
    "code": "3661",
    "name": "世芯-KY",
-   "close_prev": 4495,
-   "close_latest": 4480,
-   "pct": -0.33,
-   "status": "由第一梯隊降下",
-   "reason": "大盤漲3.8%逆勢跌0.33%、盤中高4,820元大幅回吐；本益比約49.6倍、波動極大",
-   "pct_week": 18.99,
-   "pct_20d": 13.42
-  },
-  {
-   "type": "短線強勢型",
-   "tier": "第二梯隊",
-   "code": "2618",
-   "name": "長榮航",
-   "close_prev": 44.35,
-   "close_latest": 45.6,
-   "pct": 2.82,
+   "close_prev": 4480.0,
+   "close_latest": 4585.0,
+   "pct": 2.34,
    "status": "觀察",
-   "reason": "收45.6元為盤中最高、航空中相對強；籌碼仍分歧",
-   "pct_week": 6.79,
-   "pct_20d": -2.57
+   "reason": "收4,585元漲2.34%強於大盤；盤中高4,775元回吐、本益比約51倍波動極大",
+   "pct_week": 21.78,
+   "pct_20d": 41.51,
+   "price_date": "2026-12-18",
+   "pct_5d": 21.78
   },
   {
    "type": "短線強勢型",
    "tier": "第二梯隊",
+   "code": "2464",
+   "name": "盟立",
+   "close_prev": 180.5,
+   "close_latest": 198.5,
+   "pct": 9.97,
+   "status": "12/18新增",
+   "reason": "漲停收198.5元、11月營收年增109.9%、在手訂單逾200億元、Q3 EPS 2.81元；本益比約51倍、漲停不追",
+   "pct_week": 19.22,
+   "pct_20d": 68.94,
+   "price_date": "2026-12-18",
+   "pct_5d": 19.22
+  },
+  {
+   "type": "短線強勢型",
+   "tier": "第二梯隊",
+   "code": "2548",
+   "name": "華固",
+   "close_prev": 101.0,
+   "close_latest": 106.5,
+   "pct": 5.45,
+   "status": "12/18新增",
+   "reason": "收106.5元漲5.45%，央行房市管制鬆綁受惠；11月營收年減90.3%交屋空窗，政策題材待銷售驗證",
+   "pct_week": 7.36,
+   "pct_20d": 20.48,
+   "price_date": "2026-12-18",
+   "pct_5d": 7.36
+  },
+  {
+   "type": "短線強勢型",
+   "tier": "第三梯隊",
+   "code": "3037",
+   "name": "欣興",
+   "close_prev": 656.0,
+   "close_latest": 633.0,
+   "pct": -3.51,
+   "status": "由第一梯隊降下",
+   "reason": "昨漲停今跌3.51%收633元、盤中高700元大幅回吐，PCB族群賣壓重；先觀察止跌",
+   "pct_week": 4.8,
+   "pct_20d": 17.88,
+   "price_date": "2026-12-18",
+   "pct_5d": 4.8
+  },
+  {
+   "type": "短線強勢型",
+   "tier": "第三梯隊",
    "code": "2301",
    "name": "光寶科",
-   "close_prev": 194.5,
-   "close_latest": 213.5,
-   "pct": 9.77,
-   "status": "12/17重新列入",
-   "reason": "漲停收213.5元、電源族群強勢；單日急漲、法人動向待確認不追",
-   "pct_week": 8.65,
-   "pct_20d": 2.64
+   "close_prev": 213.5,
+   "close_latest": 211.0,
+   "pct": -1.17,
+   "status": "由第二梯隊降下",
+   "reason": "昨漲停今跌1.17%收211元、相對弱；電源題材待法人確認",
+   "pct_week": 7.38,
+   "pct_20d": 20.23,
+   "price_date": "2026-12-18",
+   "pct_5d": 7.38
   },
   {
    "type": "短線強勢型",
    "tier": "第三梯隊",
    "code": "1795",
    "name": "美時",
-   "close_prev": 153,
-   "close_latest": 168,
-   "pct": 9.8,
-   "status": "12/17新增觀察",
-   "reason": "連2日漲停、11月營收年增184.9%含併購效應；Q3虧損、負債比高，只觀察不追",
-   "pct_week": 29.73,
-   "pct_20d": 50.67
-  },
-  {
-   "type": "短線強勢型",
-   "tier": "第三梯隊",
-   "code": "2610",
-   "name": "華航",
-   "close_prev": 21.5,
-   "close_latest": 21.65,
-   "pct": 0.7,
+   "close_prev": 168.0,
+   "close_latest": 176.5,
+   "pct": 5.06,
    "status": "觀察",
-   "reason": "收21.65元僅漲0.70%、明顯落後大盤；投信買盤未延續",
-   "pct_week": 4.85,
-   "pct_20d": -5.45
+   "reason": "收176.5元漲5.06%連日強勢、11月營收年增184.9%含併購；Q3虧損、只觀察不追",
+   "pct_week": 36.29,
+   "pct_20d": 73.89,
+   "price_date": "2026-12-18",
+   "pct_5d": 36.29
   },
   {
    "type": "短線強勢型",
    "tier": "第三梯隊",
    "code": "2412",
    "name": "中華電",
-   "close_prev": 173.5,
-   "close_latest": 171,
-   "pct": -1.44,
-   "status": "由第二梯隊降下",
-   "reason": "逆勢跌1.44%收171元，防禦資金連日退潮；本益比約31.4倍",
-   "pct_week": 1.49,
-   "pct_20d": 3.95
+   "close_prev": 171.0,
+   "close_latest": 172.5,
+   "pct": 0.88,
+   "status": "觀察",
+   "reason": "收172.5元漲0.88%相對抗跌、防守壓艙；本益比約31.7倍、反彈日易落後",
+   "pct_week": 2.37,
+   "pct_20d": 6.15,
+   "price_date": "2026-12-18",
+   "pct_5d": 2.37
+  },
+  {
+   "type": "中長線基本面型",
+   "tier": "移除",
+   "code": "6446",
+   "name": "藥華藥",
+   "close_prev": 1260,
+   "close_latest": 1225,
+   "pct": -2.78,
+   "status": "12/18移除",
+   "reason": "跌2.78%收1,225元、本益比約56倍估值高，名額讓給上銀",
+   "pct_week": -4.67,
+   "pct_20d": -1.61
+  },
+  {
+   "type": "短線強勢型",
+   "tier": "移除",
+   "code": "2618",
+   "name": "長榮航",
+   "close_prev": 45.6,
+   "close_latest": 45.05,
+   "pct": -1.21,
+   "status": "12/18移除",
+   "reason": "跌1.21%收45.05元、航空相對弱，名額讓給盟立/華固",
+   "pct_week": 5.5,
+   "pct_20d": -3.75
+  },
+  {
+   "type": "短線強勢型",
+   "tier": "移除",
+   "code": "2610",
+   "name": "華航",
+   "close_prev": 21.65,
+   "close_latest": 21.3,
+   "pct": -1.62,
+   "status": "12/18移除",
+   "reason": "跌1.62%收21.3元連日落後",
+   "pct_week": 3.15,
+   "pct_20d": -6.98
   },
   {
    "type": "中長線基本面型",
    "tier": "移除",
    "code": "5871",
    "name": "中租-KY",
-   "close_prev": 93.4,
+   "close_prev": 94.4,
    "close_latest": 94.4,
-   "pct": 1.07,
+   "pct": 0.0,
    "status": "12/17移除",
-   "reason": "僅漲1.07%落後大盤，名額讓給南亞科/富邦金",
+   "reason": "收94.4元持平，名額讓給南亞科/富邦金",
    "pct_week": 2.05,
    "pct_20d": -4.93
   },
@@ -1399,166 +1492,96 @@
    "tier": "移除",
    "code": "3231",
    "name": "緯創",
-   "close_prev": 143,
-   "close_latest": 144,
-   "pct": 0.7,
+   "close_prev": 144,
+   "close_latest": 148.5,
+   "pct": 3.12,
    "status": "12/17移除",
-   "reason": "僅漲0.70%連日落後，AI伺服器中相對弱",
-   "pct_week": -3.36,
-   "pct_20d": -11.11
+   "reason": "漲3.12%收148.5元相對強，待延續確認再評估",
+   "pct_week": -0.34,
+   "pct_20d": -8.33
   },
   {
    "type": "中長線基本面型",
    "tier": "移除",
    "code": "2890",
    "name": "永豐金",
-   "close_prev": 34.65,
-   "close_latest": 35.8,
-   "pct": 3.32,
+   "close_prev": 35.8,
+   "close_latest": 34.5,
+   "pct": -3.63,
    "status": "12/17移除",
-   "reason": "漲3.32%但金融名額由獲利居冠的富邦金取代",
-   "pct_week": -0.97,
-   "pct_20d": -11.38
+   "reason": "跌3.63%收34.5元、金融弱勢",
+   "pct_week": -4.57,
+   "pct_20d": -14.6
   },
   {
    "type": "短線強勢型",
    "tier": "移除",
    "code": "3045",
    "name": "台灣大",
-   "close_prev": 129.5,
-   "close_latest": 127,
-   "pct": -1.93,
+   "close_prev": 127,
+   "close_latest": 128.5,
+   "pct": 1.18,
    "status": "12/17移除",
-   "reason": "逆勢跌1.93%，防禦角色連日減弱",
-   "pct_week": -0.78,
-   "pct_20d": -0.39
+   "reason": "漲1.18%收128.5元，防禦角色由中華電擔任",
+   "pct_week": 0.39,
+   "pct_20d": 0.79
   },
   {
    "type": "短線強勢型",
    "tier": "移除",
    "code": "6757",
    "name": "台灣虎航",
-   "close_prev": 53.8,
-   "close_latest": 54,
-   "pct": 0.37,
+   "close_prev": 54,
+   "close_latest": 53.3,
+   "pct": -1.3,
    "status": "12/16移除",
-   "reason": "漲0.37%落後且流動性不足",
-   "pct_week": 6.72,
-   "pct_20d": -3.91
+   "reason": "跌1.30%收53.3元、流動性不足",
+   "pct_week": 5.34,
+   "pct_20d": -5.16
   },
   {
    "type": "短線強勢型",
    "tier": "移除",
    "code": "2880",
    "name": "華南金",
-   "close_prev": 39,
-   "close_latest": 38.3,
-   "pct": -1.79,
+   "close_prev": 38.3,
+   "close_latest": 37,
+   "pct": -3.39,
    "status": "12/16移除",
-   "reason": "逆勢跌1.79%連日弱勢",
-   "pct_week": -5.55,
-   "pct_20d": -20.54
+   "reason": "跌3.39%收37元連日弱勢",
+   "pct_week": -8.76,
+   "pct_20d": -23.24
   },
   {
    "type": "中長線基本面型",
    "tier": "移除",
    "code": "3711",
    "name": "日月光投控",
-   "close_prev": 492,
-   "close_latest": 534,
-   "pct": 8.54,
+   "close_prev": 534,
+   "close_latest": 526,
+   "pct": -1.5,
    "status": "12/15移除",
-   "reason": "今日大漲8.54%收534元，待法人確認再評估是否重新列入",
-   "pct_week": 8.98,
-   "pct_20d": -2.56
+   "reason": "跌1.50%收526元，待法人確認再評估",
+   "pct_week": 7.35,
+   "pct_20d": -4.02
   },
   {
    "type": "短線強勢型",
    "tier": "移除",
    "code": "2303",
    "name": "聯電",
-   "close_prev": 82.6,
-   "close_latest": 86.1,
-   "pct": 4.24,
+   "close_prev": 86.1,
+   "close_latest": 86,
+   "pct": -0.12,
    "status": "12/15移除",
-   "reason": "今日漲4.24%收86.1元，待量價延續確認",
-   "pct_week": 3.24,
-   "pct_20d": -7.42
+   "reason": "收86元小跌，量價未確認",
+   "pct_week": 3.12,
+   "pct_20d": -7.53
   }
  ],
  "news": {
-  "updated": "2026-12-18 16:52",
+  "updated": "2026-12-18 14:56",
   "items": [
-   {
-    "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948911",
-    "time": "12/18 16:45",
-    "category": "工業電腦/電子"
-   },
-   {
-    "title": "大大寬頻攻AI高速連網商機　上市首日收漲",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9948871",
-    "time": "12/18 16:30",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "大大寬頻每股53.17元掛牌上市 要成為 AI 應用的最後一哩路",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9948785",
-    "time": "12/18 15:51",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股連3漲卻爆量收黑K！外資買超208億分析師揭後市3大隱憂- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdEh5WGlGOXFqYjQ1ZG9LVU1iTjQ2QmxjSXhvQmcyaGhfOVhYV2hoM0RVRG1mY0FiSUhZNGVDamxSQ2xZRDBYanduUUpzVmpQelR1QndVaWd1Y2tQWjRV?oc=5",
-    "time": "12/18 15:31",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "通寶半導體送件申請創新板上市 今年第11家",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KS2dFamhIMTFmVk1zd0VadWlUTXFQckJHUHNidDlDNExoOGoyV25XR2hBdmp0UGx5STY0NDJGRzlJTjFJd2JpWE5lQVNLZEp4ZVVrZFZQYkxOMkx3Y1E?oc=5",
-    "time": "12/18 15:23",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "三大法人買超台股205.01億元",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948711",
-    "time": "12/18 15:21",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台積電文教基金會攜手親子天下教育創新中心 Build Her Path本學年前進六所高中",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXWm5qTnAyeWt0dlNVbW10SEJUN3Bpa1FMcXFPeU9Sd01DUDBRZ2F3aGtFM3d0czN1Uk5JcG5tajFsWmp2c2JObmM2TzZ2MGZRSjlUYTBB?oc=5",
-    "time": "12/18 15:16",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "外資轉買超207億元！台股爆1.02兆元大量、劇震1,278點 台積電獨撐收高",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948691",
-    "time": "12/18 15:15",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "三大法人買超台股205.01億元| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAweG5HSExfWHlWRVY2allCOHlYUktNaTVNNFdmNnlZVXFYRXhoZ2t0dXMtOHY4QXczLUpLQTR4NmJTeVVqOUdoX2l3NnVPRjk1Rm5HWHhnOGU5Vk5HVVE?oc=5",
-    "time": "12/18 15:10",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
-    "time": "12/18 15:06",
-    "category": "半導體/AI"
-   },
    {
     "title": "台股39000點得而復失　週線上漲1622點",
     "source": "經濟日報",
@@ -1592,6 +1615,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLWDZ2VE5Hd1JJTGhYOW5udm9jc3NZQml6WVhaTjFiNEhIYW9zUi1JS3Y1MjBiTURDU0Jqa1l5aGMyb1pYbTV3X1Y2WmlZSU9ndXFUTVhFaXhqcFZmNmc?oc=5",
     "time": "12/18 14:20",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "調查：遇心理困擾逾6成台灣人問AI 信任度僅3成",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTFlKNnVwb281VENVT0hESWV1cU94aEFBc1VRcjlTRE1LSnNhTzQtbUo2RzZQMWs2S0E3NHQ4TW9EU2s5RnhoMGQ4UlZuMGdBLWxMZy1yNGhXQlFKRFJz?oc=5",
+    "time": "12/18 14:16",
     "category": "半導體/AI"
    },
    {
@@ -1669,13 +1699,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EX1NHTW91TFFfTHIwdUtSUVh3Mlg5a2hYSmdnRmR2YkhaUVFhcTZybjZWeVgwWTVJc1BudWwxMi1JUm9zbVdWQXBiMWhfcEtwbXFmdkJxallhNU53RkJB?oc=5",
     "time": "12/18 13:13",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "調查：遇心理困擾逾6成台灣人問AI 信任度僅3成",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTFlKNnVwb281VENVT0hESWV1cU94aEFBc1VRcjlTRE1LSnNhTzQtbUo2RzZQMWs2S0E3NHQ4TW9EU2s5RnhoMGQ4UlZuMGdBLWxMZy1yNGhXQlFKRFJz?oc=5",
-    "time": "12/18 13:04",
     "category": "半導體/AI"
    },
    {
@@ -1885,13 +1908,6 @@
     "title": "台積電大漲65元台股開盤跳空漲逾千點強勢站回月線- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92dDlIcm52ZWVNY0dGdnlSY0RVTzh6VmVydTJveHlwTGV1Y2xoVXJ0TVIzamdSa1Z1QVRVVkpjT3hBbWJiYXAzenpaaDljbnhiSWV5OURGdUZDX3h5NGpR?oc=5",
-    "time": "12/18 09:10",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "傳輝達海外伺服器「只租不賣」每小時先收5美元再分帳| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVTlVSE4wRHU5QkJGd24xa3pSdXA4ZmRNM1pJZGVhZUF5dG1vUHlRV0dTTmxwUDZtZF9zUlRjMUFFMjAtY2ZfRWZnSGVGNjNSdVJPLUY1WHIxTmYxdmRB?oc=5",
     "time": "12/18 09:10",
     "category": "半導體/AI"
    },
@@ -3416,13 +3432,6 @@
    },
    {
     "title": "Luckey’s Erebor Bank Strikes Taiwan Fund Deal to Counter China - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVRrbDNZSzZoNi1oenJwTG5oTUF4Ymk0aEctYkdaanBzX0tOb2RjNk5ET2Zfc3djRU9ONTZXdldpLWZoZ3kzR3RCQW5uby1xbVlmVXVXWjFTSzZ6YVplUkU2YVV6NVpHTUQxblR3V3l5XzRueXc1bEJLLU9adWlVX3F2LVVRYUJsNkUzMFNiMXBtTy1FakhqRThjd1pWY1JPaVVIdzlHWEFueVhlRTFrSXprcw?oc=5",
-    "time": "12/17 01:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Luckey’s Erebor Bank Strikes Taiwan Fund Deal to Counter China - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVRrbDNZSzZoNi1oenJwTG5oTUF4Ymk0aEctYkdaanBzX0tOb2RjNk5ET2Zfc3djRU9ONTZXdldpLWZoZ3kzR3RCQW5uby1xbVlmVXVXWjFTSzZ6YVplUkU2YVV6NVpHTUQxblR3V3l5XzRueXc1bEJLLU9adWlVX3F2LVVRYUJsNkUzMFNiMXBtTy1FakhqRThjd1pWY1JPaVVIdzlHWEFueVhlRTFrSXprcw?oc=5",
     "time": "12/17 01:00",
@@ -8819,20 +8828,6 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "美聯準會決策前夕觀望濃台股盤中跌逾480點、塑膠股抗跌| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQRXZuYkN0ZE1DdlVNRFZJSV9ndHdObGd4Z1NScC1zNjhiZk5pMW9aWGZRZXRRNEJuNV9VLURGemlzMHVtTk9JWDhjRXV3NWNkYm9KYVhsNl9fdUd3N2c?oc=5",
-    "time": "12/09 16:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "Fed決策前夕資金縮手！資安股狂飆近10％ 台股中華資安、精誠等6檔商機曝光- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TSlBEalBFWWxwTENfVmJMV05VZnJoNmdER29Xb0ktOUVsZzlsd0dQdkFvNFhqNENiNzhLcTNfNDhTOGpUVlhvTXBBVVMtN1dfQVZSOFpYVkI5eGhpb1gw?oc=5",
-    "time": "12/09 16:00",
-    "category": "國際/總經"
-   },
-   {
     "title": "中山大學半導體學院進駐棧六庫陳其邁：人才是產業關鍵| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NmdaaF9CRVRpNGVvemxoSlRzOWY4b0kyM1FGWEVvMDZOaEx4NVBFQUZfNmhyVlN5Ymd4R2c3ZWIxT3Zvc0N5VzgzSWtMc1dBMjc5Y1gwMURqcW9YS1Bz?oc=5",
@@ -8861,6 +8856,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "美聯準會決策前夕觀望濃台股盤中跌逾480點、塑膠股抗跌| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQRXZuYkN0ZE1DdlVNRFZJSV9ndHdObGd4Z1NScC1zNjhiZk5pMW9aWGZRZXRRNEJuNV9VLURGemlzMHVtTk9JWDhjRXV3NWNkYm9KYVhsNl9fdUd3N2c?oc=5",
+    "time": "12/09 11:05",
+    "category": "國際/總經"
+   },
+   {
     "title": "台股三周兩度暴跌逾2,000點！AI反彈又急殺00401A布局金融紡織分散科技風險- 理財",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51UmRCdTJBVW90XzN1UFltNWFUcDVXQlNQSGl0OEpyQ21tN1NnMm1BcjFmV3B0V1RnSTlSQUVZamJsVFBWa3V3WGk0S0lUNzQ4RFA3MjFJNlRHSXZzNjFF?oc=5",
@@ -8887,6 +8889,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TjZtX3FXaWtYTEhRS2dVeHRSLUVqeTVUZnRSOHZ4blJjcUJkSmJla1BpRVJVSkpIX1cyTXNMb0M1VDlPZ3djRW9pUFlITFlZNnZRTlJFSE4zeGphekxN?oc=5",
     "time": "12/09 09:26",
     "category": "大盤/產業"
+   },
+   {
+    "title": "Fed決策前夕資金縮手！資安股狂飆近10％ 台股中華資安、精誠等6檔商機曝光- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TSlBEalBFWWxwTENfVmJMV05VZnJoNmdER29Xb0ktOUVsZzlsd0dQdkFvNFhqNENiNzhLcTNfNDhTOGpUVlhvTXBBVVMtN1dfQVZSOFpYVkI5eGhpb1gw?oc=5",
+    "time": "12/09 09:03",
+    "category": "國際/總經"
    },
    {
     "title": "《鋼鐵股》整合加速進軍AI半導體久陽搶攻次世代光通訊晶片設計- 證券",
@@ -9888,30 +9897,93 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jMUhLc1RGRDJFRVVBSWtDVGxDTVQtLXdxRGs1YXV1TWR6aW9yOE10WHJhb1l6djJpbFdqcjFjNXZxbXlJZVd6Tk10WmJrS1ljcEhfVWxIcUVDdTFKS1U0?oc=5",
     "time": "12/03 16:00",
     "category": "半導體/AI"
+   },
+   {
+    "title": "半導體材料夯 耐特寫最強11月",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Xb2hUYjRQZ1d4eEdvbnRGMFh1bmZhTHZHNTJzdkR5b2ZLZkNicVNDSGRjYW9KSkQtOFp6dE9GX1RrbHpSVUp4S3U3Q042M3FBcUQ3Y0FGeWc2bFF6WThN?oc=5",
+    "time": "12/03 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "企業推AI代理卡關AWS副總裁：關鍵是缺語意而非資料| 科技",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41cXQ0MHBqeGl3dmNKX0k0bWc1RlFvOUVUNlFiYk9feG1wZkFQQTBiaWpwU1ZodklUUmxITW1FbzJDM21QN3ZxMVJyZ3NtZ19YNmozeW5Ibk8tYld0SlE?oc=5",
+    "time": "12/03 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "CNBC：輝達晶片助訓練中國衛星AI 遭伊朗用於鎖定美軍目標| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3dXBuZHJGLXRnamlzV1BxOVd5Ujl5M05lck03TFk2TW5acHU3Q3NNV0JHNlNQZVVOd1VyNkhsUzIwY2tIVmJkZUdJN1NyNlFNTlFmQUd0LXlxY3VQZWtv?oc=5",
+    "time": "12/03 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台指期夜盤上漲法人：輝達晶片轉運中國發展受矚| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZZ09Qekw3cjRwSE9uaGZjellOYmlRS2R6UzItc1ZIOHQ3NG4ybUxCcmQ1ME9XOUx3ejlhZVdIVlhtRm5YUGc5Vk5EWGN1NjhLS25SU2UxckVyTzRwUlE?oc=5",
+    "time": "12/03 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AWS：亞洲缺工與製造實力推動AI走進真實世界| 科技",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rMjdiOWJLMjdoY3BfZGt1VGY2X3JlWGs0YW1FUUJ1NERuekIwRUtOSF9RU2ljeTNCU3BkNmhHZ1cwRElJSTBKS1gtekp6MWxtNFlJNGszR2NPZWRzYnc?oc=5",
+    "time": "12/03 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《日股》AI股氣勢如虹 日經晨收漲逾800點",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XZ3VyR0VvaTd0VGpueUlpU0VvTWQ3RHQ1UUtmMlRKbk1MQ2trVnl2aU12aHpFYy01UVZJOFFlV0oxNnotVVhZbWNnVEQ3bVVja05kMjZEMkN5Y01UMnk4?oc=5",
+    "time": "12/03 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《半導體》世芯-KY迎三大成長動能外資看好未來五年喊買- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRlZuTG5ZVy1NRHRwU1p5dGx2ODh5OVI3aXJhelJvU2h3MjZwWkIzZWJvZTVhUjFJT3pJU1M2M0NBY3I2N2NKRFpTd3N4cVlvcDI3SHlic29jdm5Nd3ZZ?oc=5",
+    "time": "12/03 10:50",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《盤中解析》台達電急拉漲停台股開低走高短多續揚- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ORXdIdEEzZWFIUDloSEtBbnhzaUh0UWVzSFdqSjRoUVAzSkFXWHVkQWZmVWt4REFiY0dqUVRuTjVVdDNidnhnOG9Mb3RjeC0wSGIyVHZLWm4tcjNkVU9F?oc=5",
+    "time": "12/03 10:30",
+    "category": "工業電腦/電子"
+   },
+   {
+    "title": "《美股掃瞄》AI股再遭狙擊 費半下挫2.6% Fed超鷹？債息升破5%",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vM01NaGN6aXIzVzk5dnEtN1V5NW1MVVI2NGtmREZacktBZlFyN3JRZXUxRDQ3ZTRieTNlMzlFS3o0VmsyTE5XUkdqQU9qeFVXWjRNeEMxWE8xTnZXc0VV?oc=5",
+    "time": "12/03 09:37",
+    "category": "國際/總經"
+   },
+   {
+    "title": "《日股》AI、半導體股續撐盤，日經收漲0.46%",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PLWVmUGV0dGttQnZXS1VMOEF6QmVoci1rNnJzTG9xUHdPVl82M04xZU5LTjhDVzZvSjBQSmhOb3FGLWlyWXJjcUx0bFkzcmEyblVjck1yM1pSWFkyUHBn?oc=5",
+    "time": "12/02 16:29",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "費半漲4.71% 投顧：台股觀察量能與AI股輪動| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOXFTRi0yMXUyZFhObEh1NHUySUpGcFNEVHc5eFdrUEVpVXlRRXpTY3ZzdXFLbDhnbWZ3S1NlNjJ0MGFyTU1WNUlWTXBiNmoySFhZTkN3dVlscDAwNGc?oc=5",
+    "time": "12/02 16:00",
+    "category": "國際/總經"
+   },
+   {
+    "title": "AI股反彈乏力美股標普500、那指開低| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOdjRLV2t2ZjlaY1hjT2NmYVB5MXhyc3ZFT0FwZzItd3lsY040bXJLX3RuSmpJMFJmeVVZS2VaenRVaGdTYkJCTXhPUVo5eklrbVhwQVhCRE5wTkZLV2c?oc=5",
+    "time": "12/02 16:00",
+    "category": "國際/總經"
    }
   ],
   "highlights": [
-   {
-    "category": "工業電腦/電子",
-    "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948911",
-    "time": "12/18 16:45"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "大大寬頻攻AI高速連網商機　上市首日收漲",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9948871",
-    "time": "12/18 16:30"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "台股連3漲卻爆量收黑K！外資買超208億分析師揭後市3大隱憂- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdEh5WGlGOXFqYjQ1ZG9LVU1iTjQ2QmxjSXhvQmcyaGhfOVhYV2hoM0RVRG1mY0FiSUhZNGVDamxSQ2xZRDBYanduUUpzVmpQelR1QndVaWd1Y2tQWjRV?oc=5",
-    "time": "12/18 15:31"
-   },
    {
     "category": "大盤/產業",
     "title": "台股39000點得而復失　週線上漲1622點",
@@ -9920,259 +9992,286 @@
     "time": "12/18 14:54"
    },
    {
+    "category": "半導體/AI",
+    "title": "凱基金控展現AI軟實力 金融科技展驅動智富未來",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnYlBZZGpxVUF3U2pTazFsOElMQUFBX21iNDUzWlJEVTlxalJzb0RtN0c5NDhKcTQ4SC03dTdQaUxjRURKV0hxSGV1RGtfbnl2Q2lESjV3?oc=5",
+    "time": "12/18 14:49"
+   },
+   {
     "category": "國際/總經",
     "title": "美股四巫日 VS. 富時指數調整生效 台股收盤上漲170點爆量突破兆元",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9948429",
     "time": "12/18 13:51"
+   },
+   {
+    "category": "法人/籌碼",
+    "title": "兼具政策鬆綁及高殖利率題材 法人調高達麗目標價",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948373",
+    "time": "12/18 13:17"
+   },
+   {
+    "category": "金融/政策",
+    "title": "央行鬆綁信用管制　營建股走揚、京城欣巴巴漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948319",
+    "time": "12/18 13:00"
    }
   ]
  },
  "extras": {
-  "updated": "2026-12-17 15:30",
+  "updated": "2026-12-18 15:30",
   "sectors": [
    {
-    "name": "玻璃陶瓷",
-    "close": 135.78,
-    "pct": 9.21
-   },
-   {
-    "name": "塑膠",
-    "close": 348.33,
-    "pct": 7.9
-   },
-   {
-    "name": "數位雲端",
-    "close": 39.83,
-    "pct": 7.21
-   },
-   {
-    "name": "電子零組件",
-    "close": 605.08,
-    "pct": 7.12
-   },
-   {
     "name": "電機機械",
-    "close": 445.51,
-    "pct": 6.19
-   },
-   {
-    "name": "塑膠化工",
-    "close": 1030.95,
-    "pct": 5.9
-   },
-   {
-    "name": "油電燃氣",
-    "close": 100.73,
-    "pct": 5.61
-   },
-   {
-    "name": "電腦及週邊設備",
-    "close": 363.98,
-    "pct": 4.45
-   },
-   {
-    "name": "資訊服務",
-    "close": 270.16,
-    "pct": 4.28
-   },
-   {
-    "name": "綠能環保",
-    "close": 92.39,
-    "pct": 4.09
-   },
-   {
-    "name": "機電",
-    "close": 13102.75,
-    "pct": 4.05
-   },
-   {
-    "name": "電子工業",
-    "close": 2381.2,
+    "close": 463.4,
     "pct": 4.02
    },
    {
-    "name": "光電",
-    "close": 54.54,
-    "pct": 4.0
-   },
-   {
-    "name": "生技醫療",
-    "close": 89.3,
-    "pct": 3.96
-   },
-   {
     "name": "運動休閒",
-    "close": 50.01,
-    "pct": 3.71
-   },
-   {
-    "name": "半導體",
-    "close": 1305.1,
-    "pct": 3.7
-   },
-   {
-    "name": "化學生技醫療",
-    "close": 148.41,
-    "pct": 3.6
-   },
-   {
-    "name": "航運",
-    "close": 205.49,
-    "pct": 3.33
-   },
-   {
-    "name": "水泥窯製",
-    "close": 590.41,
-    "pct": 3.28
-   },
-   {
-    "name": "電子通路",
-    "close": 303.23,
-    "pct": 3.15
-   },
-   {
-    "name": "其他電子",
-    "close": 212.81,
-    "pct": 3.09
-   },
-   {
-    "name": "電器電纜",
-    "close": 85.16,
-    "pct": 2.83
-   },
-   {
-    "name": "居家生活",
-    "close": 93.29,
-    "pct": 2.78
-   },
-   {
-    "name": "化學",
-    "close": 147.28,
-    "pct": 2.59
-   },
-   {
-    "name": "通信網路",
-    "close": 238.27,
-    "pct": 2.05
-   },
-   {
-    "name": "金融保險",
-    "close": 2971.07,
-    "pct": 2.03
-   },
-   {
-    "name": "鋼鐵",
-    "close": 111.62,
-    "pct": 1.94
-   },
-   {
-    "name": "紡織纖維",
-    "close": 478.95,
-    "pct": 1.82
-   },
-   {
-    "name": "汽車",
-    "close": 273.89,
-    "pct": 1.57
-   },
-   {
-    "name": "觀光餐旅",
-    "close": 91.21,
-    "pct": 0.76
+    "close": 51.27,
+    "pct": 2.52
    },
    {
     "name": "建材營造",
-    "close": 413.81,
-    "pct": 0.47
+    "close": 424.15,
+    "pct": 2.5
    },
    {
-    "name": "其他",
-    "close": 248.26,
-    "pct": 0.45
+    "name": "電腦及週邊設備",
+    "close": 371.55,
+    "pct": 2.08
    },
    {
     "name": "水泥",
-    "close": 113.42,
-    "pct": 0.21
+    "close": 115.43,
+    "pct": 1.77
    },
    {
-    "name": "造紙",
-    "close": 223.22,
-    "pct": 0.07
+    "name": "其他電子",
+    "close": 216.58,
+    "pct": 1.77
    },
    {
-    "name": "橡膠",
-    "close": 166.05,
-    "pct": -0.2
+    "name": "數位雲端",
+    "close": 40.5,
+    "pct": 1.68
    },
    {
-    "name": "貿易百貨",
-    "close": 210.86,
-    "pct": -0.39
+    "name": "居家生活",
+    "close": 94.52,
+    "pct": 1.32
+   },
+   {
+    "name": "電子通路",
+    "close": 306.63,
+    "pct": 1.12
+   },
+   {
+    "name": "其他",
+    "close": 250.88,
+    "pct": 1.06
+   },
+   {
+    "name": "半導體",
+    "close": 1317.88,
+    "pct": 0.98
    },
    {
     "name": "食品",
-    "close": 1873.31,
-    "pct": -0.63
+    "close": 1891.07,
+    "pct": 0.95
+   },
+   {
+    "name": "鋼鐵",
+    "close": 112.68,
+    "pct": 0.95
+   },
+   {
+    "name": "紡織纖維",
+    "close": 482.8,
+    "pct": 0.8
+   },
+   {
+    "name": "汽車",
+    "close": 276.06,
+    "pct": 0.79
+   },
+   {
+    "name": "機電",
+    "close": 13198.22,
+    "pct": 0.73
+   },
+   {
+    "name": "電子工業",
+    "close": 2397.44,
+    "pct": 0.68
+   },
+   {
+    "name": "觀光餐旅",
+    "close": 91.79,
+    "pct": 0.64
+   },
+   {
+    "name": "造紙",
+    "close": 224.49,
+    "pct": 0.57
+   },
+   {
+    "name": "通信網路",
+    "close": 239.38,
+    "pct": 0.47
+   },
+   {
+    "name": "貿易百貨",
+    "close": 211.85,
+    "pct": 0.47
+   },
+   {
+    "name": "綠能環保",
+    "close": 92.64,
+    "pct": 0.27
+   },
+   {
+    "name": "化學",
+    "close": 147.22,
+    "pct": -0.04
+   },
+   {
+    "name": "化學生技醫療",
+    "close": 148.29,
+    "pct": -0.08
+   },
+   {
+    "name": "生技醫療",
+    "close": 89.21,
+    "pct": -0.1
+   },
+   {
+    "name": "電器電纜",
+    "close": 85.07,
+    "pct": -0.11
+   },
+   {
+    "name": "橡膠",
+    "close": 165.71,
+    "pct": -0.2
+   },
+   {
+    "name": "資訊服務",
+    "close": 269.3,
+    "pct": -0.32
+   },
+   {
+    "name": "航運",
+    "close": 204.66,
+    "pct": -0.4
+   },
+   {
+    "name": "金融保險",
+    "close": 2953.43,
+    "pct": -0.59
+   },
+   {
+    "name": "水泥窯製",
+    "close": 582.17,
+    "pct": -1.4
+   },
+   {
+    "name": "電子零組件",
+    "close": 592.79,
+    "pct": -2.03
+   },
+   {
+    "name": "油電燃氣",
+    "close": 98.41,
+    "pct": -2.3
+   },
+   {
+    "name": "光電",
+    "close": 53.13,
+    "pct": -2.59
+   },
+   {
+    "name": "塑膠化工",
+    "close": 996.09,
+    "pct": -3.38
+   },
+   {
+    "name": "塑膠",
+    "close": 328.43,
+    "pct": -5.71
+   },
+   {
+    "name": "玻璃陶瓷",
+    "close": 126.26,
+    "pct": -7.01
    }
   ],
   "us": [
    {
     "symbol": "^SOX",
     "name": "費城半導體",
-    "price": 9369.93,
-    "pct": 5.99,
-    "date": "2026-12-16"
+    "price": 10180.03,
+    "pct": 8.65,
+    "date": "2026-12-17"
    },
    {
     "symbol": "TSM",
     "name": "台積電 ADR",
-    "price": 333.4,
-    "pct": 5.04,
-    "date": "2026-12-16"
+    "price": 357.07,
+    "pct": 7.1,
+    "date": "2026-12-17"
    },
    {
     "symbol": "NVDA",
     "name": "輝達",
-    "price": 123.28,
-    "pct": 3.41,
-    "date": "2026-12-16"
+    "price": 137.77,
+    "pct": 11.75,
+    "date": "2026-12-17"
    },
    {
     "symbol": "^GSPC",
     "name": "S&P 500",
-    "price": 6974.08,
-    "pct": 1.17,
-    "date": "2026-12-16"
+    "price": 7196.6,
+    "pct": 3.19,
+    "date": "2026-12-17"
    },
    {
     "symbol": "^IXIC",
     "name": "那斯達克",
-    "price": 23448.5,
-    "pct": 1.48,
-    "date": "2026-12-16"
+    "price": 24420.18,
+    "pct": 4.14,
+    "date": "2026-12-17"
    }
   ]
  },
  "events": [
   {
-   "date": "12/17 晚",
-   "title": "台灣央行理監事會決議（市場估升半碼至2.125%機率偏高）、ECB與英國央行決議（預期各升1碼）",
-   "affects": "中長線基本面型",
-   "watch": "是否結束連10凍、金融股與新台幣反應；歐英債息與外資風險偏好"
-  },
-  {
-   "date": "12/17 美股盤後",
-   "title": "Micron財報（公司指引營收615億美元±15億、調整後EPS 38.15美元±1）",
-   "affects": "中長線基本面型",
-   "watch": "HBM/DRAM報價與下季毛利率指引，牽動南亞科、華邦電與AI供應鏈"
-  },
-  {
-   "date": "12/18",
-   "title": "日本央行決議（市場預期升息1碼至1.5%）、富時台灣指數調整盤後生效、美股四巫日",
+   "date": "12/18 晚（美股）",
+   "title": "美股四巫日（期貨/選擇權結算）與S&P指數再平衡，Micron盤後跌勢是否延續",
    "affects": "短線強勢型",
-   "watch": "日圓急升與套利平倉、外資動向；尾盤被動資金調節量，量價訊號打折看"
+   "watch": "費半與台積電ADR能否止跌、尾盤被動資金量；記憶體股下週一承接"
+  },
+  {
+   "date": "12/21（一）",
+   "title": "台股下一個交易日；中國12月LPR報價（09:15）、美國11月芝加哥Fed全國經濟活動指數",
+   "affects": "短線強勢型",
+   "watch": "指數能否站上月線約38,970點、外資是否連買、櫃買守300點"
+  },
+  {
+   "date": "12/22（二）",
+   "title": "台灣11月外銷訂單與失業率、美國12月消費者信心",
+   "affects": "中長線基本面型",
+   "watch": "外銷訂單年增是否延續AI/半導體動能，牽動中長線核心估值"
+  },
+  {
+   "date": "12/23（三）晚",
+   "title": "美國Q3 GDP終值與11月PCE物價（21:30）同日公布",
+   "affects": "中長線基本面型",
+   "watch": "核心PCE月增（市場估0.2%）與Fed升息預期、外資風險偏好"
   }
  ],
  "reports": [
@@ -10193,6 +10292,12 @@
    "conclusion": "跳空大漲1,400.71點收38,267.23點（+3.80%）站回38,000點與10日線，PCB/CCL、記憶體與電子權值領軍，櫃買漲4.37%更強；但投信買超168.78億元主導、外資轉賣96.22億元且期貨淨空單再破10萬口，指數仍低於月線約38,850點，反彈未全面確認。中長線核心台積電、鴻海不變，新增南亞科、富邦金觀察；短線欣興升第一梯隊、世芯-KY逆勢收黑降第二梯隊，漲停股不追高。",
    "review": "對：12/16判斷爆量V轉後不追高、防禦股降梯正確——今日中華電逆勢跌1.44%、台灣大跌1.93%，資金續往電子與PCB；欣興先降第三梯隊觀察而非移除，今日漲停驗證「移除先觀察」規則。錯/不足：低估反彈延續力道，昨日只給核心進攻45%且現金20%，今日再漲3.80%顯示回補與投信作帳比預期強；世芯-KY昨日列短線第一梯隊核心，今日在大漲盤逆勢收黑、高低振幅逾8%，第一梯隊給太滿、未把漲停後隔日承接列為降級條件；南亞科、富邦金、美時等非AI/金融/生技強勢股昨日未列入，廣度仍不足。修正：漲停股隔日若逆勢收黑或高檔回吐逾半，立即降一梯；每週至少檢視記憶體、金融、生技各一檔代表股進出名單；配置調整改看外資現貨與期貨是否同步轉多，不只看指數站回關卡。待驗證：外資是否轉連買、站上月線、Micron財報與央行決議後量價能否守穩。",
    "tomorrow": "12/17晚台灣央行理監事會（中長線，看是否升半碼與金融/匯率反應）、ECB與英國央行決議（短線，看債息與外資風險偏好）、美股盤後Micron財報（中長線，看HBM/DRAM報價與毛利率指引）；12/18日本央行決議、富時調整生效與美股四巫日（短線，看日圓、尾盤被動調節量）。"
+  },
+  {
+   "date": "2026-12-18",
+   "conclusion": "開高衝上39,409.04點後獲利了結賣壓出籠、一度翻黑，終場漲170.15點收38,437.38點（+0.44%），月線得而復失；成交值因富時調整放大至1.04兆元（證交所全口徑），外資轉買207.71億元、投信賣超20.51億元，櫃買跌1.14%收300.16點。台積電、鴻海撐盤，研華漲停，記憶體與PCB重挫（南亞科-8.98%、欣興-3.51%），機器人與營建領漲。中長線核心台積電、鴻海不變，廣達升第二梯隊、上銀新增；短線研華續列第一梯隊但嚴禁追高，欣興降第三梯隊，新增盟立、華固觀察。戰略配置核心45%→40%、波段10%→15%，防守20%、觀望5%、現金20%不變。",
+   "review": "對：12/17判斷漲停股不追高正確——欣興昨漲停今跌3.51%、光寶科跌1.17%，南亞科受Micron利多出盡重挫8.98%，盤前試撮版取消南亞科、不追台達電/欣興方向正確；防守不加碼亦對，金融今日跌0.59%。錯/不足：低估開高回吐幅度——盤前以站上月線為主情境，未把連漲2日後獲利了結與Micron盤後跌的連鎖賣壓列為同等權重，指數高低振幅達1,278點；欣興昨日升短線第一梯隊給太快，漲停隔日即大幅回吐，投信連賣的缺點被低估；機器人（上銀、盟立）與營建（華固）輪動昨日未列入，廣度仍不足。修正：漲停升第一梯隊需法人買賣同向或隔日承接確認，否則先列第二梯隊；開高逾2%且前2日累計大漲時，盤前包現金至少維持20%並預設回吐情境；每週檢視機器人/營建等政策與輪動族群代表股。待驗證：外資是否連買、站上月線約38,970點、記憶體/PCB止跌、櫃買守300點。",
+   "tomorrow": "12/18晚美股四巫日與S&P再平衡（短線，看費半/ADR止跌與尾盤量）；12/21中國LPR與美國芝加哥Fed指數（短線，看站上月線與外資連買）；12/22台灣11月外銷訂單（中長線，看AI動能）；12/23晚美國Q3 GDP終值與11月PCE（中長線，看核心PCE與Fed預期）。12/24美股提前收盤、12/25休市，假期流動性薄。"
   }
  ],
  "preopen": {
