@@ -1487,8 +1487,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-18 11:47",
+  "updated": "2026-12-18 12:50",
   "items": [
+   {
+    "title": "到底是誰害的？台股狂飆逾千點 午盤竟一度翻黑",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948225",
+    "time": "12/18 12:21",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股反彈滿足點到了？分析師曝壓力帶位置 但看好3族群可以買",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948182",
+    "time": "12/18 12:05",
+    "category": "大盤/產業"
+   },
    {
     "title": "台積電獲利估大增64％！ADR仍恐下探300美元？外媒揭未來3年兩套劇本- 產業",
     "source": "工商時報",
@@ -1501,6 +1515,13 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wanlFdVJoZzdtMmZQcXFYTUxUdWtNZ184NGk0MUd5b0g5Zlo4TjRhT2hUUm5XTVl5MzM3YzVXb2lISEZ1ZjczN1lvbWVNdXQtbWhuWmpuUnR6dmxNV180?oc=5",
     "time": "12/18 11:39",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股盤中漲幅收斂　營建與機器人股走強",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948078",
+    "time": "12/18 11:30",
     "category": "大盤/產業"
    },
    {
@@ -9867,43 +9888,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PRWZtd1p3M3c5MzBfaUxIZVlCR3Raa1R0ZUxjZ3JMcDFjTHYwd3ZuUF85UE9TNHE4cTFiV0lzcV9wUnJPVUJRb1dpa0ZGUzNFNHRpQW5raWZJdlRyWHVj?oc=5",
     "time": "12/02 16:00",
     "category": "大盤/產業"
-   },
-   {
-    "title": "Nvidia to expand U.S. manufacturing with TSMC, Hon Hai, Wistron - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xNXRGV3B1S2hCOVNNTDVVaUtaQjB0NFl6ejlTNnVZNkl2LWJ1ak5kTjZNN1lweHBrdG1WbGFzTWRFb1Jva1lZQjBYcl8zV1FRQWFLY01oSQ?oc=5",
-    "time": "12/02 16:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "告別盲目快轉NBA推AI戰報幫跨時區球迷挑重播| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1odlpYZ2c3SV9nOGJ1YUhqdXh1bGg5ZTlhTElBZzI3ZjVKNkFqNHozdGxaYzdhWFc5SHRxU1d2T0kwaFF3NGRtTktmLUpDLWhINzdJOWlaR1ZtX1UtRWc?oc=5",
-    "time": "12/02 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股早盤漲逾千點攻上42600點 台積電漲65元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBubV9fcXZqMk5YRjJscE1tVmJMcl93b2VQTk53N01Ya2lMekQ2LVlXZjkzY2k0cU1pcU9NdU5lLXZHM1U2UVBaTFRFMXZtbmtEOVo5czB1RDZtRjhTQWc?oc=5",
-    "time": "12/02 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "到底是誰害的？台股狂飆逾千點 午盤竟一度翻黑",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9948225",
+    "time": "12/18 12:21"
+   },
    {
     "category": "半導體/AI",
     "title": "台積電獲利估大增64％！ADR仍恐下探300美元？外媒揭未來3年兩套劇本- 產業",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ubGZsYnh6M1R6VkxvQkNRVk5nWnFJU3IzaFlZVlFrdjM2OUxuRlRpUHBmM29XU005QXRBY1RqbDdYMHNLMXBYWmJjTzRJX3cyci1DSWlqLUE1OS01ZXlj?oc=5",
     "time": "12/18 11:43"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "台股盤中漲幅收斂營建與機器人股走強- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wanlFdVJoZzdtMmZQcXFYTUxUdWtNZ184NGk0MUd5b0g5Zlo4TjRhT2hUUm5XTVl5MzM3YzVXb2lISEZ1ZjczN1lvbWVNdXQtbWhuWmpuUnR6dmxNV180?oc=5",
-    "time": "12/18 11:39"
    },
    {
     "category": "金融/政策",
