@@ -1580,8 +1580,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-18 18:44",
+  "updated": "2026-12-18 19:40",
   "items": [
+   {
+    "title": "台股還在等反攻 這10檔已率先站穩月線！外資已提前卡位",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9949191",
+    "time": "12/18 18:58",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "外資買超台股逾207億　敲進金融股、調節台塑聯電",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9949174",
+    "time": "12/18 18:36",
+    "category": "法人/籌碼"
+   },
    {
     "title": "今日最夯股／中鋼爆量收紅 三大法人齊買有何消息？",
     "source": "經濟日報",
@@ -1730,17 +1744,17 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台股漲170.15點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948505",
-    "time": "12/18 14:12",
-    "category": "大盤/產業"
-   },
-   {
     "title": "台股噴量漲170點月線得而復失營建股只上半天班機器人打全場- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RNlVXMHh0Y21YTDEySllGOTdGdFUyVmlfcUJoNTAxMi11VXJXcjMxcjlZVUptTmxkRENpS1hocDVYTHY4SEF6QzZ3YUdWZ1VIRGJreEFZR3dKbW1nb0hF?oc=5",
     "time": "12/18 14:04",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股漲170.15點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NZWlpR0ZUN0FDb3FsY2RMUWxjRVFRY3RfYW1xUDZZbG5ZMVYtd0Jyd21qUXV6Z0x4ZXRIRmw1cE84TTZuVUM3MjFLZVotQkZPSDhyRDZvZVNYY3FQN3c?oc=5",
+    "time": "12/18 14:00",
     "category": "大盤/產業"
    },
    {
@@ -1840,6 +1854,13 @@
     "link": "https://money.udn.com/money/story/5607/9948225",
     "time": "12/18 12:21",
     "category": "大盤/產業"
+   },
+   {
+    "title": "《半導體》英柏得上市首日衝40元美光利空攪局、蜜月行情遇亂流- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Icl9LNDNmajBSX1FST2huZDRsdlhjX0xrQzlsYUZ3T1Q2UTIzRzlaSmNsVDJTeHFLOXJPRHFGM3ZVNDNfX3ZVbXZQWXpQSUdNempBTVc0MThRZTdndFVj?oc=5",
+    "time": "12/18 12:21",
+    "category": "半導體/AI"
    },
    {
     "title": "台股反彈滿足點到了？分析師曝壓力帶位置 但看好3族群可以買",
@@ -9073,17 +9094,17 @@
     "category": "半導體/AI"
    },
    {
-    "title": "亞股反彈多收漲但AI疑慮仍存| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LVHB0Y3l1dFh4MDJ2VVEydTVuUUdnWEozclpndVN0bUN2NWk1TExRdkZiUlM5M21lUjNiaHJYR3FLc0VydHRlYkNmbTdka2FLc2thOVhGa2lTRW9wYUE?oc=5",
-    "time": "12/08 17:21",
-    "category": "半導體/AI"
-   },
-   {
     "title": "台日半導體合作再升級 資誠攜手SEMI布局材料創新與供應鏈協作",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQk5lWGJLOFQwVkt3dktfV2RsSTZFSm1ZMWp5SGRzMVBfUENUUlVlckNDbldidVFIVXBXLV9WZjNTQlJhcVNlN1JDRTJUQlB5UFFHWWRlRU1KZw?oc=5",
     "time": "12/08 16:58",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "亞股反彈多收漲但AI疑慮仍存| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LVHB0Y3l1dFh4MDJ2VVEydTVuUUdnWEozclpndVN0bUN2NWk1TExRdkZiUlM5M21lUjNiaHJYR3FLc0VydHRlYkNmbTdka2FLc2thOVhGa2lTRW9wYUE?oc=5",
+    "time": "12/08 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9444,6 +9465,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "中菲行：AI出貨帶動空運艙位吃緊海運歐洲線承壓| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BM0FYZUttYllaU3RBX2wtX0ZUSzJHbWpEazFVTzAxX0JTRm91aFo0TVRSb2hTVGJCcnlHX1pqcFlRQ1h6REl1TGRpUWdicDJkNmUxbXFLVUZWVE5rWWc?oc=5",
+    "time": "12/07 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "上銀和大銀微系統11月營收創高半導體和AIDC應用助攻| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqWjN3ZU1TeW00Tm9fMUVoYmxsczEtenRjWUVjUDFUa3VnNkZKRWk4VVk2ODVONm1DNFZNVEJ5VjBKRDI0VWhMTUNYcmxPS0N4Z1VDZkxXaUU0RmFHM0E?oc=5",
@@ -9462,13 +9490,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43TWswc3ozSVN1b0Q1SEJTQVRRRzMtUF9OS3VieXZCWXV0eUhxU05qUjdKWDFIck9zYzFNOGtsQXNOa0prTnhQclhtbnk4QTdSRjZSbTdUdGE0clAzN2c?oc=5",
     "time": "12/07 14:26",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "中菲行：AI出貨帶動空運艙位吃緊海運歐洲線承壓| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BM0FYZUttYllaU3RBX2wtX0ZUSzJHbWpEazFVTzAxX0JTRm91aFo0TVRSb2hTVGJCcnlHX1pqcFlRQ1h6REl1TGRpUWdicDJkNmUxbXFLVUZWVE5rWWc?oc=5",
-    "time": "12/07 11:25",
     "category": "半導體/AI"
    },
    {
@@ -9960,36 +9981,15 @@
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVldYd0RSbVNHN0U0cW1GN0tyZ00yUjU4NmVyZy1LYUluWUJKQ3RMbWxJbWNyaE9Bdm5iV09yYU5XenBqUVBBb2pHRTR0UkdCQzZYZDV2S09aZVg3Q0V6SmxmX292QQ?oc=5",
     "time": "12/03 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "AI挹注客貨運雙強長榮航評估巴塞隆納、赫爾辛基航點| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnSmdvOXZoMmFwT0pKTG9BdTdKSnFxNHJreHpObDJPWFRBR1p5Qjd3Q0ktRmlBaGJtaFRlS3BxMDhqaTBOd0xGMU5RM0NwZmRCbjEyTHhudDlnYkh6eEE?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI熱潮推升超額儲蓄明年衝11.68兆元創新高| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GN2lMUzlGZzluc2pyUnF6dHJlTnREVFJZTjFJeHpiQldKT1dhVVdfdjEzZklMbnJkeHJGdG9UR1dyTVZtUWNBY1dJc2ltTHBQVV91UzhETDB3UkRRYnc?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《鋼鐵股》AI帶動半導體建廠需求強新EP產能滿載將擴產- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ISHc5X2sxTzJwVnNkMzhQTDJKd1Q3UWVoU3lNV2xXZm9LOXBqZ1ZyMVVkM1ByMGxkX1hvTU1oRGY5cUVnNUdfam15c3NmVExLNElLN3ZNaWxKc1dPcHRF?oc=5",
-    "time": "12/03 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "法人/籌碼",
-    "title": "今日最夯股／中鋼爆量收紅 三大法人齊買有何消息？",
+    "title": "台股還在等反攻 這10檔已率先站穩月線！外資已提前卡位",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9949131",
-    "time": "12/18 18:33"
+    "link": "https://money.udn.com/money/story/5607/9949191",
+    "time": "12/18 18:58"
    },
    {
     "category": "半導體/AI",
