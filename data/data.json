@@ -1580,8 +1580,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-19 22:34",
+  "updated": "2026-12-19 23:34",
   "items": [
+   {
+    "title": "台積電國泰65購01 亮眼",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5739/9950636",
+    "time": "12/19 23:10",
+    "category": "半導體/AI"
+   },
    {
     "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion - Bloomberg",
     "source": "Bloomberg",
@@ -1811,6 +1818,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14cXBxT0Vhb0stOXFnRVY2YXJ5QVZGQnNwMTF5MjQ3TEFDTVp2V0lFMG5YQnhYM282bXVyaWItdzljaE9HOFFJWE44WF83V0xTcW9LbVBPTjU4d0JmWXc?oc=5",
     "time": "12/19 01:32",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
+    "time": "12/19 01:10",
     "category": "半導體/AI"
    },
    {
@@ -6539,6 +6553,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
+    "time": "12/15 02:29",
+    "category": "半導體/AI"
+   },
+   {
     "title": "Google launches Gemini AI assistant to handle emails and errands - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
@@ -8282,13 +8303,6 @@
     "category": "國際/總經"
    },
    {
-    "title": "股匯雙殺 台股崩跌逾2000點新台幣貶破33.1元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XVmh6Sk9Sazd0cUFlcUE2NEFqdDBsY0lERkg4WVRiU3duTnlYbXhndG1jMDRQZjZtaTRiZGtsNGZ6VzBnVl9ZTkhxc2E1c2tzN0hoSVhMNTMweXRSTEE?oc=5",
-    "time": "12/11 16:00",
-    "category": "大盤/產業"
-   },
-   {
     "title": "職安署攜手台塑企業推AI工安管理分享智慧防災成果| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpSGtZYkYxX2dLbzhfYWw5aFJ4WmJrcUVhRW5KelVVOWdSaVlUTjZlMUhMT2VNdFVOMWpwUjZHLVJZaFlZeHJPNjJEeHB1b2lSN3FNNDdKdmxIOU10ckFZ?oc=5",
@@ -8616,6 +8630,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IdnpQSjd0M0NjWDM4V2pBZDE4Y21VeG5LdXlIbnczMl9hTERHeXpGOVFETlBwLWZCVjRzcWY2MG1KMEQ2N0J5RHBXUnhVM05lYmdlWExvNGs3cE85TVZR?oc=5",
     "time": "12/11 10:35",
     "category": "半導體/AI"
+   },
+   {
+    "title": "股匯雙殺 台股崩跌逾2000點新台幣貶破33.1元",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XVmh6Sk9Sazd0cUFlcUE2NEFqdDBsY0lERkg4WVRiU3duTnlYbXhndG1jMDRQZjZtaTRiZGtsNGZ6VzBnVl9ZTkhxc2E1c2tzN0hoSVhMNTMweXRSTEE?oc=5",
+    "time": "12/11 10:24",
+    "category": "大盤/產業"
    },
    {
     "title": "台股盤中重挫逾2000點失守37000點電子權值股領跌| 證券",
@@ -9304,6 +9325,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI晶片需求強勁博通上調2027會計年度營收預測| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOGQ2REdxWFlLU0NGVHk3ck1JeGhSTENsZ2FFWkJ0eFVfSVVPMXZDRE9zRmRKVHphaXp1Q2VmVFpoRjZtd2tDZ1lnSGl4Y193SWlYR2NHUmllUWV1WHNz?oc=5",
+    "time": "12/10 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "《國際產業》博通營收創高、上修AI業務展望分析：暗藏風險- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1V3BDUkZxa0d6UHF5aW5VMkJmY1p3R3h3OURpQ2JGdzVEejMweXdVTFAxd0gwcWhMQlBzcW1YV3JtT1Z3VUtwRFNva1NWWUxGMmZkQ3h3RWs5bVY1UHNJ?oc=5",
@@ -9567,13 +9595,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBTVRucGUyNndCeWE3ZUFQRFEwb3duUXpvV3dIWnRXaWx5aFY3Y0pXWHBoRHlvRnVWQVBYQXRsRVFMSmRjV0NWMENXWHhuVURDaElPRVZQVEhtczQzenlz?oc=5",
     "time": "12/10 10:47",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI晶片需求強勁博通上調2027會計年度營收預測| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOGQ2REdxWFlLU0NGVHk3ck1JeGhSTENsZ2FFWkJ0eFVfSVVPMXZDRE9zRmRKVHphaXp1Q2VmVFpoRjZtd2tDZ1lnSGl4Y193SWlYR2NHUmllUWV1WHNz?oc=5",
-    "time": "12/10 10:26",
     "category": "半導體/AI"
    },
    {
@@ -9960,43 +9981,22 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkVHpkU2hLTUhEcmJrRTdkZ1h2QlVrV2VuREZCMFF2VzdUa3MzUjRNME1rLUVkS19qaFpfTzNVLW44dkRVTzc4dTlWUGs5a1FlWHhjbVFIWG8zdDdMOEE?oc=5",
     "time": "12/09 16:00",
     "category": "大盤/產業"
-   },
-   {
-    "title": "Taiwan shares close down 0.88% - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNN1UyVER3cGdKaUtqenFSNHd6VU16RmNkMGpQQ1ZHOWRkSGRDVktuYXBTaGlVQ1djNEdjRU9nLTRqalpxbmxxUmhiZ2pZelMtVjhic0dBcw?oc=5",
-    "time": "12/09 13:42",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "《半導體》AI大單火力猛！創意營收再登頂股價上演反攻秀- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UbWV6eGJ3QWtBempqX3pqS3U2YmVieVBSVFJKYTMtb3pOLUhnX2VVdktvZzdmNFk4VHNIdUlwaGQ4WGpXb2dubkdId0U0cTlMcWNYNXk5cWg5dWU1MGZn?oc=5",
-    "time": "12/09 13:22",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "特派現場／從70億美元開發案到台式便當直擊台積電赴美投資效應| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tNE5GUG14bEk2LXFsNERLMmltNU5IUFdaRTh4cFNPSFRfNHd3ZnhFVk5DV3dHXzYyTDc4ZWMxZnhfQ3FONTUxQW9fb2NmMGQ5M2ZnMUJvM3Y1QkJNM3c?oc=5",
-    "time": "12/09 11:54",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "台積電國泰65購01 亮眼",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5739/9950636",
+    "time": "12/19 23:10"
+   },
    {
     "category": "大盤/產業",
     "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
     "time": "12/19 21:17"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "台積電帶動效應德國薩克森邦21機構打造台灣樞紐| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPZGktRk5zRndBQk9TTEFPRHZuVGVYblQ0QW4xcGUtWU9QdGxlMll5TUU2emJPazNVczJkTHNmdjJieDBNaUQtLXJXVXV3SlJieks5RU9QX01LcG9lUndn?oc=5",
-    "time": "12/19 16:47"
    },
    {
     "category": "法人/籌碼",
