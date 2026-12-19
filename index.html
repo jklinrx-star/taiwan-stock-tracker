@@ -299,6 +299,7 @@ body.light .block h3{color:#fff}
 <a href="#news" data-p="news">每日新聞</a>
 <a href="#watch" data-p="watch">自選股</a>
 <a href="#report" data-p="report">每日報告</a>
+<a href="#sim" data-p="sim">模擬操作</a>
 </nav>
 <section class="page" id="page-home">
 <div class="hero" id="hero"></div>
@@ -410,6 +411,11 @@ body.light .block h3{color:#fff}
 <div class="hint">每天盤後自動更新：結論、每日復盤、明日關卡。完整標的與梯級在梯級清單頁。</div>
 <div id="report-list"></div>
 </section>
+<section class="page" id="page-sim">
+<div class="page-head" style="--c:#f59e0b"><h2>模擬操作 · 本金 50,000</h2></div>
+<div class="hint">假設按 Muse 每日盤前「平衡型（預設推薦）」組合包操作的小額個人帳戶模擬。研究資訊，不是投資建議。</div>
+<div id="sim-body">讀取中…</div>
+</section>
 <div class="modal" id="stock-modal"><div class="sheet" id="stock-sheet"></div></div>
 <footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
 </div>
@@ -434,7 +440,7 @@ function refreshLiveSurfaces(){
 let DATA=null, month="all", sortK="date", sortAsc=false, tierType="all", chartMade=false;
 function route(){
   const p=(location.hash||"#home").slice(1);
-  const page=["home","intraday","chart","days","tiers","news","watch","report"].includes(p)?p:"home";
+  const page=["home","intraday","chart","days","tiers","news","watch","report","sim"].includes(p)?p:"home";
   document.querySelectorAll(".page").forEach(s=>s.classList.toggle("show",s.id==="page-"+page));
   document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active",a.dataset.p===page));
   if(page==="chart"&&DATA&&!chartMade) makeChart();
@@ -453,7 +459,7 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderHome(); renderPreopen(); renderExtras(); renderReports(); renderWatch(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
+  renderHome(); renderSim(); renderPreopen(); renderExtras(); renderReports(); renderWatch(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
 }
 let chartObj=null, chartKind="price";
 function makeChart(){
@@ -797,6 +803,65 @@ const darkBtn=document.getElementById("dark-toggle");
 if(localStorage.getItem("light")==="1") document.body.classList.add("light");
 darkBtn.onclick=()=>{const on=document.body.classList.toggle("light");
   localStorage.setItem("light",on?"1":"0"); };
+
+function renderSim(){
+  const s=DATA.sim||{principal:50000,start_date:"2026-12-21",cash:50000,holdings:[],trades:[],nav:[]};
+  const nav=s.nav||[], last=nav[nav.length-1];
+  const total=last?last.total:s.principal, cash=last?last.cash:s.cash;
+  const mkt=last?last.market_value:0, pnl=total-s.principal, ret=pnl/s.principal*100;
+  const idxRet=last&&last.index_close&&s.index_start?((last.index_close/s.index_start-1)*100):null;
+  const money=n=>(n<0?"-":"")+fmt(Math.abs(Math.round(n)));
+  const signed=n=>(n>0?"+":"")+money(n);
+  const cards=[["總資產",money(total)+" 元",last?("淨值日 "+last.date):"待建倉"],
+    ["累計損益",signed(pnl)+" 元",signed(ret)+"%"],
+    ["現金",money(cash)+" 元",fmt(cash/total*100,1)+"%"],
+    ["持股市值",money(mkt)+" 元",(s.holdings||[]).length+" 檔"],
+    ["加權同期",idxRet==null?"—":signed(idxRet)+"%",idxRet==null?"建倉後計算":"自起始日"],
+    ["起始日",s.start_date,"平衡型組合包"]];
+  let h='<div class="stats">'+cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("")+'</div>';
+  if(!nav.length) h+='<div class="panel"><b>待建倉</b>：2026-12-21（週一）08:00 平衡型組合包公布後，依比例以開盤價附近假設成交。不回測 12/17、12/18，避免事後挑選。</div>';
+  h+='<div class="block"><h3>淨值曲線</h3><div class="panel"><canvas id="sim-chart" width="720" height="360" style="width:100%;height:220px"></canvas></div></div>';
+  h+='<div class="block"><h3>持股</h3>';
+  if((s.holdings||[]).length){
+    h+='<div class="tablewrap"><table><thead><tr><th>標的</th><th>股數</th><th>成本均價</th><th>現價</th><th>市值</th><th>未實現損益</th></tr></thead><tbody>'+
+    s.holdings.map(x=>{const mv=x.shares*(x.price||x.avg_cost),u=mv-x.shares*x.avg_cost;
+      return `<tr><td>${x.code} ${x.name}</td><td>${fmt(x.shares)}</td><td>${fmt(x.avg_cost,2)}</td><td>${fmt(x.price||x.avg_cost,2)}</td><td>${money(mv)}</td><td class="${cls(u)}">${signed(u)}</td></tr>`}).join("")+'</tbody></table></div>';
+  } else h+='<div class="panel">尚無持股，現金 50,000 元。</div>';
+  h+='</div><div class="block"><h3>交易紀錄</h3>';
+  if((s.trades||[]).length){
+    h+='<div class="tablewrap"><table><thead><tr><th>日期</th><th>買賣</th><th>標的</th><th>股數</th><th>價格</th><th>金額</th><th>手續費</th><th>稅</th></tr></thead><tbody>'+
+    [...s.trades].reverse().map(t=>`<tr><td>${t.date}</td><td>${t.side}</td><td>${t.code} ${t.name}</td><td>${fmt(t.shares)}</td><td>${fmt(t.price,2)}</td><td>${money(t.amount)}</td><td>${money(t.fee||0)}</td><td>${money(t.tax||0)}</td></tr>`).join("")+'</tbody></table></div>';
+  } else h+='<div class="panel">尚無交易。</div>';
+  h+='</div><div class="block"><h3>規則</h3><div class="panel" style="line-height:1.8">'
+   +'依每日盤前平衡型組合包比例調整，現金保留照組合包；以開盤價附近假設成交（實際滑價未計）。'
+   +'買賣手續費 0.1425%，賣出證交稅 0.3%。本金小額，允許零股，股數取整數股。'
+   +'每日盤後以收盤價計算淨值：總資產＝現金＋持股市值，並與加權指數同期報酬對比。'
+   +'起始 2026-12-21，不回測先前日期。模擬結果不代表實際可成交價格或未來績效。</div></div>';
+  document.getElementById("sim-body").innerHTML=h;
+  drawSimChart(s);
+}
+function drawSimChart(s){
+  const c=document.getElementById("sim-chart"); if(!c) return;
+  const ctx=c.getContext("2d"), W=c.width,H=c.height,L=78,R=18,T=22,B=42;
+  const pts=(s.nav&&s.nav.length)?s.nav:[{date:s.start_date,total:s.principal}];
+  let lo=Math.min(s.principal,...pts.map(p=>p.total)), hi=Math.max(s.principal,...pts.map(p=>p.total));
+  if(hi-lo<1000){hi+=500;lo-=500;}
+  const x=i=>pts.length===1?(L+W-R)/2:L+i*(W-L-R)/(pts.length-1);
+  const y=v=>T+(hi-v)/(hi-lo)*(H-T-B);
+  ctx.clearRect(0,0,W,H); ctx.font="20px sans-serif"; ctx.fillStyle="#94a3b8"; ctx.strokeStyle="#334155";
+  for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4,yy=y(v);
+    ctx.beginPath();ctx.moveTo(L,yy);ctx.lineTo(W-R,yy);ctx.stroke();
+    ctx.textAlign="right";ctx.fillText(fmt(Math.round(v)),L-8,yy+6);}
+  ctx.strokeStyle="#f59e0b";ctx.lineWidth=3;ctx.beginPath();
+  pts.forEach((p,i)=>i?ctx.lineTo(x(i),y(p.total)):ctx.moveTo(x(i),y(p.total)));ctx.stroke();
+  pts.forEach((p,i)=>{ctx.fillStyle="#f59e0b";ctx.beginPath();ctx.arc(x(i),y(p.total),5,0,7);ctx.fill();});
+  ctx.fillStyle="#94a3b8";ctx.textAlign="center";
+  const idx=pts.length<=4?pts.map((_,i)=>i):[0,Math.floor((pts.length-1)/2),pts.length-1];
+  idx.forEach(i=>ctx.fillText(pts[i].date.slice(5),x(i),H-10));
+  const last=pts[pts.length-1];
+  ctx.fillStyle="#f8fafc";ctx.textAlign="right";ctx.fillText(fmt(Math.round(last.total)),W-R,Math.max(20,y(last.total)-12));
+}
+
 function renderReports(){
   const list=DATA.reports||[];
   document.getElementById("report-list").innerHTML=list.slice().reverse().map(r=>`

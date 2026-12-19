@@ -10836,5 +10836,23 @@
     "cash_prev": 35
    }
   ]
+ },
+ "sim": {
+  "principal": 50000,
+  "start_date": "2026-12-21",
+  "status": "待建倉",
+  "basis": "每日盤前平衡型（預設推薦）組合包",
+  "cash": 50000,
+  "holdings": [],
+  "trades": [],
+  "nav": [],
+  "index_start": null,
+  "rules": {
+   "fee_rate": 0.001425,
+   "sell_tax_rate": 0.003,
+   "odd_lot": true,
+   "price_assumption": "開盤價附近假設成交，實際滑價未計",
+   "update": "每個交易日盤後同步：依當日平衡包調整持股、記錄交易與費用，以收盤價寫入 nav（date,total,cash,market_value,day_pnl,cum_return_pct,index_close）"
+  }
  }
 }
