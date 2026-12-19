@@ -1580,8 +1580,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-19 16:40",
+  "updated": "2026-12-19 17:38",
   "items": [
+   {
+    "title": "台積電帶動效應德國薩克森邦21機構打造台灣樞紐| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPZGktRk5zRndBQk9TTEFPRHZuVGVYblQ0QW4xcGUtWU9QdGxlMll5TUU2emJPazNVczJkTHNmdjJieDBNaUQtLXJXVXV3SlJieks5RU9QX01LcG9lUndn?oc=5",
+    "time": "12/19 16:47",
+    "category": "半導體/AI"
+   },
    {
     "title": "AI算力帶動散熱需求北科大與產業共探智慧冷卻| 生活",
     "source": "中央社",
@@ -1623,6 +1630,13 @@
     "link": "https://money.udn.com/money/story/5607/9950252",
     "time": "12/19 13:35",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "5萬點雞排對賭！反指標女神巴逆逆：台股今年恐白玩 勸「該停損就停損」",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EUDRWMTdtRGtudGFFSVBjbW5YSDEtVk5hcHNFeTJ5eUlRSFB3STBLVmVsUmlmRE5jSDRvQ3JyTEZpUlJxM1FhLTlNOUM4ekU2dG5tYjFVLTRmOFlkaEVF?oc=5",
+    "time": "12/19 11:36",
+    "category": "大盤/產業"
    },
    {
     "title": "台大5年投入5億拚AI 估需85張高階算力晶片| 生活",
@@ -8205,6 +8219,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "台股重挫2065.73點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JckpEaVNEXzBkSXcxYl9zNHdiaFduWmNsb3dhUVpTRTBvSExENmI3cEdBYVNFakxGQ0NkZ2ktTmc3Q3haQWlKVEtseDg4bEFpUTZiVDV0QnJQY19NT2c?oc=5",
+    "time": "12/11 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "職安署攜手台塑企業推AI工安管理分享智慧防災成果| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpSGtZYkYxX2dLbzhfYWw5aFJ4WmJrcUVhRW5KelVVOWdSaVlUTjZlMUhMT2VNdFVOMWpwUjZHLVJZaFlZeHJPNjJEeHB1b2lSN3FNNDdKdmxIOU10ckFZ?oc=5",
@@ -8308,13 +8329,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MeDBrZzJSdUJueVc3VzY3azF6LTNnb1NCUThHRjdVVEdOeF9HT21qUWVaUndVZ1VZSkpaeloyVmZiYmdTNkRaaEg1b25UczhQT084dEZIbFFDRmcyaVRF?oc=5",
     "time": "12/11 14:23",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股重挫2065.73點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JckpEaVNEXzBkSXcxYl9zNHdiaFduWmNsb3dhUVpTRTBvSExENmI3cEdBYVNFakxGQ0NkZ2ktTmc3Q3haQWlKVEtseDg4bEFpUTZiVDV0QnJQY19NT2c?oc=5",
-    "time": "12/11 14:19",
-    "category": "大盤/產業"
    },
    {
     "title": "台股重挫2065點失守37000點科技股淪重災區| 證券",
@@ -9213,6 +9227,20 @@
     "category": "大盤/產業"
    },
    {
+    "title": "台股盤中漲勢收斂39000點附近震盪| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tcE1qTldMRnppWl9ycTEtYWprQ0U4Q1F3VXNTTmZ0RklaSzBuSW9TTEktaFdDWjZhMllrb1MtcEtIWERUOUV3ZWhNQmZOdlZSTGs0X3hSQ3pxT0VNV1E?oc=5",
+    "time": "12/10 16:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "AI晶片需求強勁博通上調2027會計年度營收預測| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOGQ2REdxWFlLU0NGVHk3ck1JeGhSTENsZ2FFWkJ0eFVfSVVPMXZDRE9zRmRKVHphaXp1Q2VmVFpoRjZtd2tDZ1lnSGl4Y193SWlYR2NHUmllUWV1WHNz?oc=5",
+    "time": "12/10 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "《國際產業》博通營收創高、上修AI業務展望分析：暗藏風險- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1V3BDUkZxa0d6UHF5aW5VMkJmY1p3R3h3OURpQ2JGdzVEejMweXdVTFAxd0gwcWhMQlBzcW1YV3JtT1Z3VUtwRFNva1NWWUxGMmZkQ3h3RWs5bVY1UHNJ?oc=5",
@@ -9486,24 +9514,10 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台股盤中漲勢收斂39000點附近震盪| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tcE1qTldMRnppWl9ycTEtYWprQ0U4Q1F3VXNTTmZ0RklaSzBuSW9TTEktaFdDWjZhMllrb1MtcEtIWERUOUV3ZWhNQmZOdlZSTGs0X3hSQ3pxT0VNV1E?oc=5",
-    "time": "12/10 10:52",
-    "category": "大盤/產業"
-   },
-   {
     "title": "美國會擬通過三法案收緊中國獲取先進AI算力管道- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBTVRucGUyNndCeWE3ZUFQRFEwb3duUXpvV3dIWnRXaWx5aFY3Y0pXWHBoRHlvRnVWQVBYQXRsRVFMSmRjV0NWMENXWHhuVURDaElPRVZQVEhtczQzenlz?oc=5",
     "time": "12/10 10:47",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI晶片需求強勁博通上調2027會計年度營收預測| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOGQ2REdxWFlLU0NGVHk3ck1JeGhSTENsZ2FFWkJ0eFVfSVVPMXZDRE9zRmRKVHphaXp1Q2VmVFpoRjZtd2tDZ1lnSGl4Y193SWlYR2NHUmllUWV1WHNz?oc=5",
-    "time": "12/10 10:26",
     "category": "半導體/AI"
    },
    {
@@ -9967,29 +9981,15 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ba1RrLWFLYkhWeGVRRHF0TE5OS1J0VVIzTFMtS1dVQXpSdXZlTE9mUUFCcnB3QTlCUEppSEc1aTAxNDl4eDJCdEFxOVlrZS1lQTRIYlVjTGJCblhDMkE?oc=5",
     "time": "12/08 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "AI淨零／興大合作環境部聚焦氣候調適、資源循環等| 地方",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03RlB0cEYzeExFRVd1TXc0N3hMM3dObmc0MG1jbEpGdkhidlpCT2poWnZLQ1U0T1I0Tk5CWVF0MHZVTFhkWjM4RmE5M24yczFidjFBSVdlUUg1LUV5RzUw?oc=5",
-    "time": "12/08 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股早盤跌642點滑落至38243點買盤進場跌勢收歛| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RWVM2LWxxOFk1Rk1ULTNZVEdRaVM0SHlIWW9OeURzYmJUdnV1dFh2TkxMSkRSaGZaWkdkY0tVd2NlQTBna1ptSjFUMjE3cVhoZW9EYzlrSkRPVm15UFE?oc=5",
-    "time": "12/08 16:00",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "AI算力帶動散熱需求北科大與產業共探智慧冷卻| 生活",
+    "title": "台積電帶動效應德國薩克森邦21機構打造台灣樞紐| 國際",
     "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04a3gzYmpmLVYxQ3FRWThoR0VJT3dSVUlyR3pyaEhFNmZXREp2UzNuZ2thR3BmdlJiNWVkYWZHQVJPaXdsSWZCczF1Z3dRekV6SGNTNk9zb1p4blBnT2xV?oc=5",
-    "time": "12/19 15:50"
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPZGktRk5zRndBQk9TTEFPRHZuVGVYblQ0QW4xcGUtWU9QdGxlMll5TUU2emJPazNVczJkTHNmdjJieDBNaUQtLXJXVXV3SlJieks5RU9QX01LcG9lUndn?oc=5",
+    "time": "12/19 16:47"
    },
    {
     "category": "法人/籌碼",
