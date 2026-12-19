@@ -1580,7 +1580,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-19 19:34",
+  "updated": "2026-12-19 20:45",
   "items": [
    {
     "title": "台積電帶動效應德國薩克森邦21機構打造台灣樞紐| 國際",
@@ -4248,6 +4248,13 @@
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1llbERhMFJRNGFBNUxFVzdkcDFnaHc2TE8zdjRsb3VIWUxfOUtuNERaSXd4SDdhTHJoUUM5UUdvVjc2bktvTlNvczljTjdHUWhHeHdLblN6czNMNE03ci1nWTZySmRNQXRWdGE5NnFlWUR1NkxRdTRBdExoSFllbtIBX0FVX3lxTE5EQTYxQnNIVUhFZGRFU0hkWEFMM25BWk1za041a3RBdU9yRGVNWGZ3Ymw2MFJnZnl5eS1YV2hOeVNESmMyRFB0R0I1UVNBb0h0UXctejZ3Vk9ISjNZU0Qw?oc=5",
     "time": "12/16 18:37",
     "category": "半導體/AI"
+   },
+   {
+    "title": "市場關注各國升息可能性亞股賣壓沉重多收低| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40MlFiU3JjcDc4ODIzZTJQVDkyTzFtWTctRDZZZjYxVjhsY2xGZ2NTY2VWSzJmUUNaell2ZERzMzFjcS12MjdwRHpJUllqQlNzSTFHeUx2dTRHY1JSMGc?oc=5",
+    "time": "12/16 18:34",
+    "category": "國際/總經"
    },
    {
     "title": "郭哲榮押萬份雞排喊台股6萬點 強調「哲哲沒有輸，只是看得比較遠」",
@@ -9973,13 +9980,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CQk5lWGJLOFQwVkt3dktfV2RsSTZFSm1ZMWp5SGRzMVBfUENUUlVlckNDbldidVFIVXBXLV9WZjNTQlJhcVNlN1JDRTJUQlB5UFFHWWRlRU1KZw?oc=5",
     "time": "12/08 16:58",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "亞股反彈多收漲但AI疑慮仍存| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LVHB0Y3l1dFh4MDJ2VVEydTVuUUdnWEozclpndVN0bUN2NWk1TExRdkZiUlM5M21lUjNiaHJYR3FLc0VydHRlYkNmbTdka2FLc2thOVhGa2lTRW9wYUE?oc=5",
-    "time": "12/08 16:00",
     "category": "半導體/AI"
    }
   ],
