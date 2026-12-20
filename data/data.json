@@ -1580,7 +1580,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-20 19:34",
+  "updated": "2026-12-20 20:49",
   "items": [
    {
     "title": "費半指數轉強 野村投信：全球股市迎來F3時代 更快、更集中、更猛烈",
@@ -6826,6 +6826,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjhMNjh2THYtRzFKNERVRDRPVjZ3Q2Njek9pLW5WMFl1OGhRQ1dHUndIOGtRTVBUTkVmQUhyRUJjakJ6ekZOX1dNUU94OVAtRlFEcmdwWllmM3lRZlFjV0hVdllid1ZQTEhjYVFDNE04ekdEaEpJUUo3M3hjNWhwWDRfWlhUYXNEZXpTLXRLV1otd2NjdFdqXzNkcHhyN3ZseDZUVmVHNjZTZjg?oc=5",
+    "time": "12/15 06:31",
+    "category": "半導體/AI"
+   },
+   {
     "title": "Kodiak AI launches driverless trucking service for IKEA in Texas - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTNPNFJVeS11RjhJUEFza2Y2eWJfcEJPdzhnYjRtSk9Xd2pScm9RY3BMUVE5WFl4Y2tRd0o4VDFrNXB2QTZGb2RobXAxTXUyZVJGYmdQMW9BX2lqWTZyY2tEWjhPZjBjSVljeTZBa1BuS3FzcDNGanptZW1lR01CVE5rdkM4aFBvMmZoeHAwbzNEVElkOEg1T04xT0tVeTZjSFJPSFBuYw?oc=5",
@@ -8919,6 +8926,20 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI融資疑慮與Fed放鷹 日股瀉逾2000點韓股重挫5%以上",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oYTJHbnZfN3VEaWVrdjVIV21iNlhaMkY4ZDFoY2w3LUVnVDlqWHNwYUZwZjlQTi1zVEFzanAtVGxPVG1kR0RSRkJTcTZ4UHFtMzA1TTNmM0pGN1Y4U0E?oc=5",
+    "time": "12/11 16:00",
+    "category": "國際/總經"
+   },
+   {
+    "title": "中國企業尋求在美國租用輝達晶片算力繞開出口管制| 兩岸",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ndXhRdDdyb0FBTWxlQmkyNFg0TXpVYUlMV3dWel9kR1hGYXFCYldaSGFrRk5MN2IzLW84QlpNeHpDQXFrNkw4T0t1bVRRYlZLbl9QVVdKT01DRDVTMFE?oc=5",
+    "time": "12/11 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "職安署攜手台塑企業推AI工安管理分享智慧防災成果| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpSGtZYkYxX2dLbzhfYWw5aFJ4WmJrcUVhRW5KelVVOWdSaVlUTjZlMUhMT2VNdFVOMWpwUjZHLVJZaFlZeHJPNjJEeHB1b2lSN3FNNDdKdmxIOU10ckFZ?oc=5",
@@ -8968,13 +8989,6 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "AI融資疑慮與Fed放鷹 日股瀉逾2000點韓股重挫5%以上",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oYTJHbnZfN3VEaWVrdjVIV21iNlhaMkY4ZDFoY2w3LUVnVDlqWHNwYUZwZjlQTi1zVEFzanAtVGxPVG1kR0RSRkJTcTZ4UHFtMzA1TTNmM0pGN1Y4U0E?oc=5",
-    "time": "12/11 15:17",
-    "category": "國際/總經"
-   },
-   {
     "title": "《塑膠股》台化、南亞、富邦聯手出大招！砸300億搶攻千億AI算力商機- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KZFFRYWs1Y193RTQxbXZHUlo0VWR2NUxzNF9GMWhiZG05Q3QxY0t5ZnFTb0pLTkZPRVRrSmJZdml3a0cta0tIUGJfN3Z3TnE3akJ2c3dQT3dTbVBRR0E0?oc=5",
@@ -8986,13 +9000,6 @@
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5",
     "time": "12/11 14:40",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "中國企業尋求在美國租用輝達晶片算力繞開出口管制| 兩岸",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ndXhRdDdyb0FBTWxlQmkyNFg0TXpVYUlMV3dWel9kR1hGYXFCYldaSGFrRk5MN2IzLW84QlpNeHpDQXFrNkw4T0t1bVRRYlZLbl9QVVdKT01DRDVTMFE?oc=5",
-    "time": "12/11 14:30",
     "category": "半導體/AI"
    },
    {
@@ -9892,6 +9899,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "《基金》6檔台股ETF人氣旺下半年來受益人成長翻倍- 理財",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lcThSTlQ0MTdHNUZJMkkyR2ppZktTUWZReF9JOG5yWkZ3UXBoTGwwclY2YjBSU1Y4WDBIeWZybDB5M1hGUFlwOWNneklzS1RaVFZSTjVaRXN4bWo1M2RV?oc=5",
+    "time": "12/10 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "《國際產業》博通營收創高、上修AI業務展望分析：暗藏風險- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1V3BDUkZxa0d6UHF5aW5VMkJmY1p3R3h3OURpQ2JGdzVEejMweXdVTFAxd0gwcWhMQlBzcW1YV3JtT1Z3VUtwRFNva1NWWUxGMmZkQ3h3RWs5bVY1UHNJ?oc=5",
@@ -9966,20 +9980,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aXy1VSWtYYUlUYzdnUV95T3ZmUjZWQU54MHpBZmRWMUJpZFZKN2lXTm5pbkdUdFJQbFVEZTRfdmNMd2dEaTFPN3ltRnVSc1lKM0RhTmFBWWtlZWVWTy1J?oc=5",
     "time": "12/10 14:34",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股反彈247點！郭哲榮喊年底「做空太傻」 再點名10檔潛力股- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9USVpLaHNlVlNyODBuRDZPWWItdnZjU1gtcWlZSl8yZWJybmZnaXJPZ2haN3JPRGltTkppNjVTYjltYlZ0TWV1bmtjSXNjMFNVbmZxT0MxSmdvaEFNNmtr?oc=5",
-    "time": "12/10 14:31",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "《半導體》十銓前11月營收突破300億估DRAM價2027維持高檔- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mdDVjbXBTclUzTWlJOXpnWEhYTVJySEh5N3I5QVN6YkhrbThjSDVpR3VBbTZza0FBbExUUXVnWVZRU0pPSXM4TlJkNWk5eDh3Mm1pd0xYZVZkeXVUQ2J3?oc=5",
-    "time": "12/10 14:26",
     "category": "半導體/AI"
    }
   ],
