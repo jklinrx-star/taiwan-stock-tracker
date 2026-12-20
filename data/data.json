@@ -1580,7 +1580,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 04:55",
+  "updated": "2026-12-21 05:47",
   "items": [
    {
     "title": "台股擁8利多拚返4萬點- 日報",
@@ -8933,13 +8933,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "AI帶動工廠營收創新高 去年達24.3兆元年增11%",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fcWFkMVBselRyZXZBLUdmdDRsTTBrQzRyLVN6OFNYVlhzdnU5YjdRVkJrMFV0M1dXUHBreGptMll6dWVFaG5rcjJfRGVsZTRIYWdPUmNhX3JBZmNuQ0E?oc=5",
-    "time": "12/11 16:38",
-    "category": "半導體/AI"
-   },
-   {
     "title": "《韓股》半導體臉很綠 韓股崩逾5%",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wZUs5N2I1N1V4aVRtalVCZ1YzaEl4cmtwcnVXQnpTVjZnUDVPXzllaHpaNkMtQmFiSGtFNHBCbjFLVmZqVUlQbHNsMS1ISzBxdmJ6OHpVQXBTQWZxM1Fj?oc=5",
@@ -8951,6 +8944,13 @@
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96OTRBckJCT3VNSXdzZFJVUDlsRWlfcWMwN2wzbl81NjRNZm11UDdGX2RFb0NhNDcxN2cyWGlocVRkaEN6Um1QbjdGYllpTC1aUENLd00xNGRnQdIBX0FVX3lxTE55VzJuc3piems2bWRvZk96OVlmbHBFdlRnakFJZi1HRzZwSG5VdWVWazhtV3pUbm5seTdBZWpxQW82YUVUdGtwRlRtWkdZVDRkSUVQWHZ1SFlCU19kNlkw?oc=5",
     "time": "12/11 16:05",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI帶動工廠營收創新高 去年達24.3兆元年增11%",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fcWFkMVBselRyZXZBLUdmdDRsTTBrQzRyLVN6OFNYVlhzdnU5YjdRVkJrMFV0M1dXUHBreGptMll6dWVFaG5rcjJfRGVsZTRIYWdPUmNhX3JBZmNuQ0E?oc=5",
+    "time": "12/11 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9122,6 +9122,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI融資疑慮與Fed放鷹 日股瀉逾2000點韓股重挫5%以上",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oYTJHbnZfN3VEaWVrdjVIV21iNlhaMkY4ZDFoY2w3LUVnVDlqWHNwYUZwZjlQTi1zVEFzanAtVGxPVG1kR0RSRkJTcTZ4UHFtMzA1TTNmM0pGN1Y4U0E?oc=5",
+    "time": "12/11 16:00",
+    "category": "國際/總經"
+   },
+   {
     "title": "職安署攜手台塑企業推AI工安管理分享智慧防災成果| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpSGtZYkYxX2dLbzhfYWw5aFJ4WmJrcUVhRW5KelVVOWdSaVlUTjZlMUhMT2VNdFVOMWpwUjZHLVJZaFlZeHJPNjJEeHB1b2lSN3FNNDdKdmxIOU10ckFZ?oc=5",
@@ -9169,13 +9176,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vcFprUkk3LVBLY1hOTDlpdDdBWGs5MWtmQ0FLeVg0S3RMZnBWTXpRd0p4LXFYdk5ubUxsS0ZnOHdObThwMjQ5YjB6Rm84LS1rS3VTaFBpWjJJSXdsNzNJ?oc=5",
     "time": "12/11 15:23",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "AI融資疑慮與Fed放鷹 日股瀉逾2000點韓股重挫5%以上",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oYTJHbnZfN3VEaWVrdjVIV21iNlhaMkY4ZDFoY2w3LUVnVDlqWHNwYUZwZjlQTi1zVEFzanAtVGxPVG1kR0RSRkJTcTZ4UHFtMzA1TTNmM0pGN1Y4U0E?oc=5",
-    "time": "12/11 15:17",
-    "category": "國際/總經"
    },
    {
     "title": "《塑膠股》台化、南亞、富邦聯手出大招！砸300億搶攻千億AI算力商機- 證券",
@@ -9780,18 +9780,18 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台驊11月海運營收年增1.5倍 AI需求支撐空運| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yeXh2SEZfVUNxbC1FWjZjekhJMTl0Y1Bady1VN3FPNWYya2dwdzl1eHNlaFdhallac1c2TVl4R2sxVXNNaFo5UVhRcW9RSlFtTWdHN2dUS09lTlFORFE?oc=5",
-    "time": "12/10 17:24",
-    "category": "半導體/AI"
-   },
-   {
     "title": "台股逐洞賽｜短線尚未擺脫修正壓力待市場出現明確轉折訊號- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81SUEwNUg5b1FtRUluME90WGUtX2g1TVYtZXhWMUxGTHlZX0JqQzVEeFMydnhZQkd1cHJSTDl6QWU2ampNREJSbkRLTl9oQkhEZ0RYUFBFV0pkWUFEeFU0?oc=5",
     "time": "12/10 16:33",
     "category": "大盤/產業"
+   },
+   {
+    "title": "台驊11月海運營收年增1.5倍 AI需求支撐空運| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yeXh2SEZfVUNxbC1FWjZjekhJMTl0Y1Bady1VN3FPNWYya2dwdzl1eHNlaFdhallac1c2TVl4R2sxVXNNaFo5UVhRcW9RSlFtTWdHN2dUS09lTlFORFE?oc=5",
+    "time": "12/10 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "AI需求帶動製造業擴產 第3季固定資產增購年增56.2%",
