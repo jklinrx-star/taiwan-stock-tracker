@@ -1580,8 +1580,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-20 13:37",
+  "updated": "2026-12-20 14:51",
   "items": [
+   {
+    "title": "台股今年狂飆逼近5萬點大關後急殺　史上最大漲跌點紀錄接連改寫",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9951436",
+    "time": "12/20 13:54",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股今年狂飆逼近5萬點大關後急殺史上最大漲跌點紀錄接連改寫| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fcHBTeEZzZzMxWGVKN21QcmVzSDlGNUJ1X01kdV9vXzViZW5VU3ZVYnpjM190MEhHZ3BYaWRMa1dWM2IwYTRzRkVTakdIUmtwWGllYVBMSWFobWRlOGc?oc=5",
+    "time": "12/20 13:45",
+    "category": "大盤/產業"
+   },
    {
     "title": "美國築AI高牆！開源模型要實名制、中國反攻？台灣供應鏈迎戰新商機- 產業",
     "source": "工商時報",
@@ -1637,6 +1651,13 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
     "time": "12/20 05:00",
     "category": "國際/總經"
+   },
+   {
+    "title": "紐時稱AI擬接手部分航管工作 美FAA駁斥",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpeEpUdkNlOTRuZzNSNjU0YnVDeWsxcU52c0tJVEhyd1NJQURKbE9mRlNKOHd6LU05TW9tRnZtWmxhdm5NYU1LSmoycnRzd0JDcTFpS1FJS1V6T0FMbVNV?oc=5",
+    "time": "12/20 03:57",
+    "category": "半導體/AI"
    },
    {
     "title": "台積電穩供大陸車用晶片- 日報",
@@ -8716,6 +8737,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "AI股殺聲隆隆金融股成避風港？不敗教主點名「這檔」又便宜了明年3波利多接力- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xLVB5eWMzUEpOSmdSa2M3SXI5dG05UEN5aFF5U19XV0M1S3NfakZUQk5tYkc2RzhZdFQ0OU8wYXVKdDlIZ3V3Mm5qRWJZSEZFUUNjWTlsUXRkeEdMRHRj?oc=5",
+    "time": "12/11 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "職安署攜手台塑企業推AI工安管理分享智慧防災成果| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpSGtZYkYxX2dLbzhfYWw5aFJ4WmJrcUVhRW5KelVVOWdSaVlUTjZlMUhMT2VNdFVOMWpwUjZHLVJZaFlZeHJPNjJEeHB1b2lSN3FNNDdKdmxIOU10ckFZ?oc=5",
@@ -8776,13 +8804,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KZFFRYWs1Y193RTQxbXZHUlo0VWR2NUxzNF9GMWhiZG05Q3QxY0t5ZnFTb0pLTkZPRVRrSmJZdml3a0cta0tIUGJfN3Z3TnE3akJ2c3dQT3dTbVBRR0E0?oc=5",
     "time": "12/11 14:59",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI股殺聲隆隆金融股成避風港？不敗教主點名「這檔」又便宜了明年3波利多接力- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xLVB5eWMzUEpOSmdSa2M3SXI5dG05UEN5aFF5U19XV0M1S3NfakZUQk5tYkc2RzhZdFQ0OU8wYXVKdDlIZ3V3Mm5qRWJZSEZFUUNjWTlsUXRkeEdMRHRj?oc=5",
-    "time": "12/11 14:57",
     "category": "半導體/AI"
    },
    {
@@ -9960,30 +9981,16 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zSTJOZzUtaDJPVGJBdzR1UWJ5TjNCXzBfak5TRE5xaVFhQTd3cE1OaWYzVERBbEVkLUQydGZ1Wkw1V2VQYVFlRE9XcWdsUlFxeUtYRllqb2NfTjRXY2xj?oc=5",
     "time": "12/10 11:47",
     "category": "國際/總經"
-   },
-   {
-    "title": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
-    "time": "12/10 11:28",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "美股｜AI網通新領頭羊 思科12月股價逆勢大漲23％",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mRTBZem1GYUtKYm43WUE5cVVtMzM3TVBZbzAtbmx2VkxXM2hVbjFNZlVQMFM5WlNnQ2RSMDB4OW8wbUdkcHFFY2hjS0M0WGtvQkE2aVpMRU0yY0NRX19J?oc=5",
-    "time": "12/10 11:08",
-    "category": "國際/總經"
-   },
-   {
-    "title": "Nscale融資卡關將停工輝達：Neocloud籌資更難- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xa3UtXzNrR1F2ZFEwRDVVM2lVMDhjQS13T2VGai00SG45bHRUNExDUGtsVjlqLVg2NFBnNnVxTTZ3cV9LSnBSS2V0ZWJpdmZ6QlE4aVp1TzlJMS10dTRZ?oc=5",
-    "time": "12/10 11:02",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "台股今年狂飆逼近5萬點大關後急殺　史上最大漲跌點紀錄接連改寫",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9951436",
+    "time": "12/20 13:54"
+   },
    {
     "category": "半導體/AI",
     "title": "美國築AI高牆！開源模型要實名制、中國反攻？台灣供應鏈迎戰新商機- 產業",
@@ -9997,13 +10004,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LS1VYaU5fR0dnMTViSjJmN0trXzE4dGlJRkt4NUhvVkxGdENyeDRrbWpMVHUtT0ZEVG1pcmVPVWkwOFFoTVdOcUQtdzR3N1YwZlluT2J0T1dyZl9HVVhz?oc=5",
     "time": "12/20 09:30"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "台股震盪怎麼找錯殺股？財報藏玄機這3檔績優股「負債」愈多反而是好事- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oWS1IVFdXQ1BQYmN3R0dnX3lQWjgzSGlDcjZ5Ui1CSXJYOGxzTVZrWkZqYldnbTdwdlg5ZW9qZENPLTdxMmxBeDNEdmU5T1RkWWdZVTc2eTZNWTVMRDFv?oc=5",
-    "time": "12/20 07:19"
    },
    {
     "category": "國際/總經",
