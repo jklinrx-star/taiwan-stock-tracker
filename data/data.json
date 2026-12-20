@@ -1580,7 +1580,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 01:51",
+  "updated": "2026-12-21 02:47",
   "items": [
    {
     "title": "暖身封關行情 台股多頭氣勢增溫 內資集氣衝40K",
@@ -1735,6 +1735,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aSWVxN2RMVkhFUl96M24zZjRqaXVPd3BFT2E2SXY2d05jczdibE5lWW9uZURNQ2lqSjZjT0gwNFl4TmswYjhvV3NOZVA4cTktbmlwTUVGSF9hSXRyOXh3?oc=5",
     "time": "12/20 08:01",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSMm.BA) | Stock Price & Latest News - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzTjJGTnRHZWxJdjYtQVRGN3JqYjMzQ0JQMEl5bVY5QVRtUTdNSGh5WWR0b2d5VDAwVEV5VlJqS0xVNzNaVDFJZUI0TmVuTDFfUE9RZFUtOEpJUTEtSy1ZSnkyYkhBUGZfMjM2Ng?oc=5",
+    "time": "12/20 07:27",
+    "category": "大盤/產業"
    },
    {
     "title": "早安世界》賴總統：推AI新十大建設智慧醫院提升智慧國力| 生活",
@@ -8415,6 +8422,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "輝達晶片只租不賣 台鏈洗牌！伺服器代工廠憂毛利遭擠壓 台積電、ASIC族群成贏家？",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KMkdGTHp6amNxOVdxczZYbzh6QjFRTFBwN1ozOWZ6cS1Nbm51VjNsSWJhN2YxVEZWZUV0M1JBb1ZfNXRTLUU5Z3NFcmpnV1JkMTNrY1V1Vm5VbVY2cGxj?oc=5",
+    "time": "12/12 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "AI技術發展助長網攻風險川普下令聯邦機關盤點資安漏洞| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53SmVsZFJGeU9TQTdBZUZ3TTY3NjM1dnU3bnBGMG9OZGlQdTVKcDIta0tyVGVULVd2QVpOUVliMnNLYkY5b05lMmlxdFYzeVdXbkh5SjFhWnh6ZmxXSkZ3?oc=5",
@@ -8688,13 +8702,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "輝達晶片只租不賣 台鏈洗牌！伺服器代工廠憂毛利遭擠壓 台積電、ASIC族群成贏家？",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KMkdGTHp6amNxOVdxczZYbzh6QjFRTFBwN1ozOWZ6cS1Nbm51VjNsSWJhN2YxVEZWZUV0M1JBb1ZfNXRTLUU5Z3NFcmpnV1JkMTNrY1V1Vm5VbVY2cGxj?oc=5",
-    "time": "12/12 03:00",
-    "category": "半導體/AI"
-   },
-   {
     "title": "輝達調整雲端商晶片銷售模式！台灣4大封測廠左右逢源GPU、ASIC商機兩頭賺- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wYWpVNHc3aXlWamVHb0NDem93dDRxaW1UVHBfQlFWX0RQbFRhUjNETlVfVXBwbTB2UGhsWWpvT3h1ZElVelpiSFI0OTl4QzhERS1aYWRNVHk2NkdPX3pJ?oc=5",
@@ -8800,13 +8807,6 @@
     "category": "國際/總經"
    },
    {
-    "title": "電子通路、電腦及週邊設備、半導體營收紅 11月均年翻7成",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZEo3V2ZUOXEwSldBLU9LY0Jtd2dXU0hmOGhJYVI3VXlJZzhVcm5LRnY4NnVWVGhoejFwWFFNUTJ2Y3V1X0NGQVB6Y2cyeTlIcGxNZGc2VGtWU3ZqU09V?oc=5",
-    "time": "12/11 17:59",
-    "category": "半導體/AI"
-   },
-   {
     "title": "AI泡沫化？緯創：未來1、2年在台灣投資比美國多| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JSUp4SlJvVUNUYllKWTVxdGJsVUpKRUtvR0ZMOEtEeFNEc042ZUhHR2tCSlM1WlppT284Z0wwSlRqbmhxeVpsX0U4d1JlQW0zM1B0TGFndm1BTzRRLUE?oc=5",
@@ -8902,6 +8902,13 @@
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96OTRBckJCT3VNSXdzZFJVUDlsRWlfcWMwN2wzbl81NjRNZm11UDdGX2RFb0NhNDcxN2cyWGlocVRkaEN6Um1QbjdGYllpTC1aUENLd00xNGRnQdIBX0FVX3lxTE55VzJuc3piems2bWRvZk96OVlmbHBFdlRnakFJZi1HRzZwSG5VdWVWazhtV3pUbm5seTdBZWpxQW82YUVUdGtwRlRtWkdZVDRkSUVQWHZ1SFlCU19kNlkw?oc=5",
     "time": "12/11 16:05",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "電子通路、電腦及週邊設備、半導體營收紅 11月均年翻7成",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZEo3V2ZUOXEwSldBLU9LY0Jtd2dXU0hmOGhJYVI3VXlJZzhVcm5LRnY4NnVWVGhoejFwWFFNUTJ2Y3V1X0NGQVB6Y2cyeTlIcGxNZGc2VGtWU3ZqU09V?oc=5",
+    "time": "12/11 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9974,13 +9981,6 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jTV9kQ3hPdmhrcldlQnBaSG9jSGxaOHJvNGQteDc5OXZpZnRMeUoxQkU5Z0V6TnVPaU9Ib0VKTVdTNkQ2dVI4LVRfQ0N2SjdXNFhUOVBtdVFZaHd3cWc?oc=5",
     "time": "12/10 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "TSMC November revenue up 63.5%, highest ever for month - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVMWlvazZYVDVndmRpN1FrU2JDbWZTdHJNYjdPXzFnOEQ2SHRGaXhPT0R0V0FFa1NjR1JDeXpCTEJJQ1FLMTZkT3dpdkZiMjlPcWlOdDhWRQ?oc=5",
-    "time": "12/10 16:00",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
