@@ -1580,8 +1580,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-20 11:41",
+  "updated": "2026-12-20 12:41",
   "items": [
+   {
+    "title": "美國築AI高牆！開源模型要實名制、中國反攻？台灣供應鏈迎戰新商機- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FMkhPV1RrVXdPLVpzcHRXc1c1ckltenh4SHdnd0hDU3NwUk44d2FHWmZtSTZ5LUlkTUo3S2NMNTVEbEtHZG0xT1J1OVFicHNLR3FFZWdFMWdaSWw1b1pj?oc=5",
+    "time": "12/20 11:43",
+    "category": "半導體/AI"
+   },
    {
     "title": "國安基金拚1兆年底作帳行情誰最補？分析師揭PCB台光電、欣興、健鼎誰能率先突圍- 證券",
     "source": "工商時報",
@@ -1679,6 +1686,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CV01HQ2hUcmtmZXN0bUpkcl9FQm1jb3RPdkFITUxJSm9mdjVhV1pydTRPS2hkbnBnSmVUb1ZJdGk3amRFLXg1X2dMcDZQbndMM2UtWEtlN0lybXNHRnRV?oc=5",
     "time": "12/20 03:00",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股上沖下洗散戶搶撿便宜！18檔ETF受益人數破紀錄主動型新兵大逆襲- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Wm9yMHVUWjdqd3dic3dwZXVmOUdXbzJwUEVqck9ZYXpLaEpMa1pxUWJsSThpUEIwYXJlVXpLeS00RjdKZXVsdFYwZFE3MDExQ25EcjFsMnU2U2FJSGtF?oc=5",
+    "time": "12/20 03:00",
+    "category": "大盤/產業"
    },
    {
     "title": "15檔雙低、鑽石股搶戲 鴻海、上銀等扮多頭衝關40K主力部隊",
@@ -8443,13 +8457,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台股本週重挫1成上市公司市值減逾13兆元| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02RjJyaFFkOUd2ZmU4X3k1YXo1RzJHYlNqRlNyM0F1WDlLN1MzNmVMdXhMYUR0c1dqMzNSb2t1cElqd3ZWbWMxV3lVTDZSUDh0ejZVLV82aE5iTzkyTlE?oc=5",
-    "time": "12/11 20:22",
-    "category": "大盤/產業"
-   },
-   {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5",
@@ -8594,6 +8601,13 @@
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OSHZWcnJuRHJvXzhoMng5ZGNxSmxtVnZZMG9wTkdfQUdBaWpFb0g5RFdhcTRZRTFBbUdyeXpES3EzY1VSYnhNbV9wb2hKdWMxeXVTdVFKOA?oc=5",
     "time": "12/11 16:02",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股本週重挫1成上市公司市值減逾13兆元| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02RjJyaFFkOUd2ZmU4X3k1YXo1RzJHYlNqRlNyM0F1WDlLN1MzNmVMdXhMYUR0c1dqMzNSb2t1cElqd3ZWbWMxV3lVTDZSUDh0ejZVLV82aE5iTzkyTlE?oc=5",
+    "time": "12/11 16:00",
     "category": "大盤/產業"
    },
    {
@@ -9689,6 +9703,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI晶片需求強勁博通上調2027會計年度營收預測| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOGQ2REdxWFlLU0NGVHk3ck1JeGhSTENsZ2FFWkJ0eFVfSVVPMXZDRE9zRmRKVHphaXp1Q2VmVFpoRjZtd2tDZ1lnSGl4Y193SWlYR2NHUmllUWV1WHNz?oc=5",
+    "time": "12/10 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "《國際產業》博通營收創高、上修AI業務展望分析：暗藏風險- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1V3BDUkZxa0d6UHF5aW5VMkJmY1p3R3h3OURpQ2JGdzVEejMweXdVTFAxd0gwcWhMQlBzcW1YV3JtT1Z3VUtwRFNva1NWWUxGMmZkQ3h3RWs5bVY1UHNJ?oc=5",
@@ -9934,13 +9955,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "AI晶片需求強勁博通上調2027會計年度營收預測| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rOGQ2REdxWFlLU0NGVHk3ck1JeGhSTENsZ2FFWkJ0eFVfSVVPMXZDRE9zRmRKVHphaXp1Q2VmVFpoRjZtd2tDZ1lnSGl4Y193SWlYR2NHUmllUWV1WHNz?oc=5",
-    "time": "12/10 10:26",
-    "category": "半導體/AI"
-   },
-   {
     "title": "輝達20年來首度遲交財報新增近7000字揭露新風險| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jR1hJb3VzYnI3NXRHdU5BVm9sTmtYdFBYQ19TcUlfemlDOHI1eGZBY1JicXdsTHhZdjctMnd4R1NpSnBsWlRpUHZOMzVZWkw0bGhINUJTZGpZNk1kT2dj?oc=5",
@@ -9967,36 +9981,22 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkt0TDRsazVOeXNDQ0s4R0dHR2VQbklFZmJaWFl6VEk3RUNUM21GR0pHZGVZZGxMZlpNNWhEV05ER0ZhR193TUFJa0FHbG5RZVZscU13SjZtRll0MWxDU2h4cVFhVjNJaXd3amN1MVJ4a002NVZjLVdMYkkyWTRhcHFfTmJldVRIdjhLVl9Mak5zWUgzUzNwLUEyRWd0S3RBSXhyNjBRUU9oTnBoMEpOUTlMZlI?oc=5",
     "time": "12/10 08:16",
     "category": "國際/總經"
-   },
-   {
-    "title": "美前大使：輝達醜聞衝擊美中和緩局勢籲川普推進對台軍售| 政治",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zRTdhOVAyWUFfWHJIanFhUUMyUkJKNXdCRnBpVkVDbW5TLXJLUTdSWVdrdjJPQU04Q01tWFFCZUJaUXM2ekl0R3lOQ0t2SUQ3Mm40ckRoT2k3Vklld3lB?oc=5",
-    "time": "12/10 08:14",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《基金》6檔台股ETF人氣旺下半年來受益人成長翻倍- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lcThSTlQ0MTdHNUZJMkkyR2ppZktTUWZReF9JOG5yWkZ3UXBoTGwwclY2YjBSU1Y4WDBIeWZybDB5M1hGUFlwOWNneklzS1RaVFZSTjVaRXN4bWo1M2RV?oc=5",
-    "time": "12/10 07:47",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "美國築AI高牆！開源模型要實名制、中國反攻？台灣供應鏈迎戰新商機- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FMkhPV1RrVXdPLVpzcHRXc1c1ckltenh4SHdnd0hDU3NwUk44d2FHWmZtSTZ5LUlkTUo3S2NMNTVEbEtHZG0xT1J1OVFicHNLR3FFZWdFMWdaSWw1b1pj?oc=5",
+    "time": "12/20 11:43"
+   },
    {
     "category": "法人/籌碼",
     "title": "國安基金拚1兆年底作帳行情誰最補？分析師揭PCB台光電、欣興、健鼎誰能率先突圍- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LS1VYaU5fR0dnMTViSjJmN0trXzE4dGlJRkt4NUhvVkxGdENyeDRrbWpMVHUtT0ZEVG1pcmVPVWkwOFFoTVdOcUQtdzR3N1YwZlluT2J0T1dyZl9HVVhz?oc=5",
     "time": "12/20 09:30"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "碳費剛入袋49.7億！台灣再推ETS 台積電、中鋼等19家率先練兵- 要聞",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aSWVxN2RMVkhFUl96M24zZjRqaXVPd3BFT2E2SXY2d05jczdibE5lWW9uZURNQ2lqSjZjT0gwNFl4TmswYjhvV3NOZVA4cTktbmlwTUVGSF9hSXRyOXh3?oc=5",
-    "time": "12/20 08:01"
    },
    {
     "category": "大盤/產業",
