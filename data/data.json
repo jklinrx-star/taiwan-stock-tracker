@@ -1580,13 +1580,20 @@
   }
  ],
  "news": {
-  "updated": "2026-12-20 12:41",
+  "updated": "2026-12-20 13:37",
   "items": [
    {
     "title": "美國築AI高牆！開源模型要實名制、中國反攻？台灣供應鏈迎戰新商機- 產業",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FMkhPV1RrVXdPLVpzcHRXc1c1ckltenh4SHdnd0hDU3NwUk44d2FHWmZtSTZ5LUlkTUo3S2NMNTVEbEtHZG0xT1J1OVFicHNLR3FFZWdFMWdaSWw1b1pj?oc=5",
     "time": "12/20 11:43",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "當資金湧向AI 台灣青年靠食品、美妝登富比世榜單| 生活",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FZmJ0WGxtX3dva0Zaa0FSeVQwZ3BCNnFUcWNuTUp2TUZzTkRGdXltWkpuOVo0SWpsZTdrVk5Ma2ZoeXBCWjFUcG5aWWZ0V09LWF9zVzZxZGJfcU94bWE0?oc=5",
+    "time": "12/20 10:09",
     "category": "半導體/AI"
    },
    {
@@ -1693,6 +1700,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Wm9yMHVUWjdqd3dic3dwZXVmOUdXbzJwUEVqck9ZYXpLaEpMa1pxUWJsSThpUEIwYXJlVXpLeS00RjdKZXVsdFYwZFE3MDExQ25EcjFsMnU2U2FJSGtF?oc=5",
     "time": "12/20 03:00",
     "category": "大盤/產業"
+   },
+   {
+    "title": "上市融資洗回4月起漲點！台股浮現多項落底訊號法人曝想搶反彈可看三類股- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaXYxb1pRazBpLWNxNnYzZXpXR3pLMWo1TEx6d2JwUzlXLVBWY09wRGl4bnZuX3NySWlRdWVUN0ZCQmtIRlNETllQVlRUWllWTExxbEp3QmxaZ0VLR2U4?oc=5",
+    "time": "12/20 03:00",
+    "category": "法人/籌碼"
    },
    {
     "title": "15檔雙低、鑽石股搶戲 鴻海、上銀等扮多頭衝關40K主力部隊",
@@ -2332,13 +2346,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-    "time": "12/18 14:14",
-    "category": "半導體/AI"
-   },
-   {
     "title": "台股噴量漲170點月線得而復失營建股只上半天班機器人打全場- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RNlVXMHh0Y21YTDEySllGOTdGdFUyVmlfcUJoNTAxMi11VXJXcjMxcjlZVUptTmxkRENpS1hocDVYTHY4SEF6QzZ3YUdWZ1VIRGJreEFZR3dKbW1nb0hF?oc=5",
@@ -2400,6 +2407,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ObGF1VmJSSlVwRWNWdWhVdkl3bDlHVkg5amNva08wU1NYMUZLak81ekkyV2NvbkpWMzJTMl9fWWh0WVlBZEZyTGhzUkFkZXZfUmdLNDN5ejZIcHYwSU84?oc=5",
     "time": "12/18 13:47",
     "category": "大盤/產業"
+   },
+   {
+    "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+    "time": "12/18 13:34",
+    "category": "半導體/AI"
    },
    {
     "title": "兼具政策鬆綁及高殖利率題材 法人調高達麗目標價",
@@ -3226,6 +3240,13 @@
     "link": "https://money.udn.com/money/story/5607/9946654",
     "time": "12/17 17:28",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "《半導體》封測廠續擴產矽格、台星科資本支出合計89.11億元- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JamFmTHlSVG52R0tncFdZVnRmODUxM1RqbXRNSG1fS01CZlNoTkI5Y3RMSlo0czFVbnVTMllmdkFXbjBCS19GNjhjZV9UdWhnY0VEeUg2RnhucmU4WjRj?oc=5",
+    "time": "12/17 17:24",
+    "category": "半導體/AI"
    },
    {
     "title": "Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts - Focus Taiwan",
@@ -4094,6 +4115,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZZ1hueUxDek4xMklSS0Q2ZGtKNDRuYS0xZ2h0NWtFaU1DZGduM0RNZFZ5Xy1GLTdjSExySDRyQ3d1dWR0bjNWNm9RWUcybGJUQ1RJdDB6NkRnaWk3THpr?oc=5",
     "time": "12/17 07:45",
     "category": "大盤/產業"
+   },
+   {
+    "title": "資安警報連環響！從銀行、鴻海到訂位平台… 「以AI對抗AI」掀新商機- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jVmREaGVodnpXQzJHalhmNE1aQ1ZjOUR4cXRvWDRSdkd5d0QzRkdhN2otaEVFVXcxdjJrQ1p6R1RRVFIwejNKaEpULUlGcWg5X3RiZTRRcm5DZm53V21V?oc=5",
+    "time": "12/17 07:34",
+    "category": "半導體/AI"
    },
    {
     "title": "Incoming US House Speaker Jeffries backs mandatory AI safety tests - Reuters",
@@ -7645,6 +7673,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "金融時報：川習G20會晤前夕美中AI對話陷入停滯| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hLURXXzB4TWI0VFV1ZXV2RkdBUzAyTDZMS2NzQnpvVUk4OWhvLTJhSWg5Tmpic01aRXV4cWtWel9qd3hKdnQ0d3hOQXZZeDBDckJQMmhFUjdIcnVVU1BR?oc=5",
+    "time": "12/14 03:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "16檔面面俱到股 中華電、統一等作帳行情再衝一波 | 市場焦點 | 證券",
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTdi1YRXRPTTk1N2x6LU5aS0ZqNHQ2WlE2VDUxcjNBSzlxNnYyS0pxM2ZLTk95aVBXQUJYSzM2RGR1eGFwU3RZRGdici1LTl9SUzdhSVoxVlg2d0lZYVE2bVlNS3hyYlA2dHdjUnpPejdSNEstRlAwNWVVdkNwdw?oc=5",
@@ -8667,6 +8702,20 @@
     "category": "國際/總經"
    },
    {
+    "title": "AI代理掀新戰局！Claude Duet開放使用 Meta、ChatGPT等4大平台怎麼選？",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSkY1cU5yZnZEeWJiMUVVX2o0NTlHTjNKVmJ1OEFQbUctTVB5VjNVRnp3dWFNYzl0Wm5OcUhrYkdzdWVyQ015YkJ1TmJOVXphUDRfd0txWlJ6eVhFS3c?oc=5",
+    "time": "12/11 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "營收創高股外資寵愛載板三雄全進口袋名單買超南電第一名- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01ZGtLQXVoZzE2WFkzZFctQTJOdXlYbnB5RXV1Ym1keVliQ3JMLVBFSFVMQ004SURZTzN2cmk2cV9SYVgwbWdXU2pKVU1Ha3AtdTNGMVFNNjlNNkxma2I4?oc=5",
+    "time": "12/11 16:00",
+    "category": "法人/籌碼"
+   },
+   {
     "title": "職安署攜手台塑企業推AI工安管理分享智慧防災成果| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpSGtZYkYxX2dLbzhfYWw5aFJ4WmJrcUVhRW5KelVVOWdSaVlUTjZlMUhMT2VNdFVOMWpwUjZHLVJZaFlZeHJPNjJEeHB1b2lSN3FNNDdKdmxIOU10ckFZ?oc=5",
@@ -8812,13 +8861,6 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUk8yZ2tPV1k2cVBJUG5fYlB3RDVUMG9ubnZHejFKa0dVQnE0SUQxVUFVeTZLVEpxX1B2dzlPV2FlLTNrOUhhRkt1ak04YWxaV2JsdVJaajZvUdIBX0FVX3lxTE9teUQwZHBXcWN5TGdOV0NKR2dYSXdlN2E5cnREU3RaNlREYmRHOS1DVks1X3JzUS1GUzJ4VG9rejFpVnFLRTNYM1JpUVR3VWNXUGJZRExTbDRHcFBNUFVv?oc=5",
     "time": "12/11 13:24",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "AI代理掀新戰局！Claude Duet開放使用 Meta、ChatGPT等4大平台怎麼選？",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSkY1cU5yZnZEeWJiMUVVX2o0NTlHTjNKVmJ1OEFQbUctTVB5VjNVRnp3dWFNYzl0Wm5OcUhrYkdzdWVyQ015YkJ1TmJOVXphUDRfd0txWlJ6eVhFS3c?oc=5",
-    "time": "12/11 13:24",
-    "category": "半導體/AI"
    },
    {
     "title": "接棒裴洛西威善高：AI監管優先、嚴管高階晶片出口| 國際",
@@ -9169,13 +9211,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pcVlvN2lhMXJ3aWVvNXdGUzZhZXpPa3l5bWR1d20zbnB2UkJfUzNGZWxrTklscDJZaW4yWldsMTI0OS1yTU44MU9CeFdIRFdETTd3NEhDTDBZYXZLNlpJ?oc=5",
     "time": "12/11 03:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "營收創高股外資寵愛載板三雄全進口袋名單買超南電第一名- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01ZGtLQXVoZzE2WFkzZFctQTJOdXlYbnB5RXV1Ym1keVliQ3JMLVBFSFVMQ004SURZTzN2cmk2cV9SYVgwbWdXU2pKVU1Ha3AtdTNGMVFNNjlNNkxma2I4?oc=5",
-    "time": "12/11 03:00",
-    "category": "法人/籌碼"
    },
    {
     "title": "聞積起舞 台股科技ETF吸睛- 日報",
@@ -9946,41 +9981,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xa3UtXzNrR1F2ZFEwRDVVM2lVMDhjQS13T2VGai00SG45bHRUNExDUGtsVjlqLVg2NFBnNnVxTTZ3cV9LSnBSS2V0ZWJpdmZ6QlE4aVp1TzlJMS10dTRZ?oc=5",
     "time": "12/10 11:02",
     "category": "半導體/AI"
-   },
-   {
-    "title": "美國會擬通過三法案收緊中國獲取先進AI算力管道- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBTVRucGUyNndCeWE3ZUFQRFEwb3duUXpvV3dIWnRXaWx5aFY3Y0pXWHBoRHlvRnVWQVBYQXRsRVFMSmRjV0NWMENXWHhuVURDaElPRVZQVEhtczQzenlz?oc=5",
-    "time": "12/10 10:47",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "輝達20年來首度遲交財報新增近7000字揭露新風險| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jR1hJb3VzYnI3NXRHdU5BVm9sTmtYdFBYQ19TcUlfemlDOHI1eGZBY1JicXdsTHhZdjctMnd4R1NpSnBsWlRpUHZOMzVZWkw0bGhINUJTZGpZNk1kT2dj?oc=5",
-    "time": "12/10 10:14",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "強勢挑戰輝達！博通財報財測雙喜臨門 盤後股價飆3％",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlYzlwODE2b2ZVbVREb1ZjdktSTU1zaDh1czUzY2poUmJ2bDJSNEktVkNPOUtjdU80cVVWelFwLWdrbVpiaXNoYVM4RFQ5UFFRYV92dW9TdjFmTnR0Uk93?oc=5",
-    "time": "12/10 10:04",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《半導體》聯發科AI大單吃不完！第二ASIC專案更猛 外資喊7100元",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1INkZGMXNVOHJiemd5Z09nQ3NxSUFEUFVsdHB6M3piOEczRE1XOUw4OXF2WXB1SkV0c2IwNkpxOGlHdTJ0M0tZdGp6R0ZNLTE2dWlVdl9TT0pERzc5WHdR?oc=5",
-    "time": "12/10 09:34",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkt0TDRsazVOeXNDQ0s4R0dHR2VQbklFZmJaWFl6VEk3RUNUM21GR0pHZGVZZGxMZlpNNWhEV05ER0ZhR193TUFJa0FHbG5RZVZscU13SjZtRll0MWxDU2h4cVFhVjNJaXd3amN1MVJ4a002NVZjLVdMYkkyWTRhcHFfTmJldVRIdjhLVl9Mak5zWUgzUzNwLUEyRWd0S3RBSXhyNjBRUU9oTnBoMEpOUTlMZlI?oc=5",
-    "time": "12/10 08:16",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
