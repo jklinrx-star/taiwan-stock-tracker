@@ -1615,8 +1615,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 22:00",
+  "updated": "2026-12-21 22:54",
   "items": [
+   {
+    "title": "台股重登月線 反彈能走多遠？16檔「外資雙重偏多操作股」扮多頭明燈",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9954109",
+    "time": "12/21 22:33",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "小摩微幅下修 CoWoS 未來三年整體需求預測 重申台積電3,300元目標價",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9954083",
+    "time": "12/21 22:10",
+    "category": "半導體/AI"
+   },
    {
     "title": "台股11月挫跌4092點 全體證券商獲利14億元、月減逾8成",
     "source": "中央社",
@@ -1748,6 +1762,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xZ1NUbUU2OEhIclNxZlhvY1hKWGF5R2gxVWI2ZzlCNWFDcGVUNWhpWXdHZEY0R2JBMDByZVVmRk9OdFRjdXFLYTdoWEpiVU0tQndQQ0NrZDVraTgwZUE?oc=5",
     "time": "12/21 15:52",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《基金》算力缺口持續擴大投信：AI股超跌物美價廉- 理財",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UVW1jckxHckdFR2FwdmtkMHl1dkt2Tk5GV3RmeXZBczBsV2tPWkk3ODVob1hyMUFya3B1RE56SG5SUEdWcm14MmpWTUJpWjZLaW5VcVljS3N6bmR6b0hV?oc=5",
+    "time": "12/21 15:39",
     "category": "半導體/AI"
    },
    {
@@ -2669,6 +2690,13 @@
    },
    {
     "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
+    "time": "12/19 21:17",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
     "time": "12/19 21:17",
@@ -9988,57 +10016,29 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Wdkx5d29LT05oWmlrc21idnRBMzJER0pKYm1TVTFmOC1VakNucXdreFNrU3IyRV9zcEZtRm5TTDRkdzJYeVE5M0JmSjJPRTRKMk1NbmxNTkloQlE5c1E?oc=5",
     "time": "12/11 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "三大法人賣超台股707.89億元| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJRndPQXBjS0g2WUtXbi1yZFJhTkNSY3lTdktZSExaSGtmX0xEbnFFTkQwY0o5SkNsQlk3dFUtWTYzcXZRWmpLaGpkSXVSN1BRNk9Vd2l2SXAwZ1hFQlE?oc=5",
-    "time": "12/11 16:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台股重挫2065.73點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JckpEaVNEXzBkSXcxYl9zNHdiaFduWmNsb3dhUVpTRTBvSExENmI3cEdBYVNFakxGQ0NkZ2ktTmc3Q3haQWlKVEtseDg4bEFpUTZiVDV0QnJQY19NT2c?oc=5",
-    "time": "12/11 16:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "美股費半挫4.69% 投顧：台股留意權值股賣壓與資金輪動| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tTXRMQTZaZ1Z4amVheTlsUjJCNXZ5Q0cxQWFCY3JYT1VsT2JBbVE2T2staTVnU1c5MzFhQVc0Qkh0c1Mzclp0dEFrdW9Yb0w0RTBfWmt0bTIteHRmT2c?oc=5",
-    "time": "12/11 16:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "股匯雙殺 台股崩跌逾2000點新台幣貶破33.1元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XVmh6Sk9Sazd0cUFlcUE2NEFqdDBsY0lERkg4WVRiU3duTnlYbXhndG1jMDRQZjZtaTRiZGtsNGZ6VzBnVl9ZTkhxc2E1c2tzN0hoSVhMNTMweXRSTEE?oc=5",
-    "time": "12/11 16:00",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "台股重登月線 反彈能走多遠？16檔「外資雙重偏多操作股」扮多頭明燈",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9954109",
+    "time": "12/21 22:33"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "小摩微幅下修 CoWoS 未來三年整體需求預測 重申台積電3,300元目標價",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9954083",
+    "time": "12/21 22:10"
+   },
    {
     "category": "大盤/產業",
     "title": "台股11月挫跌4092點 全體證券商獲利14億元、月減逾8成",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KMUtMNEticGZVVy02Qk05ZGU3ekdKaXFmNXpBMWQ2RmdpUEhVaXhnV1VNS09mMG5pZXI4X3lLaDJGYkFLT1NtaFdkMGJOclpDdk9obHU1bWpyT2drc2c?oc=5",
     "time": "12/21 21:46"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "台股破底翻、外資反手做多15檔衝鋒股領軍反攻- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpWk1SdHBhSDlCR3diSnJEd0dCRExKY2ctZHFpR0xEeW1NbTdrTXl3S2lLY1hKWWdjSEM1cnNLTmJ6SWpGLTVnWTZaTUZXY0d6V3A0SzNNZVlocVcxNWtZ?oc=5",
-    "time": "12/21 21:12"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elRFMTVjU1YzNURmQUVtRzZVd0NWN190NkE2M0VWZ053elFuVzFpU3NQc1U5OWFxWmM5Yl9IUEsxS1JJZHpwbFFxQ0xlaEJ4Zm5aT2JvMy1aalVxUzJF?oc=5",
-    "time": "12/21 18:03"
    },
    {
     "category": "電信/傳產",
