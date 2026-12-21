@@ -1615,8 +1615,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 17:58",
+  "updated": "2026-12-21 18:53",
   "items": [
+   {
+    "title": "台股11月大跌衝擊！券商獲利月減逾8成惟前11月仍大賺2,101億元- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LVmJMb0ZfcmhCWm1pWlJQZ1FIemU3cENTcVhtcE5EazB4UXN0LWowQUtpNktDMXdMRmJteGh0TkRtSkNuOFBiTW82b1BTakdadmpIYWZFOVc5V01ma0Iw?oc=5",
+    "time": "12/21 18:08",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elRFMTVjU1YzNURmQUVtRzZVd0NWN190NkE2M0VWZ053elFuVzFpU3NQc1U5OWFxWmM5Yl9IUEsxS1JJZHpwbFFxQ0xlaEJ4Zm5aT2JvMy1aalVxUzJF?oc=5",
+    "time": "12/21 18:03",
+    "category": "半導體/AI"
+   },
    {
     "title": "台股逐洞賽｜台股多頭氣勢持續增強留意三大重要訊號- 證券",
     "source": "工商時報",
@@ -1737,6 +1751,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "外資上週買超271億元敲進金控股| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwcUdSNDB1UVBzXzJpVkhqSEpYZVhPTEs0SkxJX0VuckdnWmRJeVVoamIzVjg0alBFZkVVTWN1bURpWU1EODdDaXgzUE1PMzBjV1BsUkEzU1dyRTZpMlE?oc=5",
+    "time": "12/21 14:55",
+    "category": "法人/籌碼"
+   },
+   {
     "title": "台股強彈1083點接近40000點大關資安生醫族群帶勁| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WekN0bncxbkYzbkhUVmxiWWRPbWI4TEN2MjZrSUtia3J5alY2R19Fdk9KM1pNODlXTWhvRnRUVzI4aENlWXhlcW5ZeE9MazhZMVZ2eE8xMW41U1liUlE?oc=5",
@@ -1807,6 +1828,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "美推最嚴晶片法案緯謙黃柏漙：算力仍拿得到、遵循輝達管理| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xd0xidnJsa3FXYnN6ODVxUW5EenkwejNfSVg2Tk9ZTi1QOTNqREVnUmlIWjhIeUVmVkw1VUtUN3VHV3plTHJiQ2NGNHBIWVR2eVJrNGFEX2h3S2VUeEE?oc=5",
+    "time": "12/21 12:57",
+    "category": "半導體/AI"
+   },
+   {
     "title": "台股大漲！個股成交前五大這檔金融股進榜 零股成交這兩檔個股進榜",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9952989",
@@ -1861,6 +1889,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mYmxCZkcySFROLUVDZmlsblFhV2FnVllTMUNmNlEySzA0OEtsTHJZWE9ZN3liZWhnZVBzY1dDN0RhcHkwdVViQlF6VkZHVXJfcUJPTFJ0ZW1xZkxaQXc?oc=5",
     "time": "12/21 12:05",
     "category": "半導體/AI"
+   },
+   {
+    "title": "中華電啟用5G SA服務涵蓋全台八都迎差異化連網| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80Nnh3RmZzUnRIMzM1QW5LeWtVelJWUzItWjBzbVUzNl9vcEp0V0kzZE93MjRSM2hSQXFiRjRRaHZEcVlYajZNN0U3M3JUSHlQTnBnai1DOU9aVVV5RlE?oc=5",
+    "time": "12/21 11:47",
+    "category": "電信/傳產"
    },
    {
     "title": "AI推論重塑晶片需求 2030年全球半導體市場規模上看2.69兆美元",
@@ -9265,7 +9300,7 @@
     "title": "傳OpenAI硬體裝置延至2027年亮相| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRVV2a0ZkeV9RN0tEMTloQ0RiSGFDcWpvaHRncm5uWmVPZjI0RG9GVlRMNkE0czZvV1RyMnUyS0NwTVJLWXdFb21YU3BHZExfVDRETko3S042ckNKV1FV?oc=5",
-    "time": "12/12 17:00",
+    "time": "12/12 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9981,50 +10016,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ENFVidHZvcDlpSEFZWTIySmtqdDkyWFIySnl5SUE0bFM2bkRSOVN5UFNTZFozZ1gwTFl4UXJvVzJoZ0J3Q3AtcW1fMGlRZXZaSndCMDFGU1Z5a0hQMGxv?oc=5",
     "time": "12/11 16:00",
     "category": "國際/總經"
-   },
-   {
-    "title": "上市櫃11月營收逼近6.9兆元！法人估2027年獲利挑戰10兆元- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SaUdHZkhteE83eGZuMnNnTVNhTnRvZDAwR2IyQlBDRWF5NDhUZ0M3SEUwRjBqWEVmT3V4MFp5RjZSOFc5SW84QWRoQ1hMbUo5RnFVRFh1Y3BLSTNHMjc0?oc=5",
-    "time": "12/11 16:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "職安署攜手台塑企業推AI工安管理分享智慧防災成果| 地方",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpSGtZYkYxX2dLbzhfYWw5aFJ4WmJrcUVhRW5KelVVOWdSaVlUTjZlMUhMT2VNdFVOMWpwUjZHLVJZaFlZeHJPNjJEeHB1b2lSN3FNNDdKdmxIOU10ckFZ?oc=5",
-    "time": "12/11 15:59",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《綠能環》中聯資南部新產線正式試車AI建廠、公共工程撐住需求- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wSXNkbVRFY1gtaVpNaEFiOFRVLU00M0FsLVJJOURCbGVMcV9uS2xTajdWOU5xa1YxNXFWeV9ZQjN0UkhmVlh6dWl6dlh6WDh4MDBDa3QwWENwbFBDVWE0?oc=5",
-    "time": "12/11 15:58",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "澳洲大學開發新字型阻AI爬蟲自動擷取文字| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yX1hXam5kTUpqS2pJdFNvNDNUaVFwSXZUVlN6QnNIaU1mdkhIZDhOWlJ0ZlQwSEh0ZXA1ZmlOeE51cjRvaFRNekxlZmN3aGlHNjQ4clZVb0ZTNmloQ0E?oc=5",
-    "time": "12/11 15:50",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "創浦東京半導體展發布兩大雷射技術 搶攻AI晶片鑽石散熱、CPO量產商機",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01TkhsTTlnY1lUUldsRmZ6aGFQYkJCdlZtWUgwSXNVekJURmcxOXltZ19TaUxQZTc5SmRMMC0xTlFNaWRFZG0tbkduckktZlE2bXlVMjNoWFJVZ9IBX0FVX3lxTE1EVXFWOWZod1NKWVJtVXJ5RnBsMl9zZG12ZFBlUUFldHE0VlQ3d09SMHkwNVJlTFRCSHZHQXpYZTIxemFPWUpXUkhSU2xYWXkxRDV6NXViSXJPOVQ4ekV3?oc=5",
-    "time": "12/11 15:43",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "大盤/產業",
-    "title": "台股逐洞賽｜台股多頭氣勢持續增強留意三大重要訊號- 證券",
+    "title": "台股11月大跌衝擊！券商獲利月減逾8成惟前11月仍大賺2,101億元- 證券",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53eWx3Y0ZsR0lEVXhHYW16aDM5RWZRUTZJZnYxeEtxNUwxd2U2a3ZRbHZ5ZmxKNmJUM1JhSTQ2cGI5N3ZKejIyWVdfY2ozZk11VjNycE02aG1yd2k5ME9v?oc=5",
-    "time": "12/21 17:27"
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LVmJMb0ZfcmhCWm1pWlJQZ1FIemU3cENTcVhtcE5EazB4UXN0LWowQUtpNktDMXdMRmJteGh0TkRtSkNuOFBiTW82b1BTakdadmpIYWZFOVc5V01ma0Iw?oc=5",
+    "time": "12/21 18:08"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "台積電毛利率挑戰56％以上！晶圓雙雄公布未來3年預測性財測- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elRFMTVjU1YzNURmQUVtRzZVd0NWN190NkE2M0VWZ053elFuVzFpU3NQc1U5OWFxWmM5Yl9IUEsxS1JJZHpwbFFxQ0xlaEJ4Zm5aT2JvMy1aalVxUzJF?oc=5",
+    "time": "12/21 18:03"
    },
    {
     "category": "法人/籌碼",
@@ -10034,11 +10041,11 @@
     "time": "12/21 16:46"
    },
    {
-    "category": "半導體/AI",
-    "title": "新應材與東麗設合資公司攻半導體用聚醯亞胺材料| 產經",
+    "category": "電信/傳產",
+    "title": "中華電啟用5G SA服務涵蓋全台八都迎差異化連網| 產經",
     "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hUUwwTDl2QW5NU1gwZHJ5ckNEaE1HVS1fdlhYTmNIYmlOMWp6ZkZ3cDcwY1NzX2tiZ0dMM0ZobEUzb29zOWZDbXdldVNaOXNkaHgwUWc0d3djNVFnSEE?oc=5",
-    "time": "12/21 15:26"
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80Nnh3RmZzUnRIMzM1QW5LeWtVelJWUzItWjBzbVUzNl9vcEp0V0kzZE93MjRSM2hSQXFiRjRRaHZEcVlYajZNN0U3M3JUSHlQTnBnai1DOU9aVVV5RlE?oc=5",
+    "time": "12/21 11:47"
    },
    {
     "category": "國際/總經",
@@ -10046,13 +10053,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9952400",
     "time": "12/21 09:14"
-   },
-   {
-    "category": "工業電腦/電子",
-    "title": "台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948911",
-    "time": "12/18 16:45"
    }
   ]
  },
