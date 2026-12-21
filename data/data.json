@@ -1615,8 +1615,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-22 00:49",
+  "updated": "2026-12-22 01:42",
   "items": [
+   {
+    "title": "大量產能滿到明年下半年 孵育半導體小金雞",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9953895",
+    "time": "12/22 01:30",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "功率半導體廠接單旺 台半、強茂等加速拓海外版圖",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953881",
+    "time": "12/22 01:28",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "東典、誠美材合攻 AI 商機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953885",
+    "time": "12/22 01:26",
+    "category": "半導體/AI"
+   },
    {
     "title": "台股重登月線 反彈能走多遠？16檔「外資雙重偏多操作股」扮多頭明燈",
     "source": "經濟日報",
@@ -9995,43 +10016,22 @@
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OSHZWcnJuRHJvXzhoMng5ZGNxSmxtVnZZMG9wTkdfQUdBaWpFb0g5RFdhcTRZRTFBbUdyeXpES3EzY1VSYnhNbV9wb2hKdWMxeXVTdVFKOA?oc=5",
     "time": "12/11 16:00",
     "category": "大盤/產業"
-   },
-   {
-    "title": "《航運股》翟健華：輝達影響只是短期波動、不改AI航空貨運成長趨勢- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfY2Q5Yi0tblpXR0I4N3k5cEU4S0FINk1jZEpWMmpqNkhNSDZWcDlyMjFNZUM1OGMtbFVPNHg5R0cySk1vVVhxeHhidUVFbTlrM21kc0s0bmNhQjdHclZv?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股本週重挫1成上市公司市值減逾13兆元| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02RjJyaFFkOUd2ZmU4X3k1YXo1RzJHYlNqRlNyM0F1WDlLN1MzNmVMdXhMYUR0c1dqMzNSb2t1cElqd3ZWbWMxV3lVTDZSUDh0ejZVLV82aE5iTzkyTlE?oc=5",
-    "time": "12/11 16:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGVMRlctOGVFQzFMYjVjWllGSEJzRmQwRmN5bGtLcXRPZ3l6WEMwck1JR3VLNTF6dkotaEo4WG5rbWFZbHJrU0JBZkwxMDVhRE5lbVhHNWxGR25EMWlCOEtMeXUwdnZmTWVkN2MxYXpPZ0NYNGh2S1F3UHBKZUtSNjdNOHpielRkU1J5ZFZteVBoY25FRWZCSzhMc0pmT042NWd2TDlBbjVTX1p3Y0FndzhGSnY?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "大量產能滿到明年下半年 孵育半導體小金雞",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9953895",
+    "time": "12/22 01:30"
+   },
    {
     "category": "法人/籌碼",
     "title": "台股重登月線 反彈能走多遠？16檔「外資雙重偏多操作股」扮多頭明燈",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9954109",
     "time": "12/21 22:33"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "小摩微幅下修 CoWoS 未來三年整體需求預測 重申台積電3,300元目標價",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9954083",
-    "time": "12/21 22:10"
    },
    {
     "category": "大盤/產業",
