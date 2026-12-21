@@ -1580,8 +1580,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 09:26",
+  "updated": "2026-12-21 10:57",
   "items": [
+   {
+    "title": "台股早盤狂飆逾千點 半導體三雄齊揚 瑞昱、達發、力旺奔漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9952564",
+    "time": "12/21 10:25",
+    "category": "半導體/AI"
+   },
    {
     "title": "轉單效應顯靈！台積電上漲35元 台股早盤直攻39K",
     "source": "工商時報",
@@ -9974,22 +9981,15 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwc3pPZTJXdVRtRVdqYW5CMWpJT1pFYzh4ZnJfVW5idUhOUkdwa2FsTURFakx5dTZPYWROUEg5Y1AxREhzNWZlRDdnYlVQZWdEM1QwQ20zcDBEZ9IBX0FVX3lxTE1nanlXS044VjhMeVotckJlZzNJMWZaaGVjbXN5bVRiWnNmSFFJWEZCal81Ymh4aUxkWk9feFgxMDR4VU41ZUM0R3FwYmhOOXVWZEpiT2EtRzNlWWZpTXM0?oc=5",
     "time": "12/11 01:12",
     "category": "半導體/AI"
-   },
-   {
-    "title": "廣達、中鋼等10檔營收連增股 法人力挺 | 市場焦點 | 證券",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERU1IdE8yM096QWhyRmNhQXRGcUtUUmpjVEJfc1U2cnhOSk1CN3VLa25wVGpPc1cxOTNSTWxGTGZsYTdlTU9kNUJEMjF5TU14SFY3QVNRZ3R4QQ?oc=5",
-    "time": "12/11 00:50",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "轉單效應顯靈！台積電上漲35元 台股早盤直攻39K",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMWpXSjUyM0hlTGRGM1VTd0dzVC1BNkhJMEFacUZLRFU3NXZwZkxWR1AzTG04aWZhLUZCaVpJWE9QbTNLLWNOa0hibVp4LXNhdkNpU2xhekIyT040ZV9z?oc=5",
-    "time": "12/21 09:16"
+    "title": "台股早盤狂飆逾千點 半導體三雄齊揚 瑞昱、達發、力旺奔漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9952564",
+    "time": "12/21 10:25"
    },
    {
     "category": "國際/總經",
