@@ -275,6 +275,62 @@ td{white-space:nowrap}.tablewrap{overflow-x:auto}
 .pack-body{display:none;padding:4px 16px 14px}
 .pack.open .pack-body{display:block}
 body.light .block h3{color:#fff}
+
+/* space-style-v10: 台股總覽空間風格（純色切角、資訊優先） */
+.aurora,#bg-particles{display:none!important}
+body{background:#060b16!important;color:#e6f0ff}
+.wrap{max-width:920px;padding:0 14px 48px}
+header{padding-top:18px}
+h1{padding:0 56px;text-align:center;color:#f2f7ff!important;-webkit-text-fill-color:#f2f7ff!important;text-shadow:none!important;letter-spacing:.18em}
+.head-icons{flex-direction:column!important;gap:6px;top:10px;right:2px}
+.icon-btn{background:#0c1a30!important;border:1px solid #1e3a5f!important;color:#7dd3fc!important;box-shadow:none!important}
+nav{background:#060b16!important;backdrop-filter:none!important;border-bottom:2px solid #14304f;margin:14px 0 18px;gap:4px;padding-bottom:8px}
+nav a{background:#0c1526;border:1px solid #1c3355;color:#9db4d4!important;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+nav a.active{background:#0891b2!important;color:#ffffff!important;border-color:#0891b2;text-shadow:none!important;font-weight:800}
+.hero{background:#0a2547!important;box-shadow:none!important;border-left:6px solid #22d3ee;color:#fff}
+.hero::after{display:none!important}
+.hero .big{text-shadow:none!important;color:#fff}
+.hero .pill{background:#123a63;border-radius:0;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
+.panel,.strat,.stat,.news-item,.tier-chip,.menu a,.tablewrap{background:#0c1526!important;border:1px solid #1c3355!important;box-shadow:none!important;backdrop-filter:none!important}
+.panel::before,.panel::after,.strat::before,.strat::after{display:none!important}
+.stat{border-top:3px solid #0891b2!important}
+.menu a{border-top:4px solid var(--c,#0891b2)!important}
+.menu a:hover,.stat:hover{transform:none;box-shadow:none!important}
+.block h3,.page-head h2{background:#0d2f4d!important;color:#e6f0ff!important}
+.dot{box-shadow:none!important;animation:none!important}
+button{background:#0c1a30!important;border:1px solid #1e3a5f!important;color:#dbeafe!important;box-shadow:none!important}
+button.active{background:#0891b2!important;color:#fff!important;border-color:#0891b2!important;box-shadow:none!important}
+input,select{background:#0a1428!important;border:1px solid #1e3a5f!important;color:#e6f0ff!important}
+th{background:#0d2138!important;color:#a5f3fc!important}
+tbody tr:hover,.stock:hover{background:#12233d!important}
+.cond div{background:#0a1428!important;border:1px solid #1c3355!important}
+.alloc,.sector-bar{background:#16283f!important}
+.alloc i{background:var(--c)!important;box-shadow:none!important}
+.sector-bar i{box-shadow:none!important}
+.badge{box-shadow:none!important}
+.pack{border:1px solid #1c3355;background:#0a1428;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.pack-head{background:transparent!important;border:none!important}
+.sheet{background:#0a1428!important}
+.eyebrow{color:#38bdf8}.eyebrow::before{box-shadow:none;background:#22d3ee}
+::-webkit-scrollbar-thumb{background:#1e3a5f!important}
+body.light{background:#eef2f7!important;color:#16233c}
+body.light h1{color:#0b2a4a!important;-webkit-text-fill-color:#0b2a4a!important}
+body.light nav{background:#eef2f7!important;border-bottom-color:#cbd5e1}
+body.light nav a{background:#fff;border-color:#cbd5e1;color:#475569!important}
+body.light nav a.active{background:#0891b2!important;color:#fff!important}
+body.light .panel,body.light .strat,body.light .stat,body.light .news-item,body.light .tier-chip,body.light .menu a,body.light .tablewrap{background:#ffffff!important;border-color:#d7e0ec!important}
+body.light .hero{background:#0b2a4a!important}
+body.light .block h3,body.light .page-head h2{background:#0b2a4a!important;color:#fff!important}
+body.light button{background:#fff!important;color:#16233c!important;border-color:#cbd5e1!important}
+body.light button.active{background:#0891b2!important;color:#fff!important}
+body.light input,body.light select{background:#fff!important;color:#16233c!important;border-color:#cbd5e1!important}
+body.light th{background:#e8eef6!important;color:#0b2a4a!important}
+body.light tbody tr:hover,body.light .stock:hover{background:#eef4ff!important}
+body.light .cond div{background:#f8fafc!important;border-color:#d7e0ec!important}
+body.light .alloc,body.light .sector-bar{background:#e2e8f0!important}
+body.light .pack{background:#f8fafc;border-color:#d7e0ec}
+body.light .sheet{background:#ffffff!important}
+body.light .icon-btn{background:#fff!important;color:#0369a1!important;border-color:#cbd5e1!important}
 </style>
 </head>
 <body>
@@ -586,7 +642,7 @@ function renderHome(){
   document.getElementById("home-temp").innerHTML=`
     <div class="panel">
       <div style="display:flex;justify-content:space-between;font-size:15px"><span>市場溫度</span><b>${temp} · ${tempLabel}</b></div>
-      <div style="height:14px;border-radius:999px;background:linear-gradient(90deg,#059669,#fbbf24,#e11d48);margin:10px 0;position:relative">
+      <div style="height:14px;border-radius:999px;background:#d97706;margin:10px 0;position:relative">
         <div style="position:absolute;left:calc(${temp}% - 9px);top:-3px;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid #1a2233"></div>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;font-size:14px;margin-top:14px">
