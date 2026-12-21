@@ -15,7 +15,7 @@ def tier_codes():
         return [(t["code"], t["name"], f"tse_{t['code']}.tw") for t in d.get("tiers", [])]
     except Exception:
         return []
-LEVELS = {"t00": 37000, "2330": 2000}
+LEVELS = {"t00": 39105, "2330": 2125}
 THRESH = {}
 
 def fetch():
