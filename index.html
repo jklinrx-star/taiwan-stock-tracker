@@ -492,6 +492,7 @@ function refreshLiveSurfaces(){
     if(n) n.textContent=fmt(idx.price,2);
     if(k) k.textContent=`加權指數 · 即時 ${idx.time.slice(0,5)}（外資/投信為昨日收盤）`;
     if(pill) pill.textContent=`${idx.pct>0?"▲":"▼"} ${Math.abs(idx.pct).toFixed(2)}%`;}
+  if(DATA&&DATA.sim&&document.getElementById("sim-body")) renderSim();
 }
 let DATA=null, month="all", sortK="date", sortAsc=false, tierType="all", chartMade=false;
 function route(){
@@ -863,25 +864,30 @@ darkBtn.onclick=()=>{const on=document.body.classList.toggle("light");
 function renderSim(){
   const s=DATA.sim||{principal:50000,start_date:"2026-12-21",cash:50000,holdings:[],trades:[],nav:[]};
   const nav=s.nav||[], last=nav[nav.length-1];
-  const total=last?last.total:s.principal, cash=last?last.cash:s.cash;
-  const mkt=last?last.market_value:0, pnl=total-s.principal, ret=pnl/s.principal*100;
+  const holdings=s.holdings||[];
+  const priceOf=x=>(LIVE[x.code]&&LIVE[x.code].price)||x.price||x.avg_cost;
+  const liveTime=holdings.map(x=>LIVE[x.code]&&LIVE[x.code].time).filter(Boolean).sort().pop();
+  const cash=holdings.length?s.cash:(last?last.cash:s.cash);
+  const mkt=holdings.length?holdings.reduce((a,x)=>a+x.shares*priceOf(x),0):(last?last.market_value:0);
+  const total=cash+mkt, pnl=total-s.principal, ret=pnl/s.principal*100;
   const idxRet=last&&last.index_close&&s.index_start?((last.index_close/s.index_start-1)*100):null;
   const money=n=>(n<0?"-":"")+fmt(Math.abs(Math.round(n)));
   const signed=n=>(n>0?"+":"")+money(n);
-  const cards=[["總資產",money(total)+" 元",last?("淨值日 "+last.date):"待建倉"],
+  const cards=[["總資產",money(total)+" 元",holdings.length?(liveTime?("即時估算 "+liveTime.slice(0,5)):"建倉成本估算"):(last?("淨值日 "+last.date):"待建倉")],
     ["累計損益",signed(pnl)+" 元",signed(ret)+"%"],
     ["現金",money(cash)+" 元",fmt(cash/total*100,1)+"%"],
     ["持股市值",money(mkt)+" 元",(s.holdings||[]).length+" 檔"],
     ["加權同期",idxRet==null?"—":signed(idxRet)+"%",idxRet==null?"建倉後計算":"自起始日"],
     ["起始日",s.start_date,"平衡型組合包"]];
   let h='<div class="stats">'+cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("")+'</div>';
-  if(!nav.length) h+='<div class="panel"><b>待建倉</b>：2026-12-21（週一）08:00 平衡型組合包公布後，依比例以開盤價附近假設成交。不回測 12/17、12/18，避免事後挑選。</div>';
+  if(!holdings.length&&!(s.trades||[]).length) h+='<div class="panel"><b>待建倉</b>：2026-12-21（週一）08:00 平衡型組合包公布後，依比例以開盤價附近假設成交。不回測 12/17、12/18，避免事後挑選。</div>';
+  if((s.skipped||[]).length) h+='<div class="panel"><b>今日未買</b>：'+s.skipped.map(x=>`${x.name}（${x.code}）${x.reason}`).join("；")+'</div>';
   h+='<div class="block"><h3>淨值曲線</h3><div class="panel"><canvas id="sim-chart" width="720" height="360" style="width:100%;height:220px"></canvas></div></div>';
   h+='<div class="block"><h3>持股</h3>';
   if((s.holdings||[]).length){
     h+='<div class="tablewrap"><table><thead><tr><th>標的</th><th>股數</th><th>成本均價</th><th>現價</th><th>市值</th><th>未實現損益</th></tr></thead><tbody>'+
-    s.holdings.map(x=>{const mv=x.shares*(x.price||x.avg_cost),u=mv-x.shares*x.avg_cost;
-      return `<tr><td>${x.code} ${x.name}</td><td>${fmt(x.shares)}</td><td>${fmt(x.avg_cost,2)}</td><td>${fmt(x.price||x.avg_cost,2)}</td><td>${money(mv)}</td><td class="${cls(u)}">${signed(u)}</td></tr>`}).join("")+'</tbody></table></div>';
+    s.holdings.map(x=>{const px=priceOf(x),mv=x.shares*px,u=mv-x.shares*x.avg_cost;
+      return `<tr><td>${x.code} ${x.name}</td><td>${fmt(x.shares)}</td><td>${fmt(x.avg_cost,2)}</td><td>${fmt(px,2)}</td><td>${money(mv)}</td><td class="${cls(u)}">${signed(u)}</td></tr>`}).join("")+'</tbody></table></div>';
   } else h+='<div class="panel">尚無持股，現金 50,000 元。</div>';
   h+='</div><div class="block"><h3>交易紀錄</h3>';
   if((s.trades||[]).length){
@@ -933,7 +939,8 @@ async function fetchIntraday(){
   if(Date.now()-_intraCache.t<20000&&_intraCache.d) return _intraCache.d;
   const d=await (await fetch("data/intraday.json?t="+Date.now(),{cache:"no-store"})).json();
   try{
-    const want=[...new Set(["IX0001",...((DATA&&DATA.tiers)||[]).filter(t=>t.tier!=="移除").map(t=>t.code),
+    const want=[...new Set(["IX0001",...(((DATA&&DATA.sim)||{}).holdings||[]).map(x=>x.code),
+      ...((DATA&&DATA.tiers)||[]).filter(t=>t.tier!=="移除").map(t=>t.code),
       ...getWatch().map(x=>x.code)])].slice(0,25);
     const live=await (await fetch("https://twstocks.jklinrx.workers.dev/?codes="+[...new Set(want)].join(","),{cache:"no-store"})).json();
     const names={IX0001:"t00"};
