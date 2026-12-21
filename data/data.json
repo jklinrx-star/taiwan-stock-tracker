@@ -1615,7 +1615,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 23:50",
+  "updated": "2026-12-22 00:49",
   "items": [
    {
     "title": "台股重登月線 反彈能走多遠？16檔「外資雙重偏多操作股」扮多頭明燈",
@@ -9164,6 +9164,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "「Taiwan」登世界衛生組織文件年輕病友協會倡議獲採納| 生活",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PUDkyTkNtSHlJakJSRXBrZTI4dGFsNEpWVHI5QmZEQlEwd1JQZGtPOXRERmJMN29UdDJNcGxoMFZLVllTZHEyZDlaM3VZejh5OVhUNDJwaWsxbVZZOWxZ?oc=5",
+    "time": "12/13 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "CCL廠11月營收兩樣情AI新平台接棒法人押寶「這」家是2027年大贏家- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tRDZFTDUwYkttVHM1S0NVYmJHWnhJUmVkVlBLalBYaWw4OUtLZFJvSk1LcHFJaEF6enVaZlBuaF8wM2FfbEtkT0JYbkh6MThIQXQxMlc3cjBfNTJkbzJB?oc=5",
@@ -9836,13 +9843,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "外資提款501億元 賣超前8名皆為ETF",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yNHNiM3NENVBkenk4RzVFRFMwYXhvM2IxeEdVUEdKWjdJSFg3aW14cDcyZmVaRnFkdkZvLWo0bjNRT183Tksya1lMV1ZOMHJZMWpNOW9GampwX0QxUnc?oc=5",
-    "time": "12/11 20:38",
-    "category": "法人/籌碼"
-   },
-   {
     "title": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5",
@@ -9855,13 +9855,6 @@
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xbXU4S1VVZ1ZIWjRScTlVVFpEWUhIUnVZVUIyYTgwa0dBMWlHWEdHN1R3bHNydjVpVkhrdUtKaW5nVlB5NEU2TE5hTGRSdnd0ZTR3dy02SQ?oc=5",
     "time": "12/11 19:46",
     "category": "大盤/產業"
-   },
-   {
-    "title": "金管會：台股跌5.31%居亞洲主要股市之間 續關心國際情勢 | 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUDJMV0xEQ256ajd1LUwxVXFMLWhDWS1ZcUw2QnlmSy1GSzBvNi1sbEY2eVpxMnF0UWN1YUFmRUhKTEFWRWtYTUJWTHdwclNna3Fnb0lObWRJaVhBT3c?oc=5",
-    "time": "12/11 18:43",
-    "category": "金融/政策"
    },
    {
     "title": "聯準會升息後股匯雙殺 新台幣重貶1角、貶破33.1元",
@@ -9955,6 +9948,20 @@
     "category": "半導體/AI"
    },
    {
+    "title": "外資提款501億元 賣超前8名皆為ETF",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yNHNiM3NENVBkenk4RzVFRFMwYXhvM2IxeEdVUEdKWjdJSFg3aW14cDcyZmVaRnFkdkZvLWo0bjNRT183Tksya1lMV1ZOMHJZMWpNOW9GampwX0QxUnc?oc=5",
+    "time": "12/11 16:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "金管會：台股跌5.31%居亞洲主要股市之間 續關心國際情勢 | 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUDJMV0xEQ256ajd1LUwxVXFMLWhDWS1ZcUw2QnlmSy1GSzBvNi1sbEY2eVpxMnF0UWN1YUFmRUhKTEFWRWtYTUJWTHdwclNna3Fnb0lObWRJaVhBT3c?oc=5",
+    "time": "12/11 16:00",
+    "category": "金融/政策"
+   },
+   {
     "title": "上櫃公司11月營收年增42% 半導體成長86%",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWcUlBQk8yNEdMWEp3N0JFZXczN0RRUEVLUERJSS1OMEVHNFB1eWk0Q0FoQW10VnV3U1YzUWp0RjM3THpVWDhFbEJ1d0pTemVadFVXLWJkTURISjNXQUE?oc=5",
@@ -10007,13 +10014,6 @@
     "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGVMRlctOGVFQzFMYjVjWllGSEJzRmQwRmN5bGtLcXRPZ3l6WEMwck1JR3VLNTF6dkotaEo4WG5rbWFZbHJrU0JBZkwxMDVhRE5lbVhHNWxGR25EMWlCOEtMeXUwdnZmTWVkN2MxYXpPZ0NYNGh2S1F3UHBKZUtSNjdNOHpielRkU1J5ZFZteVBoY25FRWZCSzhMc0pmT042NWd2TDlBbjVTX1p3Y0FndzhGSnY?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "受惠AI需求 上市公司11月總營收6.35兆年增51%",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqYnQ4Z3pmcDE0TEZ3bDYxcWp6dUZQMno1bnphdXhYc3lYYWJiOHc4TmxFTE9ieUQxZ3NXVm5YLXY5ZFQ2eWJSQTRqc1d4eUhackx2TDJOYm9vZjkzYVE?oc=5",
     "time": "12/11 16:00",
     "category": "半導體/AI"
    }
