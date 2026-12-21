@@ -1615,8 +1615,50 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 18:53",
+  "updated": "2026-12-21 19:47",
   "items": [
+   {
+    "title": "聯嘉短線反彈逾13% 外資連買4天、鎖定明年新動能",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9953847",
+    "time": "12/21 19:23",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／萬海受惠旺季題材 股價收紅、三大法人齊買",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953807",
+    "time": "12/21 19:11",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／中磊跳高漲停鎖死 外資連日大買看見了什麼？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953820",
+    "time": "12/21 19:10",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／凱基金股利政策受關注 外資連兩日買超",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953835",
+    "time": "12/21 19:09",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台股11月挫跌4092點　全體證券商獲利14億元、月減逾8成",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953814",
+    "time": "12/21 18:54",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股11月挫跌4092點 全體證券商獲利14億元、月減逾8成",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KMUtMNEticGZVVy02Qk05ZGU3ekdKaXFmNXpBMWQ2RmdpUEhVaXhnV1VNS09mMG5pZXI4X3lLaDJGYkFLT1NtaFdkMGJOclpDdk9obHU1bWpyT2drc2c?oc=5",
+    "time": "12/21 18:42",
+    "category": "大盤/產業"
+   },
    {
     "title": "台股11月大跌衝擊！券商獲利月減逾8成惟前11月仍大賺2,101億元- 證券",
     "source": "工商時報",
@@ -1672,6 +1714,20 @@
     "link": "https://money.udn.com/money/story/123397/9953441",
     "time": "12/21 16:06",
     "category": "大盤/產業"
+   },
+   {
+    "title": "鴻海成立52年首進軍CES 秀AI、機器人、數位健康與電動車| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43RGtlb01qNlg1Y05HelRLV2trS0h6MjVoNjc0dTlFMTNOdVBoYmVMcVdVMzUxYlZpNGxrd2ZCdVc2bEgxRkNEY003T2l5U3hmTjRxbjh3amp2ZE1IQ1E?oc=5",
+    "time": "12/21 15:58",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "微軟執行長示警AI助長網攻籲開發低成本資安防護工具| 科技",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xZ1NUbUU2OEhIclNxZlhvY1hKWGF5R2gxVWI2ZzlCNWFDcGVUNWhpWXdHZEY0R2JBMDByZVVmRk9OdFRjdXFLYTdoWEpiVU0tQndQQ0NrZDVraTgwZUE?oc=5",
+    "time": "12/21 15:52",
+    "category": "半導體/AI"
    },
    {
     "title": "台股一連兩周星期五休市 本周及下周台股都只交易4天",
@@ -1779,13 +1835,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "台股漲1083.31點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9953149",
-    "time": "12/21 14:01",
-    "category": "大盤/產業"
-   },
-   {
     "title": "台股狂飆逾千點！收復月線、強勢站回39K 資安、機器人概念股掀漲停潮- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VZ3o5ZnJEM1QzOXh1WVBvTWI5dXNrYUZNVFBnWlMzR0FyM1d6WjdXZGw4QlZrcm8xQllZVmZZQ0ZEODAtdEJNS0VnU0ZUVjFCTTVaWmZBaXRmbmhsV2NV?oc=5",
@@ -1811,6 +1860,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9953133",
     "time": "12/21 13:54",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股漲1083.31點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01ZFl4X1NrWlpGbVRiSExFdm0zRDNKSmQ4czlpd1dPSlVpSHk2ek9oeVVwVVN3azFyeEZ5MUhPS0hENlVkT1RoaEdMdExJaURNamJ1V04ybVAyVUo3akE?oc=5",
+    "time": "12/21 13:51",
     "category": "大盤/產業"
    },
    {
@@ -1847,6 +1903,13 @@
     "link": "https://money.udn.com/money/story/11074/9952988",
     "time": "12/21 12:47",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "黃仁勳批Anthropic限制AI研究馬斯克留言力挺| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nTDh6X0M3Zm1GOXpWdUQ5SXZrOWJRcTM3eGUtdk91WUM5THdINWhHeDlBVTZydEpvOWR4WlF4d2lxdTJZR0Ntblc1SHpXSU9fa3Y1UlhBdGNramFsT2JZ?oc=5",
+    "time": "12/21 12:40",
+    "category": "半導體/AI"
    },
    {
     "title": "緯謙算力平台搶攻金融醫療攜手數發部打造主權AI生態系| 產經",
@@ -9024,6 +9087,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "外國人也瘋全民買股運動在台日韓港人看台股魅力| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtckdsWnY2X3p1V1dRU09pR3JWY2ZQVVlLSHlacVlaeERYRUhPMVMza00tYWJHS1hOSUZFNHQzN1k5SUVpdDlEUV9kZXpCd3lzdVhRTWdDRUV6MEZFbWc?oc=5",
+    "time": "12/13 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "CCL廠11月營收兩樣情AI新平台接棒法人押寶「這」家是2027年大贏家- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tRDZFTDUwYkttVHM1S0NVYmJHWnhJUmVkVlBLalBYaWw4OUtLZFJvSk1LcHFJaEF6enVaZlBuaF8wM2FfbEtkT0JYbkh6MThIQXQxMlc3cjBfNTJkbzJB?oc=5",
@@ -9133,13 +9203,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnU1ZjTWhwNlJmWm5PZEVZdjdDWnl0Q2dfTk5rRHg1TUFsNlYzNHdpNXhsMXNXWHhJZTA1TUJ0UHY4UmQtREFaenBGZHVxTnFVS01fMDVvUzJvaDN1M3c?oc=5",
     "time": "12/13 09:27",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "外國人也瘋全民買股運動在台日韓港人看台股魅力| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtckdsWnY2X3p1V1dRU09pR3JWY2ZQVVlLSHlacVlaeERYRUhPMVMza00tYWJHS1hOSUZFNHQzN1k5SUVpdDlEUV9kZXpCd3lzdVhRTWdDRUV6MEZFbWc?oc=5",
-    "time": "12/13 09:25",
     "category": "大盤/產業"
    },
    {
@@ -9953,78 +10016,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MOWZpZ1pVeDdXM0FZZzRiMG9HMjlVMU1XdG1HS1B1Vm9ST1VPUmxsX1hOT3BlMllZOFg5dnhZc2ZRXzNFYzM3bzBualQ0emh4WUlTeHRCRlNfRGtIaG53?oc=5",
     "time": "12/11 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "Anthropic示警自動化研發風險 批科技巨頭不懂AI本質",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wNzBYY3docDQ4R1RDM0NyZjVyQzdIZjZSakVVR2NxYkZHU0ZZdzctUFRlcFQ2Q2ppcVdVeVlmdFhqNGJsYzhCU0o0TTNGMEFRQThmSEl3TW9GTFloRlE?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台指期跳水跌落37,000整數大關- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CZ1UxTVhqQjMxemgxd3ZwY1MzODVLOC1xdFpjUnY5dzhFc190OS1namlUQkIxZHppbEsxSnFGRjFkb0Y1SmxzWTdNbklNY3hZSjRNUHE0bUxXZXd0NDVv?oc=5",
-    "time": "12/11 16:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "AI股全面潰敗！台積電等權值股綠油油 台股開盤狂瀉逾1,700點 失守38K",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lVU16dlFzN1Etb1RyMk9XZW9MWGxUTi1vRzBHRWEySTNIR0s0bEIzYVp1WXhDd0VZYzFGUEhrVHJzQXJ6dzJqdjIzbWd4U2JjeXQxcGU5V3FtMEZoekNV?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股早盤重挫逾1800點險守37000點關卡 台積電跌85元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsdlBfT3E4TVZidFhDWTMwMlppNzNHMjFQRF9IbE5CeEUwdTJneW43V2FfM2Y5a0t3a0FHV1BSS3JPREhnLVpqS3dPUlNIMTNRMFBZR1VqeGh0dm1kY0E?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《半導體》營收創高空歡喜 聯發科失守3500元",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMVRFRWVhMVg1Z3M3NzdubGpBbVpzdGNDdlI5ZW4zTGVOckZtOVBOTVZ1aWVEVDExTjV5WHFHX1MzZlZZYjFTY095TVJIeVlJU19DSTN6ekhzVWtHd2R3?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《日股早盤》AI/半導體慘 日經摔1925點；MLCC挫",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mam5VYmdIblYzTkx3Y3hUMFAyZEp6eTh1UzYzU1ZwTFlOaHhmaFg3MVBWcl9MME1SU3pnNXJRRUY1UzRRTnl2cFNuQkZwbGNOQW8zeHNuUXllRndOb0xj?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "中國企業尋求在美國租用輝達晶片算力繞開出口管制| 兩岸",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ndXhRdDdyb0FBTWxlQmkyNFg0TXpVYUlMV3dWel9kR1hGYXFCYldaSGFrRk5MN2IzLW84QlpNeHpDQXFrNkw4T0t1bVRRYlZLbl9QVVdKT01DRDVTMFE?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《盤後解析》AI股全面潰敗專家：下周還有魔王關、35K挫咧等- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56a0lnalVVai1OZ25NZEFaTmJ3YlVicXNEcEZVdWgtMGJHOTV1MUFBQUpsbGVVSllON0lkU3BJaTIwYTZxSFhFYjBBcVRvRFNoS0VMX05Wd2E5UHloTEY0?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美股重挫台指期夜盤摔逾千點法人揭台股觀察重點- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ENFVidHZvcDlpSEFZWTIySmtqdDkyWFIySnl5SUE0bFM2bkRSOVN5UFNTZFozZ1gwTFl4UXJvVzJoZ0J3Q3AtcW1fMGlRZXZaSndCMDFGU1Z5a0hQMGxv?oc=5",
-    "time": "12/11 16:00",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
    {
+    "category": "法人/籌碼",
+    "title": "聯嘉短線反彈逾13% 外資連買4天、鎖定明年新動能",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9953847",
+    "time": "12/21 19:23"
+   },
+   {
     "category": "大盤/產業",
-    "title": "台股11月大跌衝擊！券商獲利月減逾8成惟前11月仍大賺2,101億元- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LVmJMb0ZfcmhCWm1pWlJQZ1FIemU3cENTcVhtcE5EazB4UXN0LWowQUtpNktDMXdMRmJteGh0TkRtSkNuOFBiTW82b1BTakdadmpIYWZFOVc5V01ma0Iw?oc=5",
-    "time": "12/21 18:08"
+    "title": "台股11月挫跌4092點　全體證券商獲利14億元、月減逾8成",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953814",
+    "time": "12/21 18:54"
    },
    {
     "category": "半導體/AI",
@@ -10032,13 +10039,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5elRFMTVjU1YzNURmQUVtRzZVd0NWN190NkE2M0VWZ053elFuVzFpU3NQc1U5OWFxWmM5Yl9IUEsxS1JJZHpwbFFxQ0xlaEJ4Zm5aT2JvMy1aalVxUzJF?oc=5",
     "time": "12/21 18:03"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "外資買超台股472億元連2買　加碼金融股",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9953579",
-    "time": "12/21 16:46"
    },
    {
     "category": "電信/傳產",
