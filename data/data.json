@@ -1615,8 +1615,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-21 19:47",
+  "updated": "2026-12-21 20:58",
   "items": [
+   {
+    "title": "小摩點名16檔跌深股全數反彈 這3檔漲逾20%、投信連4買",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9953964",
+    "time": "12/21 20:38",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "12／21台股雷達｜啟碁、環球晶、群創擁題材強勢原因曝- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PRnhtYjh5eG5PcEFXRzVuekNkVVhKeU90MXA2ZXBOai1kdUhUb0ttS1VQVEd3YS16WEI2ODYtMkVpOTJrNlJaVWZGa3p2ZUY1OFMtR2ZYbEpjbmdNMFlR?oc=5",
+    "time": "12/21 19:46",
+    "category": "大盤/產業"
+   },
    {
     "title": "聯嘉短線反彈逾13% 外資連買4天、鎖定明年新動能",
     "source": "經濟日報",
@@ -1951,6 +1965,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mYmxCZkcySFROLUVDZmlsblFhV2FnVllTMUNmNlEySzA0OEtsTHJZWE9ZN3liZWhnZVBzY1dDN0RhcHkwdVViQlF6VkZHVXJfcUJPTFJ0ZW1xZkxaQXc?oc=5",
     "time": "12/21 12:05",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "鐵道局人力缺額達14% 局長：從AI技術應用等3方面留才| 生活",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NdkVjTFQwUGp2LVk0NjJkaXVWUE1yeC14X2lCcXFvZmV1dEtla3Fqd2tGV0IxRl8xMnZ5RExURWlNalVtaTdnWjlIZmdpR2tGaTFWT0hCdnBKQkVkckJj?oc=5",
+    "time": "12/21 11:56",
     "category": "半導體/AI"
    },
    {
@@ -9003,25 +9024,11 @@
     "category": "半導體/AI"
    },
    {
-    "title": "AI疑慮衝擊 金融三業10月持有股票市價大減5200億",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04QTFfYVRJRWwxV1VZZ1FGN0pFVm1yMi0xdWc2MWx5aXBBWHdNV0VSM2VzdHM4clpMTnNnbEk4em1IcnNQQkVEN3VOR1I0dU5IX3NOaXRoRUJCQXppNmc?oc=5",
-    "time": "12/13 20:23",
-    "category": "半導體/AI"
-   },
-   {
     "title": "2 cold fronts to bring chillier weather, rain to Taiwan next week - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zRDg1LVdiVEU5OE4wcEtaRFR0LTVacUItMnAxeURzVEk3RngzWGFqd1V3RUlXQmxFb01Pd1VLSUE3Z0pvcHhSUG0xS0VQTXNMeDlsa09B?oc=5",
     "time": "12/13 19:30",
     "category": "大盤/產業"
-   },
-   {
-    "title": "台積電進駐熊本台灣居民增逾11倍帶動房價漲| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UMUotdFh5VDNhd053TDR6OF9XV0RnOGtYZzEweE9QZTV1OWI4NnhwUGV5Z3ZHdDUzTzZrQjI3ckhjU3JDMWpFSnAtTmZacmdKam91RXNVZnJiZHRlTGRZ?oc=5",
-    "time": "12/13 18:24",
-    "category": "半導體/AI"
    },
    {
     "title": "台積電帶來人潮熊本機場對外鐵道估2034年度營運| 國際",
@@ -9056,6 +9063,20 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MdUo0bmxJbHNGR1dzV3VEVHljSkFLTGNDRVJLc1VuZUQtY1ZQd2ZpdVc0M2JoM0hrMmJTVkNtYnpxTl9BcHBjY3QtNWFNY3hTQV9VcndQRnBLOE05amhZ?oc=5",
     "time": "12/13 16:18",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI疑慮衝擊 金融三業10月持有股票市價大減5200億",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04QTFfYVRJRWwxV1VZZ1FGN0pFVm1yMi0xdWc2MWx5aXBBWHdNV0VSM2VzdHM4clpMTnNnbEk4em1IcnNQQkVEN3VOR1I0dU5IX3NOaXRoRUJCQXppNmc?oc=5",
+    "time": "12/13 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台積電進駐熊本台灣居民增逾11倍帶動房價漲| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UMUotdFh5VDNhd053TDR6OF9XV0RnOGtYZzEweE9QZTV1OWI4NnhwUGV5Z3ZHdDUzTzZrQjI3ckhjU3JDMWpFSnAtTmZacmdKam91RXNVZnJiZHRlTGRZ?oc=5",
+    "time": "12/13 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9995,43 +10016,22 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSkY1cU5yZnZEeWJiMUVVX2o0NTlHTjNKVmJ1OEFQbUctTVB5VjNVRnp3dWFNYzl0Wm5OcUhrYkdzdWVyQ015YkJ1TmJOVXphUDRfd0txWlJ6eVhFS3c?oc=5",
     "time": "12/11 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "營收創高股外資寵愛載板三雄全進口袋名單買超南電第一名- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01ZGtLQXVoZzE2WFkzZFctQTJOdXlYbnB5RXV1Ym1keVliQ3JMLVBFSFVMQ004SURZTzN2cmk2cV9SYVgwbWdXU2pKVU1Ha3AtdTNGMVFNNjlNNkxma2I4?oc=5",
-    "time": "12/11 16:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "AI股殺聲隆隆金融股成避風港？不敗教主點名「這檔」又便宜了明年3波利多接力- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xLVB5eWMzUEpOSmdSa2M3SXI5dG05UEN5aFF5U19XV0M1S3NfakZUQk5tYkc2RzhZdFQ0OU8wYXVKdDlIZ3V3Mm5qRWJZSEZFUUNjWTlsUXRkeEdMRHRj?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "接棒裴洛西威善高：AI監管優先、嚴管高階晶片出口| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MOWZpZ1pVeDdXM0FZZzRiMG9HMjlVMU1XdG1HS1B1Vm9ST1VPUmxsX1hOT3BlMllZOFg5dnhZc2ZRXzNFYzM3bzBualQ0emh4WUlTeHRCRlNfRGtIaG53?oc=5",
-    "time": "12/11 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "法人/籌碼",
-    "title": "聯嘉短線反彈逾13% 外資連買4天、鎖定明年新動能",
+    "title": "小摩點名16檔跌深股全數反彈 這3檔漲逾20%、投信連4買",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9953847",
-    "time": "12/21 19:23"
+    "link": "https://money.udn.com/money/story/5607/9953964",
+    "time": "12/21 20:38"
    },
    {
     "category": "大盤/產業",
-    "title": "台股11月挫跌4092點　全體證券商獲利14億元、月減逾8成",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9953814",
-    "time": "12/21 18:54"
+    "title": "12／21台股雷達｜啟碁、環球晶、群創擁題材強勢原因曝- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PRnhtYjh5eG5PcEFXRzVuekNkVVhKeU90MXA2ZXBOai1kdUhUb0ttS1VQVEd3YS16WEI2ODYtMkVpOTJrNlJaVWZGa3p2ZUY1OFMtR2ZYbEpjbmdNMFlR?oc=5",
+    "time": "12/21 19:46"
    },
    {
     "category": "半導體/AI",
