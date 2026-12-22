@@ -1615,8 +1615,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-22 10:00",
+  "updated": "2026-12-22 10:53",
   "items": [
+   {
+    "title": "台股月線能否撐得住？法人：本周能否守穩39000點是關鍵",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9954748",
+    "time": "12/22 10:17",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+    "time": "12/22 09:59",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "換股結盟搶攻AI商機！東典光電、誠美材強強聯手飆高音這檔跳空鎖漲停- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUmJuOTBXN1p0Nk5jMmZRanZqeEV4WmdYenl3LWhqRXhPdktEbFdTUy1YSExYVW9iSW5sXzNCSEVsMzJ6bzZpbU9NM3lwMG9WeHNCX1dIZ0RJT2VWc1l3?oc=5",
+    "time": "12/22 09:59",
+    "category": "半導體/AI"
+   },
    {
     "title": "台股走疲一度失守39K 櫃買翻紅帶頭止穩資安、低軌衛星等族群領漲- 證券",
     "source": "工商時報",
@@ -1639,11 +1660,11 @@
     "category": "半導體/AI"
    },
    {
-    "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+    "title": "《美股掃瞄》美國加強AI晶片出口管制費半逆勢收黑- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YS2ZzMGJybE5KbkVoQjdiV1h3Q1g3N1E1SzlieXFSb29Ja0Z4REplajJ2bHVsaTFUeExnRUwxd1dOZHFIU25oYXdFYzA0Ukg3bHh1Rm5pRWhiQlczT2tF?oc=5",
     "time": "12/22 09:10",
-    "category": "半導體/AI"
+    "category": "國際/總經"
    },
    {
     "title": "台股開盤跌296.55點",
@@ -4051,6 +4072,13 @@
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
     "time": "12/18 07:39",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+    "time": "12/18 07:38",
     "category": "大盤/產業"
    },
    {
@@ -9988,37 +10016,23 @@
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93VGFvcmtoUlFGZlpjZW9BSGFCU1A2cmJlSGJhT1g5aHQ5NFQ1X0ZEY2t4OVB4aWo3SHpRa3prNW5HeHVXY3RoTHJJc0VPS2FlcDFrVFVuRGpyb3PSAWBBVV95cUxQampjd2xkT2ZRNjJSWG14eVRMb2ZVdklIbURISmpPSDVxQXJXakpKMW5fbEY4amZOQWhIZXNiZ2lKdWxhb1loUjNhdDNubkRrcDZLY2pmQmJjZ2F5NGhnMGM?oc=5",
     "time": "12/12 19:03",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "Taiwan urges faster progress on economic pact with Japan - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQUhPMGN3RlRLd0tWc09uVHhaLVNuaHREM19oVUlrbXdkczMxeFl5MkEyWkpvY1hvd0V2a2ZqbGZxajZsUVBIc25IcFlmOVl0WFhUM0VmYw?oc=5",
-    "time": "12/12 18:21",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
-    "time": "12/12 18:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "China Airlines plans to discontinue inflight duty-free sales - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XOHZpNHU3ZWFYVDh3QW5QR3RNTWF4UGlaS0ItRmJIbDY1NktSaGd1RnBxekRDUkVfTGJEN0pWa09jY0dUVGVhMkVzVnZhd2l5NVpqYVBQcw?oc=5",
-    "time": "12/12 17:42",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "傳OpenAI硬體裝置延至2027年亮相| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tRVV2a0ZkeV9RN0tEMTloQ0RiSGFDcWpvaHRncm5uWmVPZjI0RG9GVlRMNkE0czZvV1RyMnUyS0NwTVJLWXdFb21YU3BHZExfVDRETko3S042ckNKV1FV?oc=5",
-    "time": "12/12 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "台股月線能否撐得住？法人：本周能否守穩39000點是關鍵",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9954748",
+    "time": "12/22 10:17"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+    "time": "12/22 09:59"
+   },
    {
     "category": "大盤/產業",
     "title": "台股走疲一度失守39K 櫃買翻紅帶頭止穩資安、低軌衛星等族群領漲- 證券",
@@ -10027,25 +10041,11 @@
     "time": "12/22 09:32"
    },
    {
-    "category": "半導體/AI",
-    "title": "台股早盤跌逾500點 台積電跌35元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xN0NfVHVRMEl2RFBOd1ZIQ01RUHJtUkZqcVBKaUhTLVRFMFlVT2JEampUZE5DS1cySDFMN1VFSDhYQzdQUEs4OFh5NlZGbV9DQ0s1TjI3c0U3ZmRneXc?oc=5",
-    "time": "12/22 09:13"
-   },
-   {
     "category": "國際/總經",
-    "title": "美股｜半導體族群多空分歧 博通、萊迪思突圍 ASIC、邊緣AI有亮點 台廠誰能沾到光？",
+    "title": "《美股掃瞄》美國加強AI晶片出口管制費半逆勢收黑- 證券",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9POWt6SGczSm1RRThXT3Q3dWpKMFlYOXNYdV9pMUNaRzRBbnEwZVlrRWdjMUlLSW9jaHRydkFQX0hPREtsTGIzazVKVzN2OEx4bEs4V2NJYTlHT0wyeDlF?oc=5",
-    "time": "12/22 08:51"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "台股拚戰 亞系外資沒放假 專家：後市留意期貨淨空單水位及匯率走勢",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9954211",
-    "time": "12/22 04:04"
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YS2ZzMGJybE5KbkVoQjdiV1h3Q1g3N1E1SzlieXFSb29Ja0Z4REplajJ2bHVsaTFUeExnRUwxd1dOZHFIU25oYXdFYzA0Ukg3bHh1Rm5pRWhiQlczT2tF?oc=5",
+    "time": "12/22 09:10"
    },
    {
     "category": "電信/傳產",
