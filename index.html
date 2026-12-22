@@ -1058,26 +1058,26 @@ function renderDays(){
     <td class="ev">${d.event}</td><td class="hid">${d.hidden}</td></tr>`).join("");
 }
 const STRATEGIES=[
- {name:"核心進攻 · 半導體與 AI 供應鏈",color:"#2563eb",alloc:45,
-  stance:"12/21量縮大漲站回月線、外資連二買472億元，核心由40%升至45%；台積電收2,195元、聯發科新增第二梯隊，漲多不追高。",
-  entry:"守穩月線約39,105點、外資續買，才再加大；台積電守穩2,125元為錨，40,000點前留意回吐。",
+ {name:"核心進攻 · 半導體與 AI 供應鏈",color:"#2563eb",alloc:40,
+  stance:"12/22權值重挫失守月線、外資轉賣158億元，核心由45%降至40%；廣達逆勢收紅升第二梯隊首選，聯發科降第三梯隊。",
+  entry:"收復月線約39,032點＋外資現貨連買與期貨空單收斂同步，才再加大；台積電站回2,150元為錨。",
   invalid:"月營收年增跌破 30%，或法說下修展望。",
   codes:["2330","2317","3661","2454","2382","2308"]},
  {name:"防守收息 · 電信與金融",color:"#059669",alloc:15,
-  stance:"12/21防守股平盤相對落後、資金轉向核心，防守由20%降至15%，只留穩定器中華電與獲利居冠的富邦金。",
+  stance:"12/22富邦金跌1.16%防守相對穩，防守維持15%，只留穩定器中華電與獲利居冠的富邦金。",
   entry:"回檔到月線附近、殖利率回到合理區間。",
   invalid:"升息後金融評價壓力擴大、壽險淨值再受壓。",
   codes:["2412","2881"]},
- {name:"波段操作 · 工業電腦、機器人與營建",color:"#d97706",alloc:15,
-  stance:"12/21研華、上銀再漲停，長榮航隨航運族群轉強，波段維持15%；連日漲停只等回檔分批，不追高。",
+ {name:"波段操作 · 工業電腦、機器人、網通資安與營建",color:"#d97706",alloc:20,
+  stance:"12/22上銀逆勢+7.45%升短線第一梯隊、瑞昱連2漲停、網通資安領漲，波段由15%升至20%；漲停與連日大漲只等回檔分批，不追高。",
   entry:"量增價揚才跟，量縮就退；漲停隔日承接確認才加碼。",
   invalid:"機器人族群量縮回吐、營建銷售未驗證、法人轉賣。",
-  codes:["2395","2049","2464","2548","2618"]},
+  codes:["2049","2395","2379","2548","2618","5388"]},
  {name:"觀望等待 · 生技、PCB與記憶體",color:"#7a8699",alloc:5,
-  stance:"12/21南亞科止跌反彈未站回300元、欣興止跌觀察，中華資安漲停只觀察，配置維持5%。",
+  stance:"12/22南亞科跌破300元收288.5元、藥華藥逆勢新增只觀察，中華資安創新高只觀察，配置維持5%。",
   entry:"跌深族群量縮止跌且法人轉買、基本面獲利轉正確認。",
   invalid:"估值未修正前不因跌深搶進。",
-  codes:["3037","2408","7765"]},
+  codes:["6446","2408","7765"]},
 ];
 function renderTiers(){
   const byCode={}; DATA.tiers.forEach(t=>byCode[t.code]=t);
@@ -1108,7 +1108,7 @@ function renderTiers(){
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
         <span data-live="${t.code}">${liveCell(t.code,t.close_latest,t.pct)}</span>
         <span class="rs">${kronosTag(t.code)}${t.status}｜${t.reason}</span></div>`).join("")}</div>`:"";})()
-    +`<div class="hint">現金保留 20%，已站回月線約39,105點且外資連二買；40,000點套牢區與12/23美國PCE前不急全壓。</div>`;
+    +`<div class="hint">現金保留 20%，12/22失守月線約39,032點、外資轉賣；12/23美國PCE與假期前不急全壓，等收復月線確認。</div>`;
   requestAnimationFrame(()=>requestAnimationFrame(()=>
     document.querySelectorAll(".alloc i").forEach(i=>i.style.width=i.dataset.w+"%")));
 }
