@@ -1666,8 +1666,36 @@
   }
  ],
  "news": {
-  "updated": "2026-12-22 23:48",
+  "updated": "2026-12-23 00:50",
   "items": [
+   {
+    "title": "廣宇攜日商川崎重工合資在台設公司 衝 AI 機器人商機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9956217",
+    "time": "12/23 00:37",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "鴻海、廣宇母子分進合擊 積極搶攻 AI 機器人",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9956219",
+    "time": "12/23 00:36",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "CMoney AI 工具 協助查驗數據",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9956235",
+    "time": "12/23 00:33",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "中華電壯大資安戰隊 樂觀明年換機潮及強化安全需求",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9956222",
+    "time": "12/23 00:03",
+    "category": "電信/傳產"
+   },
    {
     "title": "PODCAST: US chip bill angers allies - Reuters",
     "source": "Reuters",
@@ -1963,13 +1991,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "台股跌853.2點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9955451",
-    "time": "12/22 14:00",
-    "category": "大盤/產業"
-   },
-   {
     "title": "台股收跌853點失守月線網通、軍工股走強| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQNml4NzA3ZXc1NDIwbmlOdVNvOGhkNG11M043c1djdlp6cG53NFVCRDhvVEhTS1lYUEF6bVN3emowdlp3N1FVcDBrVGFPbG4tckNfemNZYmVHeHhtWmc?oc=5",
@@ -1989,6 +2010,13 @@
     "link": "https://money.udn.com/money/story/5607/9955424",
     "time": "12/22 13:52",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股跌853.2點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Fc0FUdDVzMDhCNl9uT3NWb0E0bW03SGpHcDVHVXoyMUZCSjAxN1czaE4zbWpZWGxDY2ZzUWx1QzRBbGRtTXcxNTNEaHRKVGFrYnBCU1ExYnhTdVFsWGc?oc=5",
+    "time": "12/22 13:51",
+    "category": "大盤/產業"
    },
    {
     "title": "台股跌853點收38667點　台積電跌50元",
@@ -9600,6 +9628,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "台股漲213.78點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SMjRud0FMSkZTcDhSX0F1eDhOM01NMWFoUDB0cnpaTXFSOHVnZEFHa25PYzN3UGhoNUpGN0w3RUp6dnoxRmlHbDZPdzJabE9xdWNLaFlaM0NpVXBLTUE?oc=5",
+    "time": "12/14 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "《傳產》升息壓力下近6成民眾購屋意願降溫- 產業",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80dE5PNTlfWHF5WkhPYlJ0Z29TckxnZHRJV3FFbFg0eWdmSzQ3SGhPV0p5eEdGSzA5Z3pWY3J0SG9WTEpHYmprcXBRaDVscWozSFoxMXB6QTZfV1l3aUkw?oc=5",
@@ -9780,13 +9815,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12Y2FpQ0VhVjFkYnpQN1piV0dEM1llNnR2Q0RNWHl1R09WR2pISVZBREJXZ0IzNTlfRU9EbUdjSEVOZ1JNUVJJVFUxTl9ObkRhRTdseVZfVVpRRml6UzY0?oc=5",
     "time": "12/14 14:02",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股漲213.78點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SMjRud0FMSkZTcDhSX0F1eDhOM01NMWFoUDB0cnpaTXFSOHVnZEFHa25PYzN3UGhoNUpGN0w3RUp6dnoxRmlHbDZPdzJabE9xdWNLaFlaM0NpVXBLTUE?oc=5",
-    "time": "12/14 13:51",
-    "category": "大盤/產業"
    },
    {
     "title": "台股反攻收斂 收漲逾200點站回37000點",
@@ -10039,37 +10067,23 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95R0djREtzVVI1eEM4VWpJelBCUEdjUFJjRENsM3R1QXJMQ0Z6MVRRYmpvWGZKNmZZbjVJdGlueFpmNVkyM19rUkxuRWJLV2o0aGc2eThPZWY1NDRkR1E?oc=5",
     "time": "12/14 11:20",
     "category": "大盤/產業"
-   },
-   {
-    "title": "美媒：陳吉寧落馬與上海AI發展路線悖離中央有關| 兩岸",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sM2FxLXNqS0hZa2V0eFNHdVVTRFpnVy1idk5rUHdRcTRuQVJENmMzSW5UMlFCVmt3QzhPejNjUGFwWXRDYVpoakx3ZW05ZVpEWF9FVzV5UGdCU0F3cnc?oc=5",
-    "time": "12/14 11:17",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股ETF除息壓軸秀！00918、00919、00981A殖利率、最後買進日、入帳日行事曆全攻略- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42anZXRlpTMW5naGlXWmhiUVc1LTlsR0VoaUF2Ti1ZaTBYSXdHSDFHV01Gdno4ZU4zdmZuVFlEbXZmUDZZYnU5VHBPRW9PREVoSmlWYXB3LUVPTmFwRno0?oc=5",
-    "time": "12/14 11:14",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Anthropic執行長再籲加強AI監管業界憂獨大- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDeFhLNHkwZmZoa2J0SHJmZHVDVEVCQ2xBQVB3TmRJa1FnMXdUbjhpcExIUnVJRWZQRmJBYXBMQ3V6Wm05UEtTY1dvdTJ5Rm1ENmJ6enN0cTg4SW1hQW5N?oc=5",
-    "time": "12/14 10:53",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI支出飆、網路泡沫重演？美銀存疑：差異在獲利- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VanMyOHEzVG1uU0JtQlpHU0lYSnZmSFZycDdNeEZoQ0pxQzBaeVp6RmdmcWZDSlFmN1luZC1CVnpFVFoyRU53elFFZ2hKTG5HbVZRT0d3UGZ4SUoteG9N?oc=5",
-    "time": "12/14 10:48",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "廣宇攜日商川崎重工合資在台設公司 衝 AI 機器人商機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9956217",
+    "time": "12/23 00:37"
+   },
+   {
+    "category": "電信/傳產",
+    "title": "中華電壯大資安戰隊 樂觀明年換機潮及強化安全需求",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9956222",
+    "time": "12/23 00:03"
+   },
    {
     "category": "大盤/產業",
     "title": "PODCAST: US chip bill angers allies - Reuters",
@@ -10085,25 +10099,11 @@
     "time": "12/22 21:25"
    },
    {
-    "category": "半導體/AI",
-    "title": "達發連兩日漲停創新高 法人看好 AI 資料中心商機年複合成長率達52%",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9956353",
-    "time": "12/22 21:12"
-   },
-   {
     "category": "國際/總經",
     "title": "聯準會明年若再升兩碼將不利於經濟 林建甫：台股留意三大AI關聯隱憂",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9955679",
     "time": "12/22 15:25"
-   },
-   {
-    "category": "工業電腦/電子",
-    "title": "終止連4紅！台股重挫853點失守39K 資安、網通股逆勢亮燈- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YNXRQSG1CVDhhLTBHZ0RYNXRSZzVoLWJuam84TTFVSEh4UEdtelFIbndsNWhwQUdJZGJQamhnQXQ2VGloWl91MWJJV3I4RlQzaWpQMmY4WHhXRHBQVE5N?oc=5",
-    "time": "12/22 14:06"
    }
   ]
  },
