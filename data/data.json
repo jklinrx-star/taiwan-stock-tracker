@@ -1666,8 +1666,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-23 06:40",
+  "updated": "2026-12-23 07:37",
   "items": [
+   {
+    "title": "美股｜晶片管制法重擊 三大指數連4紅止步 費半崩4.6％ 台積電ADR跌逾3％",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xcFlUNFZjcUJxTHJpbkdGN2FscDVQdzlTeldPX25fT0ZaVEIwTXpXbjJaQ3dnV0NVa01WZVp2dENWUDNDcGx3SWUzSXdIX181N0I3X2RlRWdzRjg5R29r?oc=5",
+    "time": "12/23 06:40",
+    "category": "國際/總經"
+   },
    {
     "title": "台中半導體投資熱度不減台積電、美光擴廠背後的川普變數- 產業",
     "source": "工商時報",
@@ -10060,16 +10067,16 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44THRJQ0ZSSTZnRmtrLVZCc1JLQVpHZE5JWVhQa2Q4UEIxakY4Mm5KM2UwU3lacVVETVVFOTRaSWVpc3dQVHJ5TFlIdG53ZEVPQ2hTQVlscUtMcWRCY0Rv?oc=5",
     "time": "12/14 12:02",
     "category": "半導體/AI"
-   },
-   {
-    "title": "AI模型難以預測Anthropic執行長坦言連專家也未必懂| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BcHpPbGRLVGdpaGV1TV9SZWJEYWFCR0VHRWJ6Y0NhVkNiOHp4OXRPR0hJZm96aGg1S0JKNTk2T0FCUU94SE5DWE9oRjA1MWJWX3hJTHpQZlBZY1NwMVZR?oc=5",
-    "time": "12/14 12:01",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "國際/總經",
+    "title": "美股｜晶片管制法重擊 三大指數連4紅止步 費半崩4.6％ 台積電ADR跌逾3％",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xcFlUNFZjcUJxTHJpbkdGN2FscDVQdzlTeldPX25fT0ZaVEIwTXpXbjJaQ3dnV0NVa01WZVp2dENWUDNDcGx3SWUzSXdIX181N0I3X2RlRWdzRjg5R29r?oc=5",
+    "time": "12/23 06:40"
+   },
    {
     "category": "半導體/AI",
     "title": "台中半導體投資熱度不減台積電、美光擴廠背後的川普變數- 產業",
@@ -10097,13 +10104,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9956222",
     "time": "12/23 00:03"
-   },
-   {
-    "category": "國際/總經",
-    "title": "聯準會明年若再升兩碼將不利於經濟 林建甫：台股留意三大AI關聯隱憂",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9955679",
-    "time": "12/22 15:25"
    }
   ]
  },
