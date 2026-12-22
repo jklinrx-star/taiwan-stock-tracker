@@ -279,7 +279,7 @@ td{white-space:nowrap}.tablewrap{overflow-x:auto}
 .pack.open .pack-body{display:block}
 body.light .block h3{color:#fff}
 
-/* kronos-v13: Kronos 第二意見標籤與彈窗預測路徑（data.json kronos 欄位，缺欄位不顯示） */
+/* kronos-v13 us-v14: Kronos 第二意見標籤與彈窗預測路徑（data.json kronos 欄位，缺欄位不顯示） */
 /* space-style-v10: 台股總覽空間風格（純色切角、資訊優先） */
 .aurora,#bg-particles{display:none!important}
 body{background:#060b16!important;color:#e6f0ff}
@@ -360,6 +360,7 @@ body.light .icon-btn{background:#fff!important;color:#0369a1!important;border-co
 <a href="#watch" data-p="watch">自選股</a>
 <a href="#report" data-p="report">每日報告</a>
 <a href="#sim" data-p="sim">模擬操作</a>
+<a href="#us" data-p="us">美股</a>
 </nav>
 <section class="page" id="page-home">
 <div class="hero" id="hero"></div>
@@ -476,8 +477,14 @@ body.light .icon-btn{background:#fff!important;color:#0369a1!important;border-co
 <div class="hint">假設按 Muse 每日盤前「平衡型（預設推薦）」組合包操作的小額個人帳戶模擬。研究資訊，不是投資建議。</div>
 <div id="sim-body">讀取中…</div>
 </section>
+<section class="page" id="page-us">
+<div class="page-head" style="--c:#2563eb"><h2>美股</h2></div>
+<div class="hint" id="us-updated">讀取中…</div>
+<div class="block"><h3>美股指數</h3><div class="us-grid" id="us-indices"></div></div>
+<div id="us-body"></div>
+</section>
 <div class="modal" id="stock-modal"><div class="sheet" id="stock-sheet"></div></div>
-<footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
+<footer>資料來源：臺灣證券交易所（FMTQIK、BFI82U、加權指數歷史資料、MIS 公開報價）、中央社/經濟日報/工商時報當日報導；美股為 Yahoo Finance 每日盤後資料。隱藏訊號為依量價與法人數據的推測，非事實。這是研究資訊，不是投資建議，買賣前請自行評估風險。</footer>
 </div>
 <script>
 const fmt=(n,d=0)=>n==null?"—":Number(n).toLocaleString("zh-TW",{minimumFractionDigits:d,maximumFractionDigits:d});
@@ -511,7 +518,7 @@ function refreshLiveSurfaces(){
 let DATA=null, month="all", sortK="date", sortAsc=false, tierType="all", chartMade=false;
 function route(){
   const p=(location.hash||"#home").slice(1);
-  const page=["home","intraday","chart","days","tiers","news","watch","report","sim"].includes(p)?p:"home";
+  const page=["home","intraday","chart","days","tiers","news","watch","report","sim","us"].includes(p)?p:"home";
   document.querySelectorAll(".page").forEach(s=>s.classList.toggle("show",s.id==="page-"+page));
   document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("active",a.dataset.p===page));
   if(page==="chart"&&DATA&&!chartMade) makeChart();
@@ -530,7 +537,7 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderHome(); renderSim(); renderPreopen(); renderExtras(); renderReports(); renderWatch(); renderDays(); renderTiers(); renderNews(); loadIntra(); route(); setupReveal();
+  renderHome(); renderSim(); renderPreopen(); renderExtras(); renderReports(); renderWatch(); renderDays(); renderTiers(); renderNews(); renderUS(); loadIntra(); route(); setupReveal();
 }
 let chartObj=null, chartKind="price";
 function makeChart(){
@@ -1196,6 +1203,65 @@ if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 let deferredPrompt=null;
 window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;
   const b=document.getElementById("install");b.style.display="";b.onclick=async()=>{b.style.display="none";deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;};});
+
+function usRow(s){
+  const ext=s.ext_price?` <span class="hint">${s.ext_label} ${fmt(s.ext_price,2)} (${s.ext_pct>0?"+":""}${s.ext_pct.toFixed(2)}%)</span>`:"";
+  return `<div class="stock" onclick="openUS('${s.symbol}')" style="cursor:pointer">
+    <div><b>${s.name}（${s.symbol}）</b> <span class="ktag">${s.type}</span><span class="ktag">${s.tier}</span>
+    <div class="hint">${s.sector} · 買點：${s.entry}</div></div>
+    <div style="text-align:right"><b>${fmt(s.close,2)}</b> <span class="${cls(s.pct)}">${s.pct>0?"+":""}${s.pct.toFixed(2)}%</span>${ext}
+    <div class="hint">當週 <span class="${cls(s.pct_week||0)}">${s.pct_week==null?"—":(s.pct_week>0?"+":"")+s.pct_week.toFixed(2)+"%"}</span>
+    · 近20日 <span class="${cls(s.pct_20d||0)}">${s.pct_20d==null?"—":(s.pct_20d>0?"+":"")+s.pct_20d.toFixed(2)+"%"}</span></div></div></div>`;
+}
+function renderUS(){
+  const u=DATA&&DATA.us, el=document.getElementById("us-body"); if(!el) return;
+  if(!u){document.getElementById("us-updated").textContent="美股資料尚未同步，明日清晨更新。";el.innerHTML="";return;}
+  document.getElementById("us-updated").textContent=`資料日 ${u.as_of}（美東收盤）· 台北 ${u.updated_tpe} 更新 · ${u.note}`;
+  document.getElementById("us-indices").innerHTML=(u.indices||[]).map(i=>
+    `<div class="stat"><div class="k">${i.name}</div><div class="v" style="font-size:20px">${fmt(i.close,2)}</div>
+     <div class="${cls(i.pct)}">${i.pct>0?"+":""}${i.pct.toFixed(2)}%</div>
+     <div class="hint">當週 ${i.pct_week==null?"—":(i.pct_week>0?"+":"")+i.pct_week.toFixed(2)+"%"} · 近20日 ${i.pct_20d==null?"—":(i.pct_20d>0?"+":"")+i.pct_20d.toFixed(2)+"%"}</div></div>`).join("");
+  const groups=[["中長線基本面型","#059669"],["短線強勢型","#e11d48"]];
+  el.innerHTML=groups.map(([t,c])=>{
+    const rows=(u.stocks||[]).filter(s=>s.type===t);
+    return `<div class="block"><h3><span class="dot" style="background:${c}"></span>${t}</h3>
+      <div class="panel">${rows.map(usRow).join("")||"尚無"}</div></div>`;}).join("")
+    +`<p class="hint">點個股看基本面與日線圖。研究資訊，不是投資建議，買賣前請自行評估風險；美股另有匯率與複委託手續費。</p>`;
+}
+function openUS(sym){
+  const u=DATA&&DATA.us; if(!u) return;
+  const s=(u.stocks||[]).find(x=>x.symbol===sym); if(!s) return;
+  document.getElementById("stock-sheet").innerHTML=`
+    <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
+      <div><div class="eyebrow">美股 · ${s.type} · ${s.tier}</div>
+      <h2 style="margin:0;font-size:28px">${s.name}（${s.symbol}）</h2>
+      <div class="hint">${s.sector} · 資料日 ${s.date}</div></div>
+      <button onclick="document.getElementById('stock-modal').classList.remove('show')">關閉</button>
+    </div>
+    <div class="stats" style="margin-top:16px">
+      <div class="stat"><div class="k">收盤（美元）</div><div class="v">${fmt(s.close,2)}</div>
+      <div class="hint">${s.ext_price?s.ext_label+" "+fmt(s.ext_price,2)+"（延遲）":"盤後價未提供"}</div></div>
+      <div class="stat"><div class="k">單日漲跌</div><div class="v ${cls(s.pct)}">${s.pct>0?"+":""}${s.pct.toFixed(2)}%</div></div>
+      <div class="stat"><div class="k">當週漲跌</div><div class="v ${cls(s.pct_week||0)}">${s.pct_week==null?"—":(s.pct_week>0?"+":"")+s.pct_week.toFixed(2)+"%"}</div></div>
+      <div class="stat"><div class="k">近 20 日</div><div class="v ${cls(s.pct_20d||0)}">${s.pct_20d==null?"—":(s.pct_20d>0?"+":"")+s.pct_20d.toFixed(2)+"%"}</div></div>
+    </div>
+    <div class="block"><h3>每日收盤走勢（近3個月，左右拉看歷史）</h3>
+      <div class="panel" style="padding:8px 4px"><canvas id="intra-chart" height="360" style="width:100%;touch-action:pan-y"></canvas>
+      <div class="hint" id="intra-note"></div></div></div>
+    <div class="block"><h3>基本面摘要</h3><div class="panel">
+      <p style="line-height:1.85;font-size:15.5px;margin:0">${s.reason}</p>
+      <p style="line-height:1.85;margin:10px 0 0"><b>買點區間</b>：${s.entry}<br><b>風險</b>：${s.risk}</p>
+      <p class="hint" style="margin:8px 0 0">研究資訊，不是投資建議。美股交易時間台北 22:30–05:00（夏令 21:30–04:00），另有匯率與手續費。</p>
+    </div></div>`;
+  document.getElementById("stock-modal").classList.add("show");
+  _dailyPts=s.series||[];_dailyView=[Math.max(0,_dailyPts.length-40),_dailyPts.length];drawDailyView();
+  const cv=document.getElementById("intra-chart");let dragX=null;
+  cv.onpointerdown=e=>{dragX=e.clientX;cv.setPointerCapture(e.pointerId);};
+  cv.onpointermove=e=>{if(dragX===null)return;const dx=e.clientX-dragX;
+    if(Math.abs(dx)>24){const shift=dx>0?-3:3;let[a,b]=_dailyView;const len=b-a;
+      a=Math.max(0,Math.min(_dailyPts.length-len,a+shift));_dailyView=[a,a+len];dragX=e.clientX;drawDailyView();}};
+  cv.onpointerup=()=>dragX=null;
+}
 </script>
 </body>
 </html>
