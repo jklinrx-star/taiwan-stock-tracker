@@ -1666,14 +1666,28 @@
   }
  ],
  "news": {
-  "updated": "2026-12-22 20:56",
+  "updated": "2026-12-22 22:01",
   "items": [
+   {
+    "title": "法人籌碼轉向！聯發科、美時等16檔由賣轉買 近周回補逾千張",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9956366",
+    "time": "12/22 21:25",
+    "category": "法人/籌碼"
+   },
    {
     "title": "PODCAST: US chip bill angers allies - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5",
-    "time": "12/22 20:15",
+    "time": "12/22 21:22",
     "category": "大盤/產業"
+   },
+   {
+    "title": "達發連兩日漲停創新高 法人看好 AI 資料中心商機年複合成長率達52%",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9956353",
+    "time": "12/22 21:12",
+    "category": "半導體/AI"
    },
    {
     "title": "今日最夯股／宇隆開低走高攻漲停 外資卻連3賣是為何？",
@@ -2005,13 +2019,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
-    "time": "12/22 13:27",
-    "category": "半導體/AI"
-   },
-   {
     "title": "台積電領跌壓盤、大盤開低拉高再壓低 一度大跌971點 失守月線",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9955336",
@@ -2254,6 +2261,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qci1YcGpWSWJzLTVNR2ZSX3hUcmhST1g1S0VnZlBUeldXSTlZdG56OUJ6OEg2ZGFSM2R6ZjlXXzBYVkhpUkdVYWdDNDBzaEtLYUd1M19lbVRMdHJCN1E?oc=5",
     "time": "12/22 06:24",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI Chip Curbs Passed by Congress in Wake of Nvidia Scandal - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
+    "time": "12/22 05:34",
     "category": "半導體/AI"
    },
    {
@@ -10053,43 +10067,29 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwWk5FS29nOU5DVm1SbUh2RUdfRnd3SlZyMURqTmtVMWhYT2FwRGd4dENYTkUtRGt2VG1SMlo4dzUxX0pjNjFuUVNrTGtIQTg1RXVaQTZ3aVpwRS1Cd09R?oc=5",
     "time": "12/14 10:15",
     "category": "半導體/AI"
-   },
-   {
-    "title": "AI股賣壓加重美股基金單週慘失血209億美元- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZ1pIOXRiRjVLcjdfbS1NSUpiRURFZldxTUJremdxUkNmOTJBYktiMDZhb0FQV3RCblJVOXI1VXJKTmthSUZoWG01aGtuZGlEZXJZd1lrbEJ1WVBEN1BR?oc=5",
-    "time": "12/14 10:15",
-    "category": "國際/總經"
-   },
-   {
-    "title": "日本大型製造業信心創1991年新高AI需求撐腰| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzaVB6a21uZW1ISjVVZTZUSzVoQzZFM19MVjYwWEcyZGI4NkUxX29NVk5EMmpVU1h4eXlmLWwtcXBaQWk2bFR1YUxKcEFDRzRRQllLSVJZdlY3b0JaWjRz?oc=5",
-    "time": "12/14 10:04",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "法人籌碼轉向！聯發科、美時等16檔由賣轉買 近周回補逾千張",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9956366",
+    "time": "12/22 21:25"
+   },
    {
     "category": "大盤/產業",
     "title": "PODCAST: US chip bill angers allies - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5",
-    "time": "12/22 20:15"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "今日最夯股／宇隆開低走高攻漲停 外資卻連3賣是為何？",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9956233",
-    "time": "12/22 20:12"
+    "time": "12/22 21:22"
    },
    {
     "category": "半導體/AI",
-    "title": "今日最夯股／PQC 與 AI 資安題材持續延燒 智易跳空爆量衝漲停",
+    "title": "達發連兩日漲停創新高 法人看好 AI 資料中心商機年複合成長率達52%",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9956113",
-    "time": "12/22 18:41"
+    "link": "https://money.udn.com/money/story/5710/9956353",
+    "time": "12/22 21:12"
    },
    {
     "category": "國際/總經",
