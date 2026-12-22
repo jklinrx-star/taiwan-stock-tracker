@@ -1666,8 +1666,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-23 02:51",
+  "updated": "2026-12-23 03:51",
   "items": [
+   {
+    "title": "年底作帳行情燒台股封關前衝4萬點- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KdVE2WXp1Z0I1MUNMdUh0dk0yaVhnY0tWN3dPT2ZyeGlKUU9LRlVVRlpHZzZmek93VDRoWWZhVU1TRm1fLTRRMGVJTi1Lbm5MT016R1B3S3VqbFN0eW13?oc=5",
+    "time": "12/23 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "法人：台股後市回歸企業獲利- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JWlJ2dFBndlpiNVQ1ZUc1ZVdqVmtjM0VjSUhoZFhTeFRmNU9Gck15dU52c00zbTUwcnh0UER6bG4wVndWMGJJNmtMbldaMXNMMDhqcXF0bkhYREkxMHZJ?oc=5",
+    "time": "12/23 03:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "封關倒數六個交易日 台股短線颳起三道逆風 操盤先看四數據",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9956586",
+    "time": "12/23 02:52",
+    "category": "大盤/產業"
+   },
    {
     "title": "廣宇攜日商川崎重工合資在台設公司 衝 AI 機器人商機",
     "source": "經濟日報",
@@ -10046,30 +10067,23 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyelBNdWFwOEdMZExQUXdzSFF0UUpQTHN6UW5VT01oamNWOElEYjM0cWtNU042QVEwa25hUFJhcTdkYlhVQjBPN0hQSTZuTGJ6SnVLYnlFbnRRVjZhSE9F?oc=5",
     "time": "12/14 11:39",
     "category": "半導體/AI"
-   },
-   {
-    "title": "《文創股》雲力橘子攜手寓意科技、英特爾啟動地端AI共創計畫- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54QWNYR1F6RVRRN2dvd2haQkVqcG5XNEN3UWZLTWhvbVdhRUtRRGdCRWNiSzAtdm5naUg2Q3hUNUlHRE9reFZKcmxoZEdUWHRINnhpU1g4ajVkR1V3ODY0?oc=5",
-    "time": "12/14 11:39",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《國際產業》微軟總裁籲美國國會加快AI監管重建民眾信心- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xR2dRQ3NHb3hUM0dfSDFTaURkVHEtaWpaMEFWeWlibVI5NFY0cDN3R1pQa0RNcWJkNGhmbVBMM3pPZi1LaGJvYWluV0M3Y1NuWTJlQWppYkhCZWxfYmh3?oc=5",
-    "time": "12/14 11:37",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "日經狂飆逾1,200點 AI股拋售潮能結束？輝達本周迎關鍵聽證會黃仁勳去留恐生變- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jb0VYNEFDRlhUZllyNU14bUZxcWVjUk5keXVZUW9KSmN0a0pfRWVsY1ViOV9DNnh5VVlrQVFMMk1hM2NicEM5THB4QlVEb3lZWlNTbEVxcXlocGlWZ2JV?oc=5",
-    "time": "12/14 11:34",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "年底作帳行情燒台股封關前衝4萬點- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KdVE2WXp1Z0I1MUNMdUh0dk0yaVhnY0tWN3dPT2ZyeGlKUU9LRlVVRlpHZzZmek93VDRoWWZhVU1TRm1fLTRRMGVJTi1Lbm5MT016R1B3S3VqbFN0eW13?oc=5",
+    "time": "12/23 03:00"
+   },
+   {
+    "category": "法人/籌碼",
+    "title": "法人：台股後市回歸企業獲利- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JWlJ2dFBndlpiNVQ1ZUc1ZVdqVmtjM0VjSUhoZFhTeFRmNU9Gck15dU52c00zbTUwcnh0UER6bG4wVndWMGJJNmtMbldaMXNMMDhqcXF0bkhYREkxMHZJ?oc=5",
+    "time": "12/23 03:00"
+   },
    {
     "category": "半導體/AI",
     "title": "廣宇攜日商川崎重工合資在台設公司 衝 AI 機器人商機",
@@ -10083,20 +10097,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9956222",
     "time": "12/23 00:03"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "PODCAST: US chip bill angers allies - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5",
-    "time": "12/22 21:28"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "法人籌碼轉向！聯發科、美時等16檔由賣轉買 近周回補逾千張",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9956366",
-    "time": "12/22 21:25"
    },
    {
     "category": "國際/總經",
