@@ -10343,25 +10343,29 @@
  ],
  "preopen": {
   "date": "2026-12-22",
-  "updated": "2026-12-22 08:00",
-  "stage": "盤前組合包（08:00 版）",
-  "index_note": "12/21 加權收 39,520.69（+2.82%）站回月線約 39,105，外資買超 472.15 億連二買，但台指期淨空單增至 107,488 口；夜盤衝 40,074 後回落收 39,880，4 萬賣壓未退。美股連四紅但費半 -0.67%、美光 -0.79%，台積電 ADR +0.84%。今日 16:00 台灣外銷訂單、研華 15:10 法說、23:00 美國消費者信心；明日美國 PCE 與 GDP。",
-  "cash": 20,
-  "cash_prev": 25,
-  "summary": "平衡型（預設）現金 20%：台積電 20%、鴻海 15%、台達電 5%、廣達 15%、聯發科 5%、富邦金 5%、長榮航 5%、中華電 10%。進攻型現金 10%、防守型現金 35%。漲停股不追，等 08:45 試撮分級。",
-  "opening": "指數開在 39,900 以上或逼近 4 萬，第一筆只下各包一半，站穩 40,000 且量能配合再補；個股跳空逾 3% 不追（台積電 >2,260、鴻海 >235、台達電 >1,143、廣達 >294、聯發科 >3,945、長榮航 >49.1），研華跳空逾 2%（>870）不追、等回落 820–840 守穩且量縮才評估。失效：指數跌破 39,300 先停加碼，跌破月線約 39,105 或台積電翻黑跌破 2,150，整包暫停。08:45 試撮後調整。",
+  "updated": "2026-12-22 08:45",
+  "stage": "盤前組合包（08:45 試撮後調整）",
+  "index_note": "試撮（08:47 快照）全面偏弱、僅廣達與中華電相對強：聯發科跌停 3,450（963 張）、研華漲停 938，台積電試撮 2,135（-2.73%）跌破 2,150 失效線，開盤恐測 39,300 與月線約 39,105（推測，昨收 39,520.69）。三包現金同步提高，不接跌停、不追漲停。",
+  "cash": 25,
+  "cash_prev": 20,
+  "summary": "平衡型（預設）現金 25%：台積電 15%、鴻海 15%、台達電 5%、廣達 20%、富邦金 10%、中華電 10%。進攻型現金 20%、防守型現金 40%。聯發科跌停、研華漲停取消。",
+  "opening": "開盤第一筆：廣達 ≤292、中華電 ≤174、富邦金 ≤129.5 各先半倉（廣達開盤逾 294 不追）；台積電、鴻海、台達電等 09:15 後止跌（台積電守 2,135 並站回 2,150、鴻海守 224.5、台達電守 1,090）才下半倉，跌破試撮價逾 1% 取消當日加碼；聯發科跌停不接，研華漲停不追、等回落 820–840 守穩才評估。失效：指數跌破月線約 39,105，整包暫停補倉、現金不動。",
   "items": [
    {
     "code": "2330",
     "name": "台積電",
     "type": "中長線基本面型",
     "tier": "第一梯隊",
-    "weight": 20,
+    "weight": 15,
+    "weight_prev": 20,
     "prev_close": 2195,
     "pct_week": 3.29,
     "pct_20d": 8.13,
-    "action": "配置",
-    "reason": "第一梯隊定錨"
+    "trial_price": 2135,
+    "trial_pct": -2.73,
+    "trial_vol": 1677,
+    "action": "降",
+    "reason": "試撮 -2.73% 偏弱降權"
    },
    {
     "code": "2317",
@@ -10369,11 +10373,15 @@
     "type": "中長線基本面型",
     "tier": "第一梯隊",
     "weight": 15,
+    "weight_prev": 15,
     "prev_close": 228,
     "pct_week": 2.47,
     "pct_20d": 10.68,
-    "action": "配置",
-    "reason": "第一梯隊、估值相對低"
+    "trial_price": 224.5,
+    "trial_pct": -1.54,
+    "trial_vol": 615,
+    "action": "維持",
+    "reason": "試撮 -1.54% 偏弱不加碼"
    },
    {
     "code": "2308",
@@ -10381,59 +10389,47 @@
     "type": "中長線基本面型",
     "tier": "第二梯隊",
     "weight": 5,
+    "weight_prev": 5,
     "prev_close": 1110,
     "pct_week": 5.71,
     "pct_20d": 12.12,
-    "action": "小量",
-    "reason": "第二梯隊 AI 電源"
+    "trial_price": 1090,
+    "trial_pct": -1.8,
+    "trial_vol": 251,
+    "action": "維持小量",
+    "reason": "試撮 -1.80% 翻弱不加碼"
    },
    {
     "code": "2382",
     "name": "廣達",
     "type": "中長線基本面型",
     "tier": "第二梯隊",
-    "weight": 15,
+    "weight": 20,
+    "weight_prev": 15,
     "prev_close": 285.5,
     "pct_week": 1.6,
     "pct_20d": 11.09,
-    "action": "配置",
-    "reason": "第二梯隊落後補漲、估值低"
-   },
-   {
-    "code": "2454",
-    "name": "聯發科",
-    "type": "中長線基本面型",
-    "tier": "第二梯隊",
-    "weight": 5,
-    "prev_close": 3830,
-    "pct_week": 5.51,
-    "pct_20d": 3.93,
-    "action": "小量",
-    "reason": "第二梯隊新增；本益比高"
+    "trial_price": 292,
+    "trial_pct": 2.28,
+    "trial_vol": 206,
+    "action": "加碼",
+    "reason": "試撮 +2.28% 相對強加碼"
    },
    {
     "code": "2881",
     "name": "富邦金",
     "type": "中長線基本面型",
     "tier": "第三梯隊",
-    "weight": 5,
+    "weight": 10,
+    "weight_prev": 5,
     "prev_close": 129.5,
     "pct_week": 0.78,
     "pct_20d": -0.77,
-    "action": "防守分散",
-    "reason": "第三梯隊防守分散；11 月單月獲利弱"
-   },
-   {
-    "code": "2618",
-    "name": "長榮航",
-    "type": "短線強勢型",
-    "tier": "第二梯隊",
-    "weight": 5,
-    "prev_close": 47.65,
-    "pct_week": 5.77,
-    "pct_20d": 7.81,
-    "action": "小量",
-    "reason": "短線第二梯隊航運輪動"
+    "trial_price": 129.5,
+    "trial_pct": 0,
+    "trial_vol": 66,
+    "action": "加碼",
+    "reason": "試撮平盤防守加碼"
    },
    {
     "code": "2412",
@@ -10441,123 +10437,159 @@
     "type": "短線強勢型",
     "tier": "防守壓艙",
     "weight": 10,
+    "weight_prev": 10,
     "prev_close": 172.5,
     "pct_week": 0.0,
     "pct_20d": 4.86,
-    "action": "壓艙",
-    "reason": "防守壓艙，非短線梯級"
+    "trial_price": 174,
+    "trial_pct": 0.87,
+    "trial_vol": 49,
+    "action": "維持",
+    "reason": "防守壓艙維持"
    }
   ],
   "packages": [
    {
     "name": "進攻型",
-    "cash": 10,
-    "desc": "押站穩月線挑戰 4 萬，承受開高回吐",
-    "logic": "核心 65%＋落後補漲 10%＋短線 15%＋現金 10%，押站穩月線後挑戰 4 萬；不碰上銀／中華資安漲停與南亞科（美光續跌、未站回 300）。適合相信外資續買挑戰 4 萬、能承受開高回吐。",
+    "cash": 20,
+    "desc": "降權值與弱勢股，轉相對強與防守",
+    "logic": "現金 10%→20%；聯發科跌停、研華漲停全數取消，台積電/鴻海/台達電/長榮航偏弱降權，資金轉入廣達、富邦金、中華電。",
     "items": [
      {
       "code": "2330",
       "name": "台積電",
       "type": "中長線基本面型",
       "tier": "第一梯隊",
-      "weight": 25,
+      "weight": 20,
+      "weight_prev": 25,
       "prev_close": 2195,
       "pct_week": 3.29,
       "pct_20d": 8.13,
-      "action": "配置",
-      "reason": "第一梯隊定錨、ADR 逆費半上漲；2,200 上方賣壓"
+      "trial_price": 2135,
+      "trial_pct": -2.73,
+      "trial_vol": 1677,
+      "action": "降",
+      "reason": "試撮 -2.73% 跌破 2,150 失效線，降權"
      },
      {
       "code": "2317",
       "name": "鴻海",
       "type": "中長線基本面型",
       "tier": "第一梯隊",
-      "weight": 20,
+      "weight": 15,
+      "weight_prev": 20,
       "prev_close": 228,
       "pct_week": 2.47,
       "pct_20d": 10.68,
-      "action": "配置",
-      "reason": "第一梯隊、估值相對低；毛利率低"
+      "trial_price": 224.5,
+      "trial_pct": -1.54,
+      "trial_vol": 615,
+      "action": "降",
+      "reason": "試撮 -1.54% 偏弱，降權"
      },
      {
       "code": "2308",
       "name": "台達電",
       "type": "中長線基本面型",
       "tier": "第二梯隊",
-      "weight": 10,
+      "weight": 5,
+      "weight_prev": 10,
       "prev_close": 1110,
       "pct_week": 5.71,
       "pct_20d": 12.12,
-      "action": "配置",
-      "reason": "第二梯隊 AI 電源相對強；漲多"
+      "trial_price": 1090,
+      "trial_pct": -1.8,
+      "trial_vol": 251,
+      "action": "降",
+      "reason": "試撮 -1.80% 翻弱，降半"
      },
      {
       "code": "2382",
       "name": "廣達",
       "type": "中長線基本面型",
       "tier": "第二梯隊",
-      "weight": 10,
+      "weight": 20,
+      "weight_prev": 10,
       "prev_close": 285.5,
       "pct_week": 1.6,
       "pct_20d": 11.09,
-      "action": "配置",
-      "reason": "第二梯隊落後補漲；相對弱"
+      "trial_price": 292,
+      "trial_pct": 2.28,
+      "trial_vol": 206,
+      "action": "加碼",
+      "reason": "試撮 +2.28% 相對強且量增，加碼"
      },
      {
-      "code": "2454",
-      "name": "聯發科",
+      "code": "2881",
+      "name": "富邦金",
       "type": "中長線基本面型",
-      "tier": "第二梯隊",
-      "weight": 10,
-      "prev_close": 3830,
-      "pct_week": 5.51,
-      "pct_20d": 3.93,
-      "action": "配置",
-      "reason": "第二梯隊新增、博通上漲帶 ASIC；本益比高、出口管制風險"
-     },
-     {
-      "code": "2395",
-      "name": "研華",
-      "type": "短線強勢型",
-      "tier": "第一梯隊",
+      "tier": "第三梯隊",
       "weight": 5,
-      "prev_close": 853,
-      "pct_week": 9.92,
-      "pct_20d": 59.14,
-      "action": "只等回測",
-      "reason": "短線第一梯隊漲停創新高＋今日法說，只等回測承接、不追開高"
+      "weight_prev": 0,
+      "prev_close": 129.5,
+      "pct_week": 0.78,
+      "pct_20d": -0.77,
+      "trial_price": 129.5,
+      "trial_pct": 0,
+      "trial_vol": 66,
+      "action": "新增防守",
+      "reason": "試撮平盤，防守分散"
      },
      {
       "code": "2618",
       "name": "長榮航",
       "type": "短線強勢型",
       "tier": "第二梯隊",
-      "weight": 10,
+      "weight": 5,
+      "weight_prev": 10,
       "prev_close": 47.65,
       "pct_week": 5.77,
       "pct_20d": 7.81,
-      "action": "配置",
-      "reason": "第二梯隊航運輪動；油價與事件題材持續性風險"
+      "trial_price": 47,
+      "trial_pct": -1.36,
+      "trial_vol": 240,
+      "action": "降",
+      "reason": "試撮 -1.36% 偏弱，降半"
+     },
+     {
+      "code": "2412",
+      "name": "中華電",
+      "type": "短線強勢型",
+      "tier": "防守壓艙",
+      "weight": 10,
+      "weight_prev": 0,
+      "prev_close": 172.5,
+      "pct_week": 0.0,
+      "pct_20d": 4.86,
+      "trial_price": 174,
+      "trial_pct": 0.87,
+      "trial_vol": 49,
+      "action": "新增壓艙",
+      "reason": "試撮 +0.87% 相對強，防守壓艙"
      }
     ]
    },
    {
     "name": "平衡型（預設推薦）",
-    "cash": 20,
-    "desc": "預設推薦，核心＋落後股，漲停不追",
-    "logic": "外資連買＋站回月線，現金降至 20%（費半翻黑、期貨空單未退、明晚 PCE）；核心加落後股為主，漲停股全數不追、等試撮分級。",
+    "cash": 25,
+    "desc": "預設推薦，試撮後調整",
+    "logic": "現金 20%→25%；聯發科跌停、長榮航偏弱取消，台積電降權，廣達、富邦金加碼。供模擬操作執行。",
     "items": [
      {
       "code": "2330",
       "name": "台積電",
       "type": "中長線基本面型",
       "tier": "第一梯隊",
-      "weight": 20,
+      "weight": 15,
+      "weight_prev": 20,
       "prev_close": 2195,
       "pct_week": 3.29,
       "pct_20d": 8.13,
-      "action": "配置",
-      "reason": "第一梯隊定錨"
+      "trial_price": 2135,
+      "trial_pct": -2.73,
+      "trial_vol": 1677,
+      "action": "降",
+      "reason": "試撮 -2.73% 偏弱降權"
      },
      {
       "code": "2317",
@@ -10565,11 +10597,15 @@
       "type": "中長線基本面型",
       "tier": "第一梯隊",
       "weight": 15,
+      "weight_prev": 15,
       "prev_close": 228,
       "pct_week": 2.47,
       "pct_20d": 10.68,
-      "action": "配置",
-      "reason": "第一梯隊、估值相對低"
+      "trial_price": 224.5,
+      "trial_pct": -1.54,
+      "trial_vol": 615,
+      "action": "維持",
+      "reason": "試撮 -1.54% 偏弱不加碼"
      },
      {
       "code": "2308",
@@ -10577,59 +10613,47 @@
       "type": "中長線基本面型",
       "tier": "第二梯隊",
       "weight": 5,
+      "weight_prev": 5,
       "prev_close": 1110,
       "pct_week": 5.71,
       "pct_20d": 12.12,
-      "action": "小量",
-      "reason": "第二梯隊 AI 電源"
+      "trial_price": 1090,
+      "trial_pct": -1.8,
+      "trial_vol": 251,
+      "action": "維持小量",
+      "reason": "試撮 -1.80% 翻弱不加碼"
      },
      {
       "code": "2382",
       "name": "廣達",
       "type": "中長線基本面型",
       "tier": "第二梯隊",
-      "weight": 15,
+      "weight": 20,
+      "weight_prev": 15,
       "prev_close": 285.5,
       "pct_week": 1.6,
       "pct_20d": 11.09,
-      "action": "配置",
-      "reason": "第二梯隊落後補漲、估值低"
-     },
-     {
-      "code": "2454",
-      "name": "聯發科",
-      "type": "中長線基本面型",
-      "tier": "第二梯隊",
-      "weight": 5,
-      "prev_close": 3830,
-      "pct_week": 5.51,
-      "pct_20d": 3.93,
-      "action": "小量",
-      "reason": "第二梯隊新增；本益比高"
+      "trial_price": 292,
+      "trial_pct": 2.28,
+      "trial_vol": 206,
+      "action": "加碼",
+      "reason": "試撮 +2.28% 相對強加碼"
      },
      {
       "code": "2881",
       "name": "富邦金",
       "type": "中長線基本面型",
       "tier": "第三梯隊",
-      "weight": 5,
+      "weight": 10,
+      "weight_prev": 5,
       "prev_close": 129.5,
       "pct_week": 0.78,
       "pct_20d": -0.77,
-      "action": "防守分散",
-      "reason": "第三梯隊防守分散；11 月單月獲利弱"
-     },
-     {
-      "code": "2618",
-      "name": "長榮航",
-      "type": "短線強勢型",
-      "tier": "第二梯隊",
-      "weight": 5,
-      "prev_close": 47.65,
-      "pct_week": 5.77,
-      "pct_20d": 7.81,
-      "action": "小量",
-      "reason": "短線第二梯隊航運輪動"
+      "trial_price": 129.5,
+      "trial_pct": 0,
+      "trial_vol": 66,
+      "action": "加碼",
+      "reason": "試撮平盤防守加碼"
      },
      {
       "code": "2412",
@@ -10637,31 +10661,39 @@
       "type": "短線強勢型",
       "tier": "防守壓艙",
       "weight": 10,
+      "weight_prev": 10,
       "prev_close": 172.5,
       "pct_week": 0.0,
       "pct_20d": 4.86,
-      "action": "壓艙",
-      "reason": "防守壓艙，非短線梯級"
+      "trial_price": 174,
+      "trial_pct": 0.87,
+      "trial_vol": 49,
+      "action": "維持",
+      "reason": "防守壓艙維持"
      }
     ]
    },
    {
     "name": "防守型",
-    "cash": 35,
-    "desc": "只留定錨與防守，防 4 萬關前開高走低",
-    "logic": "只留定錨、低估值落後與防守，不碰漲停、高本益比與事件題材股。適合怕 4 萬關前開高走低與 PCE 前避險。",
+    "cash": 40,
+    "desc": "守月線，等弱勢權值止跌",
+    "logic": "現金 35%→40%；只留定錨、低估值落後與防守，防開盤測月線約 39,105。",
     "items": [
      {
       "code": "2330",
       "name": "台積電",
       "type": "中長線基本面型",
       "tier": "第一梯隊",
-      "weight": 20,
+      "weight": 15,
+      "weight_prev": 20,
       "prev_close": 2195,
       "pct_week": 3.29,
       "pct_20d": 8.13,
-      "action": "配置",
-      "reason": "只留定錨"
+      "trial_price": 2135,
+      "trial_pct": -2.73,
+      "trial_vol": 1677,
+      "action": "降",
+      "reason": "試撮 -2.73% 偏弱降權"
      },
      {
       "code": "2317",
@@ -10669,11 +10701,15 @@
       "type": "中長線基本面型",
       "tier": "第一梯隊",
       "weight": 10,
+      "weight_prev": 10,
       "prev_close": 228,
       "pct_week": 2.47,
       "pct_20d": 10.68,
-      "action": "配置",
-      "reason": "第一梯隊、估值相對低"
+      "trial_price": 224.5,
+      "trial_pct": -1.54,
+      "trial_vol": 615,
+      "action": "維持",
+      "reason": "試撮偏弱不加碼"
      },
      {
       "code": "2308",
@@ -10681,11 +10717,15 @@
       "type": "中長線基本面型",
       "tier": "第二梯隊",
       "weight": 5,
+      "weight_prev": 5,
       "prev_close": 1110,
       "pct_week": 5.71,
       "pct_20d": 12.12,
-      "action": "小量",
-      "reason": "第二梯隊 AI 電源，小量"
+      "trial_price": 1090,
+      "trial_pct": -1.8,
+      "trial_vol": 251,
+      "action": "維持小量",
+      "reason": "試撮翻弱小量"
      },
      {
       "code": "2382",
@@ -10693,11 +10733,15 @@
       "type": "中長線基本面型",
       "tier": "第二梯隊",
       "weight": 10,
+      "weight_prev": 10,
       "prev_close": 285.5,
       "pct_week": 1.6,
       "pct_20d": 11.09,
-      "action": "配置",
-      "reason": "第二梯隊落後補漲"
+      "trial_price": 292,
+      "trial_pct": 2.28,
+      "trial_vol": 206,
+      "action": "維持",
+      "reason": "試撮 +2.28% 不追加"
      },
      {
       "code": "2881",
@@ -10705,11 +10749,15 @@
       "type": "中長線基本面型",
       "tier": "第三梯隊",
       "weight": 10,
+      "weight_prev": 10,
       "prev_close": 129.5,
       "pct_week": 0.78,
       "pct_20d": -0.77,
-      "action": "防守",
-      "reason": "第三梯隊防守分散"
+      "trial_price": 129.5,
+      "trial_pct": 0,
+      "trial_vol": 66,
+      "action": "維持",
+      "reason": "防守分散維持"
      },
      {
       "code": "2412",
@@ -10717,11 +10765,15 @@
       "type": "短線強勢型",
       "tier": "防守壓艙",
       "weight": 10,
+      "weight_prev": 10,
       "prev_close": 172.5,
       "pct_week": 0.0,
       "pct_20d": 4.86,
-      "action": "壓艙",
-      "reason": "防守壓艙，非短線梯級"
+      "trial_price": 174,
+      "trial_pct": 0.87,
+      "trial_vol": 49,
+      "action": "維持",
+      "reason": "防守壓艙維持"
      }
     ]
    }
@@ -10732,42 +10784,49 @@
   "start_date": "2026-12-21",
   "status": "已建倉",
   "basis": "每日 08:45 試撮調整後平衡型（預設推薦）組合包；開盤跳空逾 3%（研華/上銀逾 2%）不買、比例留現金，不事後補買",
-  "cash": 16814.27,
+  "cash": 14317.53,
   "holdings": [
    {
     "code": "2330",
     "name": "台積電",
-    "shares": 4,
+    "shares": 3,
     "avg_cost": 2150,
-    "price": 2195
+    "price": 2160
    },
    {
     "code": "2317",
     "name": "鴻海",
-    "shares": 44,
+    "shares": 33,
     "avg_cost": 222.5,
-    "price": 228
+    "price": 226.5
+   },
+   {
+    "code": "2308",
+    "name": "台達電",
+    "shares": 2,
+    "avg_cost": 1090,
+    "price": 1090
    },
    {
     "code": "2382",
     "name": "廣達",
-    "shares": 26,
-    "avg_cost": 281.5,
-    "price": 285.5
+    "shares": 35,
+    "avg_cost": 282.27,
+    "price": 284.5
    },
    {
     "code": "2881",
     "name": "富邦金",
-    "shares": 19,
-    "avg_cost": 128.5,
-    "price": 129.5
+    "shares": 39,
+    "avg_cost": 127.99,
+    "price": 127.5
    },
    {
     "code": "2412",
     "name": "中華電",
-    "shares": 29,
+    "shares": 28,
     "avg_cost": 172,
-    "price": 172.5
+    "price": 174
    }
   ],
   "trades": [
@@ -10835,6 +10894,84 @@
     "tax": 0,
     "weight": 10,
     "open_gap_pct": -0.29
+   },
+   {
+    "date": "2026-12-22",
+    "side": "賣出",
+    "code": "2330",
+    "name": "台積電",
+    "shares": 1,
+    "price": 2160,
+    "amount": 2160,
+    "fee": 3.08,
+    "tax": 6.48,
+    "weight": 15,
+    "open_gap_pct": -1.59
+   },
+   {
+    "date": "2026-12-22",
+    "side": "賣出",
+    "code": "2317",
+    "name": "鴻海",
+    "shares": 11,
+    "price": 226.5,
+    "amount": 2491.5,
+    "fee": 3.55,
+    "tax": 7.47,
+    "weight": 15,
+    "open_gap_pct": -0.66
+   },
+   {
+    "date": "2026-12-22",
+    "side": "賣出",
+    "code": "2412",
+    "name": "中華電",
+    "shares": 1,
+    "price": 174,
+    "amount": 174,
+    "fee": 0.25,
+    "tax": 0.52,
+    "weight": 10,
+    "open_gap_pct": 0.87
+   },
+   {
+    "date": "2026-12-22",
+    "side": "買進",
+    "code": "2308",
+    "name": "台達電",
+    "shares": 2,
+    "price": 1090,
+    "amount": 2180,
+    "fee": 3.11,
+    "tax": 0,
+    "weight": 5,
+    "open_gap_pct": -1.8
+   },
+   {
+    "date": "2026-12-22",
+    "side": "買進",
+    "code": "2382",
+    "name": "廣達",
+    "shares": 9,
+    "price": 284.5,
+    "amount": 2560.5,
+    "fee": 3.65,
+    "tax": 0,
+    "weight": 20,
+    "open_gap_pct": -0.35
+   },
+   {
+    "date": "2026-12-22",
+    "side": "買進",
+    "code": "2881",
+    "name": "富邦金",
+    "shares": 20,
+    "price": 127.5,
+    "amount": 2550.0,
+    "fee": 3.63,
+    "tax": 0,
+    "weight": 10,
+    "open_gap_pct": -1.54
    }
   ],
   "nav": [
@@ -10859,17 +10996,8 @@
    "gap_filter": "開盤跳空逾 3%（研華/上銀逾 2%）的檔位不買、比例留現金，不事後補買、不改過去紀錄（2026-12-21 使用者同意）",
    "update": "09:05 同步排程依當日調整後平衡包執行交易（防重跑）；16:20 以收盤價寫入 nav（date,total,cash,market_value,day_pnl,cum_return_pct,index_close）並與加權同期對比"
   },
-  "updated": "2026-12-21 16:20",
-  "skipped": [
-   {
-    "code": "2308",
-    "name": "台達電",
-    "weight": 5,
-    "open": 1085,
-    "gap_pct": 3.33,
-    "reason": "開盤跳空 +3.33% 逾 3%，不買，比例留現金"
-   }
-  ]
+  "updated": "2026-12-22 09:05",
+  "skipped": []
  },
  "kronos": {
   "as_of": "2026-12-21",
