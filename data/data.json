@@ -1615,8 +1615,36 @@
   }
  ],
  "news": {
-  "updated": "2026-12-22 11:50",
+  "updated": "2026-12-22 12:51",
   "items": [
+   {
+    "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+    "time": "12/22 12:29",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股盤中震盪逾500點力守月線網通軍工股走強- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SNXhXUWJRYmFWOG1mRUF1VEQzTmFiQ3B6a0tjYXBlS1dIRGUwYVRnTkdib0lxTDVuUDdNU0FTbmo4MEMwbF92YUJTY2hOSTFDSVNzblE1aENBUDQwOERJ?oc=5",
+    "time": "12/22 12:21",
+    "category": "工業電腦/電子"
+   },
+   {
+    "title": "PQC 資安股旺 法人：別只看題材，這指標才是選股關鍵",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9955164",
+    "time": "12/22 12:15",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "AI 投資疑慮升溫！生醫股成避風港？浩鼎逾4,000張排隊搶買、6檔攻漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9955070",
+    "time": "12/22 11:47",
+    "category": "半導體/AI"
+   },
    {
     "title": "台積電3,300元有戲？這檔ETF一次布局AI三大龍頭- 理財",
     "source": "工商時報",
@@ -1639,10 +1667,24 @@
     "category": "工業電腦/電子"
    },
    {
-    "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
-    "time": "12/22 10:35",
+    "title": "台股ETF受益人數2145萬人創新高週增19.48萬人| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zNGkycDBFQXA4QVhrVWxkdGY1dnZpaXNSZ01qaG80N0YtU0hTeVdBSUxpVjZRMkhScWN5aFk4XzBreVB5UWdGUFNOTmUwc2RWMjhBZTFEb1Z2VkxlTGc?oc=5",
+    "time": "12/22 10:46",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股盤中震盪逾500點力守月線網通軍工股走強| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82TWZ6U19ackxwV3NXb1JmaWZHR3lRZWV2dTl6YXVSQVhtLWVxY3lDLXR0MndOdm53SFVUTUNDYzlpVWJpQzhRZ2llVnlBeEt4X3pYbUNMS1dhMWpYUGc?oc=5",
+    "time": "12/22 10:45",
+    "category": "工業電腦/電子"
+   },
+   {
+    "title": "《日股早盤》汽車、商社揚日經翻紅；半導體挫- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBISXV0a183dXV3S1lRbk5JQzZ1NXZPbExLRmR4UFJ0MlFCSnMtNnRqMV91S2RmZUg5QVdrZG52Tll0ZHhZRE9laDdjclJhUURiQTNrX0hRbVJKVDVEQThR?oc=5",
+    "time": "12/22 10:39",
     "category": "半導體/AI"
    },
    {
@@ -1678,6 +1720,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xN0NfVHVRMEl2RFBOd1ZIQ01RUHJtUkZqcVBKaUhTLVRFMFlVT2JEampUZE5DS1cySDFMN1VFSDhYQzdQUEs4OFh5NlZGbV9DQ0s1TjI3c0U3ZmRneXc?oc=5",
     "time": "12/22 09:13",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "OpenAI推頂尖AI模型計畫限超微等特定企業搶先用| 科技",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xUmc1SlJrMVBHUUNDUG9TeDdlcXJZUC1fRFRaSU5oUVF3Zy1EeFd0cFJPeExXNjlmS1dCRTEyRi1Ec0xFZTdDM3RiTWpLTEJiQVJCQ05aaUZpSFBURXc?oc=5",
+    "time": "12/22 09:12",
     "category": "半導體/AI"
    },
    {
@@ -1749,13 +1798,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkMXR1M1dpaXNVVFNXREFJdnJQT085TDNvUHNVQ2dNMU9LWDFqME5wSkdwSXVCSEJLZi0wM1h4Zm1MRi1DTV8zQTgzSGZjWVJUbFNXVk80X2xUNDRRcE9j?oc=5",
     "time": "12/22 04:43",
     "category": "半導體/AI"
-   },
-   {
-    "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSMm.BA) | Stock Price & Latest News - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnOXFMNDRhLWpJTkhSZDlPWlR2UDdCUmEydnBRUHlmYUZjN3Nldi1JWDdVTTNQNlB5dHhrVWZ2djc2NGJrQjZtVkU2aS1fbGpzMW9uVTlpVG9jMGtqZWRTOXdCN0hFTDRqM0w5TXh0RQ?oc=5",
-    "time": "12/22 04:15",
-    "category": "大盤/產業"
    },
    {
     "title": "台股拚戰 亞系外資沒放假 專家：後市留意期貨淨空單水位及匯率走勢",
@@ -2619,6 +2661,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "各國央行年終齊喊升息中信銀等五大行釋報告股匯、利率後續發展一次看懂- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tMExBczdmWngwM3ZpS0JNTG1mSUZ3WTZraXlSakpKT2RVb3lmWVp4YVAyc05EeFgwd1NxRXdONjJnUGJKdm5BczRwZjBzR2ZTcVpwTXROVFFQbTJScTlr?oc=5",
+    "time": "12/21 03:00",
+    "category": "國際/總經"
+   },
+   {
     "title": "暖身封關行情 台股多頭氣勢增溫 內資集氣衝40K",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9952052",
@@ -2820,6 +2869,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aY3lLR3dlaVFqYjJsREMta2pwLVRqbkVXOWs5QU5kUmtZZXktU3Noa3FtczJuNl8yVWxNM1NvN2UtSUVEWGFVa1g5czZkNkNQbDdTZjBBOUlwQV9GZjdj?oc=5",
     "time": "12/20 07:54",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSMm.BA) | Stock Price & Latest News - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzTjJGTnRHZWxJdjYtQVRGN3JqYjMzQ0JQMEl5bVY5QVRtUTdNSGh5WWR0b2d5VDAwVEV5VlJqS0xVNzNaVDFJZUI0TmVuTDFfUE9RZFUtOEpJUTEtSy1ZSnkyYkhBUGZfMjM2Ng?oc=5",
+    "time": "12/20 07:27",
+    "category": "大盤/產業"
    },
    {
     "title": "早安世界》賴總統：推AI新十大建設智慧醫院提升智慧國力| 生活",
@@ -7869,6 +7925,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "蘋果因隱私疑慮無限期延後推出部分AI智慧手錶功能- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LWmdiQmxxMFQ5d1dpekVEQ2FwRm5QZW4zbVppNVNPbUhZZzFtM0s4WUUyTzZuNnYyWWZ3UVA1bldxemxBbWdUMWF5OGpnbUllalJoeWc2RDFXLVJpM0tZ?oc=5",
+    "time": "12/15 13:42",
+    "category": "半導體/AI"
+   },
+   {
     "title": "Taiwan shares close down 2.5% - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03RXN1d2VBS3ptYXlZdml2S2tQLTlYQ1ZLbHd2czhRY0pqd0YwVHQyS3JuWUZtanBjS0NNNGxxVlV1SzF1MWxqb3VkUXJrQ0s4enhselJsRQ?oc=5",
@@ -8581,6 +8644,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sUGZzVllhWFVUUkd2NWwyQ2RPUGNvM01UbHhPYkF0NEFJc0dyV3NkSk9CcDZyQU5rcmVpdWpkSzNoWDcyaWdGaUxJbXRLaGR1UWNhM2tSRmdPYzVmY2tF?oc=5",
     "time": "12/15 03:00",
     "category": "半導體/AI"
+   },
+   {
+    "title": "利率升不升？央行壓力大「升息將付出代價」 房市選擇性信用管制市場關注- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWS01zOHNYRVhlWi1mZ0N2c3pRaDc1UlZ4R3lweVpzeXRCeDEyWkRuenNJaUN1OF9KZmdQckxaak9IWEdLU3B4UW54MEFJLUNjakVNV0tkRmZORk8xcFZ3?oc=5",
+    "time": "12/15 03:00",
+    "category": "國際/總經"
    },
    {
     "title": "彭博預測2027年全球經濟 推演八大風險 AI 泡沫破裂、台海衝突等是變數",
@@ -9682,13 +9752,6 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "台灣智慧國家行動方案建構主權AI基建、核心技術促產業升級| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TUWxhUnBYZkk4dlhzRkxnUXEtTnNRdmNuNVZTenVHUTNmMlphQTFPdFluQjI1ekZ2NkRBem9VNjdzVTdpa0swSkdZUndiTkk1MU1SWnRtRUJCUzVpT0E?oc=5",
-    "time": "12/13 22:59",
-    "category": "半導體/AI"
-   },
-   {
     "title": "小摩：台股超賣 獲利預期仍強 16檔跌深個股有望反彈",
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wdFUxLVg1cFZQZXh0Mm91LUh3ckNvWk1pSWZyZFMzX2xFZjZkcmRXZjY2OUlndXZLQWk4bUUtTXBtblRVZ2NneE5IWDJCYlFYN2ZOX0hkU2dzZ9IBX0FVX3lxTE9UOXVyVldxM1R6bmtaVjJiTG5SM3NUeVFKYXdtT3F6dURYMlJNVWFSTUF3MjI4ay12UWh6QTc2Q0FIOFpSdHBrQ2V6SjJNWTNnQnFhVnBzNHpMM29kNUNF?oc=5",
@@ -9749,6 +9812,13 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MdUo0bmxJbHNGR1dzV3VEVHljSkFLTGNDRVJLc1VuZUQtY1ZQd2ZpdVc0M2JoM0hrMmJTVkNtYnpxTl9BcHBjY3QtNWFNY3hTQV9VcndQRnBLOE05amhZ?oc=5",
     "time": "12/13 16:18",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台灣智慧國家行動方案建構主權AI基建、核心技術促產業升級| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TUWxhUnBYZkk4dlhzRkxnUXEtTnNRdmNuNVZTenVHUTNmMlphQTFPdFluQjI1ekZ2NkRBem9VNjdzVTdpa0swSkdZUndiTkk1MU1SWnRtRUJCUzVpT0E?oc=5",
+    "time": "12/13 16:00",
     "category": "半導體/AI"
    },
    {
@@ -9946,106 +10016,36 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnQ1UzNvOXMxeHFuWVFLek5FV0tYQVB3QlJmVlV0Ylh3R08zSlo4OENJWlBLOUNyTE5IRnRVdUg3VThZT0pmX3M1c2dMa2tEN2x5cDR6RmdQcms3dnVXNUFaOVdYSEgwdjUyMnlLM1lSRGo0MV93bTExVmRNNVc1T3RQdE4zNS1GTlE0THlleS1Xd09NOVdmb0xPeXVhTXFYMnJFbUU4VnQ4NWdjSWllWXZCaTY?oc=5",
     "time": "12/13 08:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnQ1UzNvOXMxeHFuWVFLek5FV0tYQVB3QlJmVlV0Ylh3R08zSlo4OENJWlBLOUNyTE5IRnRVdUg3VThZT0pmX3M1c2dMa2tEN2x5cDR6RmdQcms3dnVXNUFaOVdYSEgwdjUyMnlLM1lSRGo0MV93bTExVmRNNVc1T3RQdE4zNS1GTlE0THlleS1Xd09NOVdmb0xPeXVhTXFYMnJFbUU4VnQ4NWdjSWllWXZCaTY?oc=5",
-    "time": "12/13 08:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股大跌、台積電2,000元是甜甜價？專家揭估值底氣、提醒兩大數據要盯緊- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02VGRMWjhiUkg3Rmdvc1J6RzBsSVk2WUstenB3bFZudmFqNVcyR1V1WlpwZW1ZOWZyMFNMeHFlaTF2SjZybmlGVVNjV3JVblI1bWpVTFowNVNXeHFRczZB?oc=5",
-    "time": "12/13 07:59",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股失守37K甭慌！6大築底止穩訊號成關鍵法人喊話銀彈在手、短線瞄準三族群- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDX1lSZ3UtSGNIWDNtcUZxUFhZYkM1QXBseFFDZnpfQU5BQmtFRE9QMTA4X1NIR2pZdVlwenVPTDQyN3JsSFJKZmxRem96d05oQ2JmMjhXQ21aM0xFNEJj?oc=5",
-    "time": "12/13 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "第一金本土法人力挺- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05UkY5cDhLSW16RWZ6Q25MVWo4b1dKRmllM09Gc0RMZS1ndzhsUEVILVVJb2ZPNUMzeHFma3NlN19zS2o5dklwdkxSVndHZjl5RkhuY0JXanVzQTBpQ0hB?oc=5",
-    "time": "12/13 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "央行Q4若升息新台幣必走強？專家搖頭：外資動向才是重點- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OX2ZndXlBOVp1YTJUVzZSckhOdWZIaEdkREwxN2x1RHk2ODctS0hMbzNSTHhRbV94UU9zWVJ6X0FwSWtYNDhtLWdFSTBoSnlYbWpRcmVyVWVxY041UThz?oc=5",
-    "time": "12/13 03:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "可成三大法人連買- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBINXdjVVZMbFNQai0zcFh3ZDVubUNmdzRoWXZSRTlmd3lmTFI2QV91ZTBKQjNXRlN3ZlZyT1JPNmxtSHpEcVd1bGhiVWY3VzhKZXd6WHUzT3hJNGRuVjFV?oc=5",
-    "time": "12/13 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "中華電均線多頭排列- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hOEFoamtQQjJESnMxY0ZXd0JtVGFtcHdQVTE1Q3VobHNVeEIxdWRmSjlHSFpmMlU3dEhUMXRuODFacTEyZ194Q2hhanR6WTVvWlFhS3pCb19uUDhmOWtF?oc=5",
-    "time": "12/13 03:00",
-    "category": "電信/傳產"
-   },
-   {
-    "title": "Fed鷹派抬頭貨幣政策緊縮- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zVHBPYmpGUTBuYk5QZTlEZE9fTVpLRVRPTTdfMElTMlhoMG9YdV9aTmVYa3JLZU00d2h0NHpMNDJYbVVFYnRZc0t6d3puTDB5TC02LVF2dlFnQlZnUURz?oc=5",
-    "time": "12/13 03:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "台股單周狂瀉4,149點季底作帳行情將至台光電等15檔績優股投信青睞- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DSDhONlMxSzBjVUdLMmpJV3pkOVVaN0E2Ny1sRGZNZ1Z4OTMyTVdOaHZPa0xKdFVVMmV0MW94bkl0amhNUGgwX0Z1UzF2eGlGTndSWHNmY1JrQnE3aHFr?oc=5",
-    "time": "12/13 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "央行利率連十凍將告終？Q4理監事會升息機率大增3金融人士點出可能變數- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PaEVYQ3NRenRnVkdfWFZaVVBybHhoRnVOdktsUE5ZZ1ZEZmxZUGxHdDJLM08xZElKY0x4Y2d5ajBTVkNUWDRwMVpJRlN3NThHZUdHV2swcURIZUhiVWxV?oc=5",
-    "time": "12/13 03:00",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "台積電3,300元有戲？這檔ETF一次布局AI三大龍頭- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BUUttNDduV3FDVnFNZWwyZV9LU0VlQkpsUW1fRFpiUWtVRUtsTll5aDMwVm9obURpel9VOEhCWFJMbjJxQnI2N1BXS2dKM3IyLWZiVHVqUWJ0WXdWTDJR?oc=5",
-    "time": "12/22 11:16"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "台指期盤中震盪下跌拚守月線- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YUERxVmNOMlg2Z0gtV0FIcGd5MXZLTlVJVmE2NXFYZGI1MVFUbXZodUc4ekdGbk5Md2RJcnJ6RDE2bnZUVkZhUjVOQnhvS1Z3SzFVc1c0NV9Za2QzbFpv?oc=5",
-    "time": "12/22 11:11"
+    "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
+    "time": "12/22 12:29"
    },
    {
     "category": "工業電腦/電子",
-    "title": "台股盤中震盪逾500點力守月線　網通軍工股走強",
+    "title": "台股盤中震盪逾500點力守月線網通軍工股走強- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SNXhXUWJRYmFWOG1mRUF1VEQzTmFiQ3B6a0tjYXBlS1dIRGUwYVRnTkdib0lxTDVuUDdNU0FTbmo4MEMwbF92YUJTY2hOSTFDSVNzblE1aENBUDQwOERJ?oc=5",
+    "time": "12/22 12:21"
+   },
+   {
+    "category": "法人/籌碼",
+    "title": "PQC 資安股旺 法人：別只看題材，這指標才是選股關鍵",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9954849",
-    "time": "12/22 10:55"
+    "link": "https://money.udn.com/money/story/5607/9955164",
+    "time": "12/22 12:15"
    },
    {
     "category": "大盤/產業",
-    "title": "《基金》趁反彈搶進台股ETF受益人數增19.49萬人創新高- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jaGY4eGZaeEdXTzhWejhmcUgzTWdaX2RzMlVwNEh6bkU4cUd2VnFJUFItVktHRm5ZQlBRdGJ2TEpCRHlDY3VuRFZCd0VVckI1cmtKYW96MTBuZHhmNVBB?oc=5",
-    "time": "12/22 09:57"
+    "title": "台股ETF受益人數2145萬人創新高週增19.48萬人| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zNGkycDBFQXA4QVhrVWxkdGY1dnZpaXNSZ01qaG80N0YtU0hTeVdBSUxpVjZRMkhScWN5aFk4XzBreVB5UWdGUFNOTmUwc2RWMjhBZTFEb1Z2VkxlTGc?oc=5",
+    "time": "12/22 10:46"
    },
    {
     "category": "國際/總經",
