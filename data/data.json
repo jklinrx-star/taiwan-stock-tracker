@@ -1666,7 +1666,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-23 03:51",
+  "updated": "2026-12-23 04:44",
   "items": [
    {
     "title": "年底作帳行情燒台股封關前衝4萬點- 日報",
@@ -2353,6 +2353,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkMXR1M1dpaXNVVFNXREFJdnJQT085TDNvUHNVQ2dNMU9LWDFqME5wSkdwSXVCSEJLZi0wM1h4Zm1MRi1DTV8zQTgzSGZjWVJUbFNXVk80X2xUNDRRcE9j?oc=5",
     "time": "12/22 04:43",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSMm.BA) | Stock Price & Latest News - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnOXFMNDRhLWpJTkhSZDlPWlR2UDdCUmEydnBRUHlmYUZjN3Nldi1JWDdVTTNQNlB5dHhrVWZ2djc2NGJrQjZtVkU2aS1fbGpzMW9uVTlpVG9jMGtqZWRTOXdCN0hFTDRqM0w5TXh0RQ?oc=5",
+    "time": "12/22 04:15",
+    "category": "大盤/產業"
    },
    {
     "title": "台股拚戰 亞系外資沒放假 專家：後市留意期貨淨空單水位及匯率走勢",
@@ -3496,13 +3503,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSMm.BA) | Stock Price & Latest News - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzTjJGTnRHZWxJdjYtQVRGN3JqYjMzQ0JQMEl5bVY5QVRtUTdNSGh5WWR0b2d5VDAwVEV5VlJqS0xVNzNaVDFJZUI0TmVuTDFfUE9RZFUtOEpJUTEtSy1ZSnkyYkhBUGZfMjM2Ng?oc=5",
-    "time": "12/20 07:27",
-    "category": "大盤/產業"
-   },
-   {
     "title": "早安世界》賴總統：推AI新十大建設智慧醫院提升智慧國力| 生活",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WVjRGWXFxOWttclNuaEFDNml2TEpjTDdLc3MxQ0tub0hWbC0xVGZnRUNfOUlWVU1qa05Pc1ZtdjZDMElVUHBhX2pEZ0RJd193dTFCZnJfblBaSlQ5SGY0?oc=5",
@@ -4231,6 +4231,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "新北板橋消防新廳舍落成AI派遣快20秒出勤| 地方",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0RnJHVWNrWENodjctZ2ZER3VsR3ZuVHA5LWh6MlNNRUJWYmFYdzJyNGR5Z0xOM2hLRUJoZ3FoTk1rQ0xKSkZUVzZqT1VwXzBoUTJ4YURSQW1RLUVIcnAw?oc=5",
+    "time": "12/18 16:33",
+    "category": "半導體/AI"
+   },
+   {
     "title": "從AI客服到人臉辨識投保金融業秀AI應用拚提升服務體驗| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HSm5MSFc1YTZZNmJ1WFcyQkcwaUg2YjNaU2dCcXVmOXJVeHE5a1dZOElHd2ktNy1Bb09CVloxRnJhZ2JtSzZOdXZTTEMxb0lwUUZ5SXE3SHBsaGttZ3c?oc=5",
@@ -4502,6 +4509,13 @@
     "link": "https://money.udn.com/money/story/5607/9948266",
     "time": "12/18 12:42",
     "category": "半導體/AI"
+   },
+   {
+    "title": "日銀升息至1.5％創31年新高 37年來首見1年升息3次",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xenRHbWt4QWFWeEJMdnIzcWJzVFdqajgwNC1nUUJjMVZTMTRUQjRvcVFJSlZFNTB0VTh3SExsektVbThfZjRnWnNyY0tDQk9tdTdFR182dkJfY0RMSUhZ?oc=5",
+    "time": "12/18 12:35",
+    "category": "國際/總經"
    },
    {
     "title": "到底是誰害的？台股狂飆逾千點 午盤竟一度翻黑",
@@ -10052,20 +10066,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sbjRKbGN4RTdVd0oxTDBlNUVRZDRZdmZEMWxLTjlzY1BHSkxUZm5YY0VHd01sUVF6QXB1aE02NlRxb3c0SC01bnBwYVhJeDBwZnN4MmthVXB1Tll0d25V?oc=5",
     "time": "12/14 11:50",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《通網股》法人看Q4營收突破500億元 啟碁反攻200元",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VaVdCOFhHcW85Qm5FNXFhU0F0Wms2SFQzeXFPblZYdk5MWmxFZldPTV9GdVlTU25VeTBwcG8xNXVJczJRdHpOV09ZZDFNVW5GdTAxVU9RZGFIbHhoZWg0?oc=5",
-    "time": "12/14 11:48",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "《電週邊》華碩首款Googlebook登場 導入Gemini AI",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyelBNdWFwOEdMZExQUXdzSFF0UUpQTHN6UW5VT01oamNWOElEYjM0cWtNU042QVEwa25hUFJhcTdkYlhVQjBPN0hQSTZuTGJ6SnVLYnlFbnRRVjZhSE9F?oc=5",
-    "time": "12/14 11:39",
     "category": "半導體/AI"
    }
   ],
