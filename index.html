@@ -86,7 +86,10 @@ td.hid{color:#475569}
 .cond div{background:#fbfcfd;border:1px solid var(--line);border-radius:10px;padding:10px 12px;line-height:1.6}
 .cond b{display:block;margin-bottom:2px}
 .stock{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-top:1px solid var(--line);font-size:15px;flex-wrap:wrap}
-.stock .nm{font-weight:700}.stock .rs{color:var(--muted);font-size:13px;width:100%;line-height:1.55}
+.stock .nm{font-weight:700}
+.ktag{display:inline-block;padding:1px 8px;margin-right:6px;font-size:12px;font-weight:700;border:1px solid currentColor;clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.kpath{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.kpath div{flex:1;min-width:56px;text-align:center;padding:8px 2px;background:var(--panel2,#f1f5f9)}.stock .rs{color:var(--muted);font-size:13px;width:100%;line-height:1.55}
 @media(max-width:640px){.cond{grid-template-columns:1fr}}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
@@ -276,6 +279,7 @@ td{white-space:nowrap}.tablewrap{overflow-x:auto}
 .pack.open .pack-body{display:block}
 body.light .block h3{color:#fff}
 
+/* kronos-v13: Kronos 第二意見標籤與彈窗預測路徑（data.json kronos 欄位，缺欄位不顯示） */
 /* space-style-v10: 台股總覽空間風格（純色切角、資訊優先） */
 .aurora,#bg-particles{display:none!important}
 body{background:#060b16!important;color:#e6f0ff}
@@ -478,6 +482,16 @@ body.light .icon-btn{background:#fff!important;color:#0369a1!important;border-co
 <script>
 const fmt=(n,d=0)=>n==null?"—":Number(n).toLocaleString("zh-TW",{minimumFractionDigits:d,maximumFractionDigits:d});
 const cls=n=>n>0?"up":n<0?"down":"";
+const kronosRow=code=>{const k=DATA&&DATA.kronos;return k&&k.rows?k.rows[code]:null;};
+const kronosTag=code=>{const r=kronosRow(code);if(!r||r.pct_5d==null)return "";
+  return `<span class="ktag ${cls(r.pct_5d)}">Kronos 5日 ${r.pct_5d>0?"+":""}${Number(r.pct_5d).toFixed(1)}% ${r.direction||""}</span>`;};
+const kronosBlock=code=>{const k=DATA&&DATA.kronos,r=kronosRow(code);if(!r)return "";
+  const path=(r.pred_dates||[]).map((d,i)=>`<div><div class="hint">${String(d).slice(5)}</div><b>${fmt((r.pred_closes||[])[i],2)}</b></div>`).join("");
+  return `<div class="block"><h3>Kronos 第二意見（5 日預測）</h3><div class="panel">
+    <p style="margin:0;line-height:1.8">基準 ${k.as_of||""} 收盤 ${fmt(r.last_close,2)}，預測 5 日 <b class="${cls(r.pct_5d)}">${r.pct_5d>0?"+":""}${Number(r.pct_5d).toFixed(2)}% ${r.direction||""}</b></p>
+    ${path?`<div class="kpath">${path}</div>`:""}
+    <p class="hint" style="margin:8px 0 0">Kronos-small 只看價量，方向僅供對照、幅度打折，不影響組合包；累積 20 個交易日命中率後再評估權重。</p>
+    </div></div>`;};
 let LIVE={};
 const liveCell=(code,close,pct)=>{const q=LIVE[code];
   if(q) return `${fmt(q.price,2)} <span class="${cls(q.pct)}">${q.pct>0?"+":""}${q.pct.toFixed(2)}%</span> <span class="hint">即時 ${q.time.slice(0,5)}</span>`;
@@ -711,6 +725,7 @@ function openStock(code){ const mode=location.hash==='#intraday'?'live':'daily';
           <div><b>失效訊號</b>${strat.invalid}</div>
         </div>
       </div></div>`:""}
+    ${kronosBlock(t.code)}
     <div class="block"><h3>操作提醒</h3>
       <div class="panel"><p style="line-height:1.8;margin:0">
       ${t.tier.includes("一")?"第一梯隊：證據最完整，優先觀察；仍須分批，不追高。":
@@ -1074,7 +1089,7 @@ function renderTiers(){
         <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
         <span data-live="${t.code}">${liveCell(t.code,t.close_latest,t.pct)}</span>
-        <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}
+        <span class="rs">${kronosTag(t.code)}${t.status}｜${t.reason}</span></div>`).join("")}
     </div>`;
   }).join("")+(()=>{const assigned=new Set(STRATEGIES.flatMap(x=>x.codes));
     const rest=DATA.tiers.filter(t=>t.tier!=="移除"&&!assigned.has(t.code))
@@ -1085,7 +1100,7 @@ function renderTiers(){
         <span><span class="badge ${bc(t.tier)}">${t.tier}</span>
         <span class="nm">${t.name}</span>（${t.code}）· ${t.type.replace("型","")}</span>
         <span data-live="${t.code}">${liveCell(t.code,t.close_latest,t.pct)}</span>
-        <span class="rs">${t.status}｜${t.reason}</span></div>`).join("")}</div>`:"";})()
+        <span class="rs">${kronosTag(t.code)}${t.status}｜${t.reason}</span></div>`).join("")}</div>`:"";})()
     +`<div class="hint">現金保留 20%，已站回月線約39,105點且外資連二買；40,000點套牢區與12/23美國PCE前不急全壓。</div>`;
   requestAnimationFrame(()=>requestAnimationFrame(()=>
     document.querySelectorAll(".alloc i").forEach(i=>i.style.width=i.dataset.w+"%")));
