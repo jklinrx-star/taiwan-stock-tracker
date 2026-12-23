@@ -1716,8 +1716,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-23 20:56",
+  "updated": "2026-12-23 21:59",
   "items": [
+   {
+    "title": "投信大賣3金控逾37萬張、外資買超34萬張 華南金逆勢漲近2%",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9958772",
+    "time": "12/23 20:57",
+    "category": "法人/籌碼"
+   },
    {
     "title": "TSMC to issue NT$6.9 billion in green bonds - Focus Taiwan",
     "source": "Focus Taiwan",
@@ -1734,6 +1741,13 @@
    },
    {
     "title": "今日最夯股／兆豐金上漲1.18% 投信卻連4賣是為何？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9958651",
+    "time": "12/23 20:14",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／兆豐金上漲1.18% 投信卻連5賣是為何？",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9958651",
     "time": "12/23 20:14",
@@ -1780,6 +1794,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkb1RURURRaHkybkVfZlozWjN6QWxVaGIxVDBRZ2dKLTVHTUpvVTZpeWNQOFdHVHlTMjc0c0Z6MFlOZE1hYUZsdEFOa0J4SFdsSi1MRzJ3N1V4Q180bWhZ?oc=5",
     "time": "12/23 19:16",
     "category": "生技/綠能"
+   },
+   {
+    "title": "FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
+    "time": "12/23 19:06",
+    "category": "大盤/產業"
    },
    {
     "title": "AI利空頻傳台股重挫 新台幣逆勢收升2.4分",
@@ -5293,6 +5314,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9948785",
     "time": "12/18 15:51",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UUUNadWloYUNWNG54ZWFLWG1kY3hVamtHQVF6MnUtbmRVQnktZU1HM3Z1R3hpd3pLSEF6Uy05aE5iaVIwdDQ2MWpiMDN1MWxnVmhlME45S1FoUkNZTGc?oc=5",
+    "time": "12/18 15:50",
     "category": "半導體/AI"
    },
    {
@@ -10089,50 +10117,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Cb2F4TmFiSUh2ZGktRFNZSHNTV3h1dElXd0lkQ1R1ZUd3aDdwdUo1S0gtM2JQcXl3MS1mQ05GQTNNRXpFcjRpTzlETWVTckJHdmVCTVVuOVFtZXBRQk9Z?oc=5",
     "time": "12/15 10:45",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "《日股早盤》AI、半導體挫 日經跌382點",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6ZzJiRFh5SWdXaEt4cldXS3c0U2xONnNTTmV5d2ltS0FiN2RyQWRDWjIwWmgtNzczNFdtWjVLM1FYMDdwYjZSTmdYOVBDZjF0b01jd0RmUmcxM3VyTHk0?oc=5",
-    "time": "12/15 10:42",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "結算前觀望賣壓出籠 台指期回防36K",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYndjWjVyX1k3Y2E0a0NXLVFNeVI2OWdKOGdWMTRGbmhYeUJhUU1GRzJpckVGcmJjdkFJYkl2UUQ3amhhc2g4Q1R3Nnl6SmlFOXBJM3d0b19EOHBnT1A0?oc=5",
-    "time": "12/15 10:42",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台股震盪更要主動出擊！ 00427A主動布局台灣AI成長主場",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UQnpHZF9vUkRZVEdsQ01SWmJ5V2pSQ1NXcF9BSUpwU1RrSWJpYy1KZWMyOXBBajBkNVEtdkg4Z0pLRlJrZWxuM0IyRGwybWFMTjdqb0p0Y0Jydw?oc=5",
-    "time": "12/15 10:41",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《韓股》甲骨文也救不了！AI真變BI？KOSPI慘跌3.5%",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeHhQV3lHSS1IRUUycTkxWHB5TWdHRjYtR3hwR05NdUstbFVRaUlHQjR0Zk5WV3pNcUxKRlNURzhwUnBzS3NjbDhHYXBMaXJfMGh4bXlMUE93dTdWMTZ3?oc=5",
-    "time": "12/15 10:36",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "投信大賣3金控逾37萬張、外資買超34萬張 華南金逆勢漲近2%",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9958772",
+    "time": "12/23 20:57"
+   },
    {
     "category": "大盤/產業",
     "title": "TSMC to issue NT$6.9 billion in green bonds - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5idWZRVms1cDctaE1LTVRNT2ZfRklVN2VCTGcyMDRZODVtYUl5amVJNWpvU2w0NjBTeVI2a2o4TjJUZ3NxZVpPdEs4UlFwNTc2X25UV2NTUQ?oc=5",
     "time": "12/23 20:22"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "今日最夯股／兆豐金上漲1.18% 投信卻連4賣是為何？",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9958651",
-    "time": "12/23 20:14"
    },
    {
     "category": "生技/綠能",
