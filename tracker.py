@@ -8,14 +8,14 @@ from pathlib import Path
 
 TPE = timezone(timedelta(hours=8))
 WATCH = [("t00", "加權指數", "tse_t00.tw"), ("2330", "台積電", "tse_2330.tw"),
-         ("2317", "鴻海", "tse_2317.tw"), ("2049", "上銀", "tse_2049.tw")]
+         ("2382", "廣達", "tse_2382.tw"), ("2395", "研華", "tse_2395.tw")]
 def tier_codes():
     try:
         d = json.loads(Path("data/data.json").read_text())
         return [(t["code"], t["name"], f"tse_{t['code']}.tw") for t in d.get("tiers", [])]
     except Exception:
         return []
-LEVELS = {"t00": 38411, "2330": 2050}
+LEVELS = {"t00": 37263, "2330": 2050}
 THRESH = {}
 
 def fetch():
