@@ -1666,8 +1666,36 @@
   }
  ],
  "news": {
-  "updated": "2026-12-23 10:00",
+  "updated": "2026-12-23 10:51",
   "items": [
+   {
+    "title": "台股兩天狂殺逾2,000點 輝達遭降評、晶片禁令夾擊 AI 大軍",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9957190",
+    "time": "12/23 10:47",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股挫逾千點！38K關卡失守5、10日線全丟- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kVnk3dEd2MWxMUnJQV3gtZEFiUDR0U3F4OFNoM3J4Q2stNEJPV0ZILUtfcUR5WTF1a3UzQXUxaDB0dEpRNGx5T2U3YWVrLUx2azhFYjVOYXdGbW5NdnZz?oc=5",
+    "time": "12/23 10:23",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股又暴跌千點！晶片管制重創 AI 股 兩族群逆勢突圍",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9957079",
+    "time": "12/23 10:20",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股盤中重挫逾千點失守38000點關卡| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMS1d5Yi1RSDJPQW5nLWhmSmNlMEEtMWdfWTZPSldFOTRHbFdfVXFGdXdIWjFVUTV2NVFaTjJmSlBWZVJ3ang4azh4Ump0My1vUF82SC02WDA1Y3FCQWc?oc=5",
+    "time": "12/23 10:00",
+    "category": "大盤/產業"
+   },
    {
     "title": "江國中｜ASIC首度超車GPU！聯發科、世芯、創意三大天王怎麼選？還有這檔列入觀察名單- 證券",
     "source": "工商時報",
@@ -1709,6 +1737,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sLXRQMFBNcWZzelpTSHpvSEpCaUNiQW5TdmQ0VDJvNHVlZ2hPcVBUSjljaUt2QzNTUzg4NHI5RGJkUTJQblVTRnFDX3g2RGNNWlYyeFZqVExnSnJuQWxV?oc=5",
     "time": "12/23 09:10",
     "category": "國際/總經"
+   },
+   {
+    "title": "New US chip bill threatens to widen tech war pain to suppliers, allies - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
+    "time": "12/23 08:48",
+    "category": "大盤/產業"
    },
    {
     "title": "輝達組臨時營運團隊防範突發危機接手運作| 國際",
@@ -8039,6 +8074,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "G20峰會落幕川普：若中國設立AI護欄美國也會設| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YREpJOE1DRndFa0ZqbFc4M1JJUHFQaFVmdlhma0tmdEhDOERpQ0RPYUNwaXQyNmhFUVZ3STlSTDFxeWtoWEd5eUZ1VWNQVlh5ZHRuMWhOSTRkQnFIcndn?oc=5",
+    "time": "12/16 07:45",
+    "category": "半導體/AI"
+   },
+   {
     "title": "介入輝達人事川普：怕雷曼風暴重演、憂黃仁勳轉投中國| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HMUFQVFZaVWl5XzU3WXVzdlAwTjN5cXV0YWlqZ0lJbDNXbWJMWlhYcEtrSVE4dmJpYzZDenZRVDVkNWpHYnFlUlFMV1ZPYTFfZFhkU2dZVU9BN1piT0dv?oc=5",
@@ -10025,64 +10067,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6TEFOWlZuV1RKM3IzSmMydlo5QnpJZENLOEVUc3BtajV2amwwdkcyUnl3a1BKSGdSRGZVYUg5Q3M1V3ctMTd1SUx2TTVVQkZ6MG9jaUFCWnRQRWJFelFR?oc=5",
     "time": "12/14 16:26",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "《日股》AI/半導體股買盤回流，日經收漲1.94%",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zZDVkeUR0MDliSkVOYkY1WXVYTDhQLUlHVDhjVVI4T2VGZldhN3RtblNSU290aGpLcW1STThfWUpDU3hzRXlEX3lnUi1xMHpvR2VTVkx4UWtVR3hBYTVF?oc=5",
-    "time": "12/14 16:21",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "多空持續拉鋸台指期夜盤反彈- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLMldDejZudDk3WnpNYXNsRXVfeXZIVnFuWFFHUjRtdkFpQlM5VmVNRHd4MEVzbEZXQXlZZF9vMjhmWGx6MEZpdHUtQ0hsbEI3eUZJdjVzQ0pEOHktTy1F?oc=5",
-    "time": "12/14 16:18",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "AI ASIC 概念股看誰？法人列2027六大半導體趨勢、11檔首選 | 市場焦點 | 證券",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdXVuaUFjcVZUMmtuWmc5UGJLNERKVWhTd0tkWFozaXlfLXJSZXpteUlBRUxWX29WQVVXOXE1WEk4QWRyRUpPYVV0N2N3SWcxVVFteWpwcEFoM1RKN0JSTDYwVWYyWjNqdDV0YUNZOXp5V3R5SG42TUJSX09qdWVWVkVJOHY4ZG9vMWRZWHZLaEM?oc=5",
-    "time": "12/14 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "外國人也瘋全民買股運動　直擊在台日韓港人看台股魅力",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HXzdYaXM5TFcycmZySHhxTW5XeEVuOExqUEcxNnV6LWFZeEd0VGlJMGNWOXdxamZ6R0FNYTg3Q21iSVl1NllrZGswSUtwY01MV2dUbU44UXo4d9IBX0FVX3lxTFBJZ2FmdHp6WVhGV2pQcERiSDhGUFFyR2lWVUczX2ZqMXlWbE1UZm5JWklYc0pvdnJaLU5ZV1d5SlhjalNPOVotSEl0NlNBWmpEQzlhcnJQbFJJeG4xTFo0?oc=5",
-    "time": "12/14 16:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "投信砍213億比外資還兇！三大法人賣超298億 台股挫926點、緊盯3變數",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd3V2YkZkSzVlOFVjRlJOMDJSUGE2ZEs3dTA2cGN4RVVBZkprLWh0S3FyN1ZpQTM3SEJ3bkk2aDQ5RHRfa2E5aUVjX0lacENVdlZXNnlqVTgtZFlfRV9hVWdCQUF3a2JVQzVtX0R1UTZYeldZczRJMFNQZnZyLUM5ctIBX0FVX3lxTE05NDBQaE96eEJ3Q3kxWkNISnJtbmktQzhnemFPakdaOV9LVXZscUNaZkppaFZIY1phTTd6UEZ0ZFZXdmVlcXpNNWhlV3JRSmVqZjMtWWRjZVYzVTRmYXpV?oc=5",
-    "time": "12/14 16:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台股跌926點投信賣超擴大　法人：因應ETF贖回變現",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0teXBjRW9qM3c0b2lMYlI1VTdFVk9HQ1BLOFItcFp2dTJ6R2t4X05SSmUtRXJocTdiZTdSNVZlek1HN0xnMU5Pem41VXVIODBUVXV1Mld6SE05MUxaTTlMVTI2cWhGTVJjRkNtMXlmUnN6QndUQjlVazRn0gFfQVVfeXFMUDNqUTRwVE5CZ0xlLWl4cFgzcGpUTkpsTmpmbTNOdDJEUmF1VHJKU3NGMTlOWXBCVXlYQ0hhQlZSbmkwUmFLcDU3WU5tVi14R3Y3MlhKd3pKMEo0MGxQcm8?oc=5",
-    "time": "12/14 16:00",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "江國中｜ASIC首度超車GPU！聯發科、世芯、創意三大天王怎麼選？還有這檔列入觀察名單- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hNG5pTExUc0VJaVBxclpFUUtWaWd0YXhnTjJLZDlUZ2hKNHZ1dmUyUUlRNHJkWHBZQkktLTV0bDZWX1hWbnRGYXpscUIyeWo5S2RLR1hSRFRCMWlvdUow?oc=5",
-    "time": "12/23 09:56"
+    "title": "台股兩天狂殺逾2,000點 輝達遭降評、晶片禁令夾擊 AI 大軍",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9957190",
+    "time": "12/23 10:47"
    },
    {
     "category": "大盤/產業",
-    "title": "台股早盤跌逾200點失守五日線！高價股一片綠油油 記憶體逆勢抗跌",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9956939",
-    "time": "12/23 09:22"
+    "title": "台股挫逾千點！38K關卡失守5、10日線全丟- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kVnk3dEd2MWxMUnJQV3gtZEFiUDR0U3F4OFNoM3J4Q2stNEJPV0ZILUtfcUR5WTF1a3UzQXUxaDB0dEpRNGx5T2U3YWVrLUx2azhFYjVOYXdGbW5NdnZz?oc=5",
+    "time": "12/23 10:23"
    },
    {
     "category": "國際/總經",
