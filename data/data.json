@@ -1666,8 +1666,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-23 11:51",
+  "updated": "2026-12-23 12:53",
   "items": [
+   {
+    "title": "台股重挫散戶瘋撿便宜！「這檔」盤中零股狂掃逾906萬股",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9957359",
+    "time": "12/23 11:44",
+    "category": "大盤/產業"
+   },
    {
     "title": "外資又想跑了？台股千點殺盤兇手現形專家揭1警訊：這波洗刷恐未完- 證券",
     "source": "工商時報",
@@ -1718,18 +1725,25 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "《台北股市》玉山投信看2027年 AI價值驗收、瘋牛變慢牛- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95LTZyZnJHTEl3Rm14MUx0WkFsU1JJLWhwVVd0R2FLQlZXbGdfTHlHMHNtODRXOGJPVnBLUzhpYjFUUF9ERTY3Y2hLMThzZXRBSjd4N3Mza3FmcDZsd0xN?oc=5",
+    "time": "12/23 11:13",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《盤中解析》台股暴跌千點月線再失守電子權值遭血洗- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tMEFlUFR1M0UtQVNtMDR2XzVGbEZXX2xRV0dSazFKeGZmNm8xUks4TF94bUJjRndUc1Q5bE5XZEE2LXlQcV9CcGQyMWNZZkUyM3hzRm1kcmVvc1JPVjBv?oc=5",
+    "time": "12/23 11:12",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台股盤中重挫1300點後跌勢收斂暫失38000點關卡| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pOGl1N1V5aENTU1pFYTZRNWliX1hmcnFISXNuUXViVUFpZzZPVFNneHh4M0dpMV9KZHVxNEpfNEZaWWNUTmliYUw3RVV5NjZZYS16cDh2UDFXRTM4VFE?oc=5",
     "time": "12/23 10:59",
     "category": "大盤/產業"
-   },
-   {
-    "title": "台積電鳳凰城廠效應南擴10家供應商布局1.5小時車程外| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xMm5RaDJaWHdoM3VNRmU4aDZDdFoxYVJ2VUxYLTRDdVN6bkd5RXFqS1Vxb0hDajIxLUU4bVoyS3Q2bWwtNmV4UWFLa1FCUjVuazF6Qmw5bnhQdWRySkE?oc=5",
-    "time": "12/23 10:51",
-    "category": "半導體/AI"
    },
    {
     "title": "台股兩天狂殺逾2,000點 輝達遭降評、晶片禁令夾擊 AI 大軍",
@@ -1816,6 +1830,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "美股｜AI硬體失寵美能源股、零售股成資金避風港- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jUVl0bjY2bkVmNGFCbEVsVHdKdnRjWGdWeVRVeHE4aFZBRk5wYUNLeWZzdVhiX1ZSWWVyR3VhZ1g5TWpPYXhOQW55RFVoVEVCNnQzT0ZTb0ZYNlpXcGtB?oc=5",
+    "time": "12/23 09:32",
+    "category": "國際/總經"
+   },
+   {
     "title": "台股早盤跌逾200點失守五日線！高價股一片綠油油 記憶體逆勢抗跌",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9956939",
@@ -1827,6 +1848,20 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NRkxQMVVwTGxwa1VSQTUzcThkb3VnX1phdWxsQ0FKSWN0VGlzS2loZW9CYmtJMnVma2gyUFlqbVFQZVRrcHRvTl9fUXZNb0pvWHJpRDhkTnRwOGUxbHc?oc=5",
     "time": "12/23 09:19",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《美股掃瞄》3大利空、1變數美股收黑AI股晶片股慘兮兮- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sM3I0RFh5bnFlLWNFRGV5dzU0YllzLWFGNURJaVk0bnBuckNpb3o1NXhTNXl6RjB4UTlmLW5FcWJuMktLUmJhS2gwbUpxTnBSU2xvNDNBSHRqTXFDcXJZ?oc=5",
+    "time": "12/23 09:18",
+    "category": "國際/總經"
+   },
+   {
+    "title": "台積電鳳凰城廠效應南擴10家供應商布局1.5小時車程外| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xMm5RaDJaWHdoM3VNRmU4aDZDdFoxYVJ2VUxYLTRDdVN6bkd5RXFqS1Vxb0hDajIxLUU4bVoyS3Q2bWwtNmV4UWFLa1FCUjVuazF6Qmw5bnhQdWRySkE?oc=5",
+    "time": "12/23 09:16",
     "category": "半導體/AI"
    },
    {
@@ -1879,6 +1914,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "黃仁勳再喊美國晶片稱霸全球 盼AI技術市占高達9成",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pM2FLUTRYTlpiNzJkUFVwZVpkdFpreXhiNzdiQmtXQ2FWVU9uekdDSi1iVE01MWdQNExvak42NXNMMFdCM1VLSjhaSGxxRENKWnNoVjlzdnFOSUJ2SDZR?oc=5",
+    "time": "12/23 08:18",
+    "category": "半導體/AI"
+   },
+   {
     "title": "台積電ADR挫3%台指期夜盤跌334點台股關注AI權值股| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fbVpVODVCV0hTblo1ODJkT0JsVGx6Q0psQTdfelR1NnpPNlBLOVFpbWI4T0hXdmhiVlFVSnNhUTJFRmRCTS0zVm1RcDJSdHlhSEN0dUo1V2ZWSUppYXc?oc=5",
@@ -1905,6 +1947,13 @@
     "link": "https://money.udn.com/money/story/5607/9956815",
     "time": "12/23 07:41",
     "category": "國際/總經"
+   },
+   {
+    "title": "Major chip-gear makers facing revenue risks from tighter US curbs on China - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5",
+    "time": "12/23 07:07",
+    "category": "大盤/產業"
    },
    {
     "title": "《美股》出口管制重創AI股、費半稀土股逆勢飆- 國際",
@@ -1994,6 +2043,13 @@
     "title": "黃仁勳揭2027年AI兩大新戰場！達發、瑞昱等台廠卡位太空算力、低軌衛星商機- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hRW84T1JGeWFMOHE1QW1aRzJtZlNrU1Q5Z3Y4RnRaU0lMTlFLZFpIQzYtSHBaNVZiNzA1VTh6VVFjQnBIbVhiVE5vSS1LZXdjSVMzc1RKQVBaaTd5UkpZ?oc=5",
+    "time": "12/23 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI股目標價遭大砍！市場警報響起外資急釋疑台積等11檔後續仍有戲- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4bnpQRWQ5eW8weGduWnlkOE9rd3ViQzJ3d1NxVEpUUE5LTzJ0QzBkbGRSZm5yTnVIZ0tMY1VNMmczYVN1SDU1NnJCSy02V3duczhkUkh5bm9HNFFCMmtJ?oc=5",
     "time": "12/23 03:00",
     "category": "半導體/AI"
    },
@@ -4123,6 +4179,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPZGktRk5zRndBQk9TTEFPRHZuVGVYblQ0QW4xcGUtWU9QdGxlMll5TUU2emJPazNVczJkTHNmdjJieDBNaUQtLXJXVXV3SlJieks5RU9QX01LcG9lUndn?oc=5",
     "time": "12/19 16:47",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "微軟加速導入後量子加密技術 因應AI威脅",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WVEdKWlkwQ1ZCdkxVdDhueDAyeHZjcHdRcV9kLVY2UU8wVW8xUFhvR0V2aGI5MWFOZ2gxbUptVzVBQnMwNkJaWkowcWxpSWg3RDFrY2p4OVloMXlVYmxz?oc=5",
+    "time": "12/19 16:40",
     "category": "半導體/AI"
    },
    {
@@ -10004,85 +10067,22 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVENkZWtwaXhDZGRpNHVrdDBuM2VTWVpRZzlicWhFUWFwTThtdk9hOGswbUdoN2lTTWdRVjh5aXpMcnVVUXlYVnNHdzF6WGNrQ0w4T3VsRVR0Y19hWlR6VlhjYW5pOXpNRDBKRlpPckVLdWxwczc2cDBsYk1lck1DLVFSc2dwRTdzeHM5N1gzTzNnZy1zamZ2cVYtSG9ObXJjV2pRb25TQi1qZC1Dc1FkRzlfZkJ5MURQd0pzTWZma3dqZU1RSy1Z?oc=5",
     "time": "12/15 01:25",
     "category": "半導體/AI"
-   },
-   {
-    "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
-    "time": "12/15 01:11",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "就市論勢／AI 基建、機器人概念股 逢低布局",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVkVrXzJiYVlVcEFKOWhVQWZNbElFemE3YWxIdTdicnBYMFloSG9IVTJxVVFKYmp3VWJBemU1NGRSRDdhdE5GMTBTMUJzZ0pEdUhhbmZCWTNWMjFsTWRzZkFGenJDSWNkanozb2ZpTHRvb0VWTkdGbVFCNnk2U2w1UdIBX0FVX3lxTFA4SXB0YkgxV1hQWHMwLUNpeHRMMTJyajdZR3NERHdoRjk1M19UZ2N1aUkyd09sUHlHWUJkQUxPMkRGZ204WW1uLW9Qd1BhcW9Ocy14Qkh5bkRrSWhDc1lZ?oc=5",
-    "time": "12/15 00:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "防機密外流三星半導體廠區禁止配戴AI智慧眼鏡- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NNTF1VWN3QVdvRW1QZ25kZUxPSHltbGt1NEVPZ0VfWFhma09oeGdNcDNqTExxbkZoTlByZGtQOUZabkR0MWkzX0h5MlJidm9uRDVKU2llYnY0YnhVSzE4?oc=5",
-    "time": "12/14 22:25",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "伺服器合規審查趨嚴 花旗將技嘉目標價大砍四成到230元 為法人最低價",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zN0RIZVpQak53R3JBdklEeFVWS2pRRzBTM1FQdmFNMkNzNGJYX05ZRThoUTB4MU8wZEp2R1B4UVBPb01IZE9CQ0ctQ3E0ZHY0VXF3TUxCblJSUdIBX0FVX3lxTE81SDhOQ1NmVF9hT0RkY3VJVURBemctbzJqM3FOMjBMb0pXNlZiZ1NHT2NjR2czUWpQV1ZEZTRLcENiTVRMYU8tLUFOZnVsWmJqVUd6NTFfWmU0ZUwzVXow?oc=5",
-    "time": "12/14 22:22",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "今日最夯股／華航受惠油價暴跌、營運成本降低 三大法人同步買超 | 市場焦點 | 證券",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2a2UxRDRoSFhoTEhXZXYwYS1vVXc4RjNPaUd2bi1tbGpNNVhWTFFWTGRXRGotcjRlcFZ2a0I2dmQ4eDUzRFdhOXhteU9aRUJkVlpvQ2pfVjFUdw?oc=5",
-    "time": "12/14 20:30",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台指期夜盤37K 多空交戰 高低點震盪逾500點",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2WFd2QXg3bmk2VHZ5ejIwLUt4YkhIVi15ZnZnLXZCSU5NcUlISS1SNk5waC1DOWtON1hRU0JlcnFhZnI4SnA0YXE1QW1TemJIRkR1QVpubzlhRm_SAWBBVV95cUxOdWNsM2RWWGxkbzltTE43ekY1cjE2cDF1OFpseXhMaXczcFNRQWRyaTdWZU5ReTNRMUV5b1U5VmtIczNIVTJyRHY0ZlhSbVZTejNMVFVTUElGS01aUUduT3Y?oc=5",
-    "time": "12/14 20:25",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "KMT's Yu declared winner of Hualien magistrate race after recount - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81RUFFZ2YzYXRpRHE1Sm5xeFBEZDczMS14S0hEUG5QWlE0MDFWQ3VQelhLbVVYZ0J4d0VIT1l2Q2c4Z09udFBmbDAtYnJ5WnBKQTk4emZ4Zw?oc=5",
-    "time": "12/14 20:11",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "TSMC expresses interest in phase 3 of Longtan Science Park: NSTC head - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xQjBUY3dUdXpkMDVMa3hCcjI2d3haWlJoNUNpNUgtX2NyR3VJdVBCalZySlZ4T1hob0FfWWZMbnBaSHVXQUh2bmRFX3VUQjl4dTNvTDVKMA?oc=5",
-    "time": "12/14 19:54",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-    "time": "12/14 19:11",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "台股重挫散戶瘋撿便宜！「這檔」盤中零股狂掃逾906萬股",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9957359",
+    "time": "12/23 11:44"
+   },
    {
     "category": "法人/籌碼",
     "title": "外資又想跑了？台股千點殺盤兇手現形專家揭1警訊：這波洗刷恐未完- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96TGJqZm1CWFBITE1TWkFXNHpySEVEVTNNYWt5U2ZIbndVVnFkSEpmb1QtVV9pZ1U2QjVMOHdGaXpoMmpQeVpFeWRKSGMtYXM0dW5raFhyV1ZpNE9fLUVz?oc=5",
     "time": "12/23 11:38"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "台股多空變奏曲！00428A指揮譜出成長、收益交響樂章- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56cDkyMDVENVhnVDQ2QnE1cnRwM19scFFIWFZvS1dYelo3eVVLUXJuTVZ2Mi01NGZjTWVDOXZuX1ZNS1lxNnFTdDk3dWJuV1lNNzBVaEhPeHlmNHV3aVFj?oc=5",
-    "time": "12/23 11:28"
    },
    {
     "category": "半導體/AI",
