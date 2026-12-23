@@ -1716,8 +1716,43 @@
   }
  ],
  "news": {
-  "updated": "2026-12-23 23:49",
+  "updated": "2026-12-24 00:50",
   "items": [
+   {
+    "title": "半導體扮引擎 帆宣明年營收挑戰千億",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9958676",
+    "time": "12/24 00:01",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "震旦行搶攻 AI 擴產商機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9958656",
+    "time": "12/23 23:58",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "智邦重挫 外資連買力挺",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9958658",
+    "time": "12/23 23:58",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "天正搶半導體設備開花結果",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/11074/9958728",
+    "time": "12/23 23:56",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "藍天要推輝達迷你工作站",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9958710",
+    "time": "12/23 23:56",
+    "category": "半導體/AI"
+   },
    {
     "title": "投信大賣3金控逾37萬張、外資買超34萬張 華南金逆勢漲近2%",
     "source": "經濟日報",
@@ -1737,6 +1772,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9958731",
     "time": "12/23 20:21",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "New Taipei police apologize after motorcyclist killed in crash - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Q0tmTkt5M2dONW9YSlU4WGNYY3ZCSE1HMzVwYV90clhoVi1vZl9vMGlfeHhOanVBMmZGdUtUWUJyM3FVYVc2Q0RpQVBLU09rdjlRNkZn?oc=5",
+    "time": "12/23 20:16",
     "category": "大盤/產業"
    },
    {
@@ -9244,13 +9286,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台股ETF規模大洗牌配息高又穩00919規模晉升第三大- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91N3c1Szg4eEhRWHRmcExwcGtsc2lGWEdlME1rdmNQQ3ZWNVhpX3RKbDRRR09OdmtYblAyMXFxWHlmbmJGMUYxZWtLTHJfR3NsaEhPMDRReGMyN0JYYlhR?oc=5",
-    "time": "12/15 17:35",
-    "category": "大盤/產業"
-   },
-   {
     "title": "勞動部發布指引企業用AI若業務未變不得直接資遣| 生活",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BcGJaLS14ei00TXRtRzh1ZGtPb3ZMbEdCdkpqb3FTdG8zWDNWSmFhR1h1YkhaRkdkUUVDN0VUQTVwZ3NDOUVuVEpVaGlaLWtlZnJJQVRIalRvaFU2aklj?oc=5",
@@ -9361,6 +9396,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TQjBkYjkzQ3JkYS05UEhBVzBmdGRQQjdWYTRfQkFSV3N6UHFCanQ5Y1l1ZFBUMnBYVzdHekx2blAzZUN1NUFlVmhzZW1UaWhEZ1A2RGZqZFd6SWxFNWc?oc=5",
     "time": "12/15 16:03",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股ETF規模大洗牌配息高又穩00919規模晉升第三大- 理財",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91N3c1Szg4eEhRWHRmcExwcGtsc2lGWEdlME1rdmNQQ3ZWNVhpX3RKbDRRR09OdmtYblAyMXFxWHlmbmJGMUYxZWtLTHJfR3NsaEhPMDRReGMyN0JYYlhR?oc=5",
+    "time": "12/15 16:00",
+    "category": "大盤/產業"
    },
    {
     "title": "AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元| 產經",
@@ -10075,57 +10117,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rT29BWFF4WVhWTk9NSmlpUlg3WGE4VHNVY3FaVXZUQTlQcXI2em9waXhNUVZTUXJiRVkxd09XdlB3LXplUjh2bzZma1FWTWdPVlVFU2pRbWdBalJYTlFn?oc=5",
     "time": "12/15 11:16",
     "category": "半導體/AI"
-   },
-   {
-    "title": "美科技股重挫拖累　台積電一度破2000元台股跌逾千點",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MVUQxamFuamFORk50OTNqYTFWQTdqbkJZM09NZlFuZkhVbnVreFhFNGtqNjJ2MFhXYWFTXzQ2ay1tY01IR0JnRUIzSmJPdzVDRWxhQ0ZUOURnQdIBX0FVX3lxTE55RWlOT0pLbmxpZDFKR2FxM1c4MFN1MWZzaW15N3h4OVhCNVJaOXVhQWx5cExiX3pYVk13Z3h4WDVwTzdvNU9ybkVDU25BbkxwOG80eHpLdk9oQ3hncXhR?oc=5",
-    "time": "12/15 11:12",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "亞洲大學AI風險管理國際研討會登場林宜敬揭示台灣三層式治理架構| 全球中央",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yelBGZ0h0aFVTUUd1RWo3ZkxvMllFMDNaUUpVWGo5elZkR2oxNWlRcFBGNXJKNVRuYk0wQXpmcllmT2VreWJYZmFpQ1puTEZnWjFvMWUxTzFTVjhNSWdiTHVhNG14UQ?oc=5",
-    "time": "12/15 11:12",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "專家：美禁令恐助攻中國AI進軍海外越南不選邊站增議價空間| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZLXR5eWVVNmxJUFhzVWFJbmdOYy13d2U4cjQtcm96RFJnanRuZU5uakdZLUw3SjBiYmtqem9DaEZqdl9KdkJqVzNmMHJKaFlvVVpYTnFOanR3ZkQ1c3c?oc=5",
-    "time": "12/15 11:09",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美科技股重挫拖累台積電一度破2000元台股跌逾千點| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PUGNOZkpwVkhnUkNncFp4X2JtbHlkeWhPRjhuTnZETEk4el9wYWFvd3E5aU5UR0hIUDRYYmMtTHpJQllDd0hESkF0SzZNSXNxMVJZem1rai1jbWdtS2c?oc=5",
-    "time": "12/15 11:06",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台積電跌回1字頭！三大利空壓境 台股接下來該怎麼操作？",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04V2pmNWhQeXdPNS1wZEJDNUZESDBHcUFnejFMaWhfQ1k1TDNvYmpPeWRlUW9jOUVldEFadE1XMTluSWRyVmZvYmRMMnY5Vzhsa3hRejZWZXpIQdIBX0FVX3lxTFAxcWxwQUlhZ1JCUjkyYVFJVnVkNnh2cXZGZkJJT0Y2Qi1QNUFwMGlpOFNIamRqMkwxWGFTNi1yTG94WDVOTGp6YnlWUkZDWW5iakYtclFUQ2JtSzRDcDYw?oc=5",
-    "time": "12/15 10:59",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI熱潮後繼無力、似次貸危機？美銀示警硬著陸- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NNUtBdDZsck4xZzE1M2VPZmJVcE56bWxtMDF5Vjd0eG5kUmRlQWlDd0xRcmlwT3dNWXBXTVFsM08xRzdNdXZnZ3h1WEVkS0YyVjB6NWxSRFJXaEdVUGQ4?oc=5",
-    "time": "12/15 10:59",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
-    "category": "法人/籌碼",
-    "title": "投信大賣3金控逾37萬張、外資買超34萬張 華南金逆勢漲近2%",
+    "category": "半導體/AI",
+    "title": "半導體扮引擎 帆宣明年營收挑戰千億",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9958772",
-    "time": "12/23 20:57"
+    "link": "https://money.udn.com/money/story/5710/9958676",
+    "time": "12/24 00:01"
+   },
+   {
+    "category": "法人/籌碼",
+    "title": "智邦重挫 外資連買力挺",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9958658",
+    "time": "12/23 23:58"
    },
    {
     "category": "大盤/產業",
@@ -10140,13 +10147,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkb1RURURRaHkybkVfZlozWjN6QWxVaGIxVDBRZ2dKLTVHTUpvVTZpeWNQOFdHVHlTMjc0c0Z6MFlOZE1hYUZsdEFOa0J4SFdsSi1MRzJ3N1V4Q180bWhZ?oc=5",
     "time": "12/23 19:16"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "AI利空頻傳台股重挫 新台幣逆勢收升2.4分",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMbUxiVjNXdFhHQjZ0Tl9SQU1vQlo0U2F6b0M3cUZIazMxRmlyRjVBaVpJdlVQMjQzWjgxY2hqVjJ0R3hHc3BKeEoyOEJIbXNEV0hSTnNJNXBzdEd0a0E?oc=5",
-    "time": "12/23 18:40"
    },
    {
     "category": "國際/總經",
