@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-24 23:49",
+  "updated": "2026-12-25 00:48",
   "items": [
+   {
+    "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+    "time": "12/25 00:17",
+    "category": "半導體/AI"
+   },
    {
     "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
     "source": "經濟日報",
@@ -1794,13 +1801,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9960625",
     "time": "12/24 22:48",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-    "time": "12/24 22:38",
     "category": "半導體/AI"
    },
    {
@@ -10157,18 +10157,18 @@
   ],
   "highlights": [
    {
+    "category": "半導體/AI",
+    "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+    "time": "12/25 00:17"
+   },
+   {
     "category": "法人/籌碼",
     "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9961121",
     "time": "12/24 23:37"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "AI 加持 PCB 今、明年產值再上修",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9961123",
-    "time": "12/24 23:35"
    },
    {
     "category": "電信/傳產",
