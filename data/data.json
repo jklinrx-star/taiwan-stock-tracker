@@ -1752,13 +1752,55 @@
   }
  ],
  "news": {
-  "updated": "2026-12-24 22:51",
+  "updated": "2026-12-24 23:49",
   "items": [
+   {
+    "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9961121",
+    "time": "12/24 23:37",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "AI 加持 PCB 今、明年產值再上修",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9961123",
+    "time": "12/24 23:35",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "威盛提前卡位實體 AI 樂觀看待未來發展",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9961184",
+    "time": "12/24 23:17",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "中華電運動轉播成果豐",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9961190",
+    "time": "12/24 23:15",
+    "category": "電信/傳產"
+   },
+   {
+    "title": "三一東林攻實體AI應用",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/11074/9961240",
+    "time": "12/24 22:49",
+    "category": "半導體/AI"
+   },
    {
     "title": "卡位PQC換機潮！這檔網安設備升級、邊緣AI助攻 2027年營收拚雙位數成長",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9960625",
     "time": "12/24 22:48",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+    "time": "12/24 22:38",
     "category": "半導體/AI"
    },
    {
@@ -10111,57 +10153,29 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10OWxzSVFLU01jQTB6QXlnV1MtWTlmZUxDN25FQUQ2bTVsbmpGb1lYdjdFLU9Nc0VadUdPUUtRV05VMm91aEFHaHd2ZlJ1azcxMnZkVDJrdklSMk9DTzJJ?oc=5",
     "time": "12/16 03:00",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "進場撿便宜！台積電越跌散戶越買「零股交易七雄」出列- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ra3U4bkY5ZGpzWlU2MnpnZnZMR3hWUlhDYllFcjhVWEJnY2taYUFlZFBEMW1oQVhtel9Td1Z2SFJIVUxXX3ZBMnlwUHNBY2dVbHd0T0Zpd1YxY2hoSVdV?oc=5",
-    "time": "12/16 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股ETF版圖洗牌！00919規模超車00878 10強排行榜一次看- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ra256WE0wUmM4YnNBRm00WDNmV3BYX0g5Xzh4UzduTGdlSEVWLVRpdU1QT3IzSXdBN1J4bnB3cmlfX0R4Z2lyTnlHRllTbjVrNkw1VUFnekxxUmFTQUNF?oc=5",
-    "time": "12/16 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股中小主動ETF 逢低布局- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qVlphS2I1QkV2YkxLVk54STZwRG1pVVp4MWFoaTRfdm0zZVVoOTZsZkMzZ3JveVhYdFMtV1BlYXlpRU1fTWZFTG1RcnpPbXlwWVNhUG93ZjU5VlBNNlFB?oc=5",
-    "time": "12/16 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "投信基金規模 主動台股ETF逆勢稱冠 11月增逾647億！",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wNlVrY1pwNF9xQ01DcF9jY0JybjNpdEVPQ3M3U2Z1TE9Gd0xObXp4R2Y5eVl1MnJpak9oUjNJY1FPQ0JJM2xsUlZOSVVBUWVhYnBnNWdjM2dLckNoejQw?oc=5",
-    "time": "12/16 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "博通再釋利多訊號！AI基建投資動能有望延續台積等11檔概念股可關注- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JWFRqdVVsTzJkVE1vYjVZN3ZCczRBeDI5TF9tMm9lUEtSQTZOZkpjanNGMF9aRnBTUTk2dTloY3JpVVJfMVdHOERuT0dMS19yX2hWTkFrNjdVdzlYeVpV?oc=5",
-    "time": "12/16 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "甲骨文資金無虞台AI鏈沾光- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XUWZfNVNEdEV5bklodG9GVDRTRUlTYmtPRDVaNFdWSXVOUlV5Z2Q1MktwXzN2U0lUbjVjX0M1N214Vktva2RicTNLRGpPMkRQeEh0eC1XZmVsVGNZY21Z?oc=5",
-    "time": "12/16 03:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
-    "category": "半導體/AI",
-    "title": "卡位PQC換機潮！這檔網安設備升級、邊緣AI助攻 2027年營收拚雙位數成長",
+    "category": "法人/籌碼",
+    "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9960625",
-    "time": "12/24 22:48"
+    "link": "https://money.udn.com/money/story/5607/9961121",
+    "time": "12/24 23:37"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "AI 加持 PCB 今、明年產值再上修",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9961123",
+    "time": "12/24 23:35"
+   },
+   {
+    "category": "電信/傳產",
+    "title": "中華電運動轉播成果豐",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9961190",
+    "time": "12/24 23:15"
    },
    {
     "category": "大盤/產業",
@@ -10171,25 +10185,11 @@
     "time": "12/24 22:37"
    },
    {
-    "category": "法人/籌碼",
-    "title": "國安基金護盤逾月台股跌逾6% 亞股日韓漲、中港星跌| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laFAyMzBVOXlWRWZYdlQ1MzhpZFI4YVl6enVqbFdzb1hmcTRKMGwyWnJxYThKS2VET2RfREVxTmUxYUxVVWxFblNsUFgtVWwyZ0Y3TU54TkdyMUZZMkE?oc=5",
-    "time": "12/24 21:26"
-   },
-   {
     "category": "國際/總經",
     "title": "升息半碼、台股震盪引爆房貸斷頭潮？逾放飆98.67億金管會這樣說- 金融",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96NzBCNFBQNzRRMjM3Nzd4NjBPc2RyNW1rTUQ2cGl5b0tSalNTVDl3WDZjd2QtekpBV3AxcWZvLWh0N1U2cnktMVd1UHVnSVNyRVdKYnJESlVMeXB3aVpj?oc=5",
     "time": "12/24 20:06"
-   },
-   {
-    "category": "電信/傳產",
-    "title": "中華電每名員工將發3萬元激勵金歷年新高| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tX0ItZ3JLMFBJT1VSN2lTcXV5RURUVlVyQndibVVsaU1SQm8xSDY3S3J1MDhXUVJaZkxVZ01LZk1yTU9SVENFa2JNa2d6WTB2elVZVjlaV1hRQ0JKVHc?oc=5",
-    "time": "12/23 22:46"
    }
   ]
  },
