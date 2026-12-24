@@ -1752,8 +1752,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-24 21:59",
+  "updated": "2026-12-24 22:51",
   "items": [
+   {
+    "title": "卡位PQC換機潮！這檔網安設備升級、邊緣AI助攻 2027年營收拚雙位數成長",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9960625",
+    "time": "12/24 22:48",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股儀表板| 關鍵字新聞",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tT3M2SVc3ZUpxcVU3bDFuY1I4QnFtZ2VaLUNCYkNoVlhadlVBTmd4QkZfSEI4dkFsdjNKSzlzMHpNLTJBR0ZJYg?oc=5",
+    "time": "12/24 22:37",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "明年本益比10.9倍，這檔實體AI+半導體擴廠雙成長股，Q3營業利益增80％逢低能布局？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9960619",
+    "time": "12/24 22:31",
+    "category": "半導體/AI"
+   },
    {
     "title": "11月營收年增98%創高！它股價逼近半年新高 AI網通、Wi-Fi 7與低軌衛星三動能助攻",
     "source": "經濟日報",
@@ -10132,36 +10153,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XUWZfNVNEdEV5bklodG9GVDRTRUlTYmtPRDVaNFdWSXVOUlV5Z2Q1MktwXzN2U0lUbjVjX0M1N214Vktva2RicTNLRGpPMkRQeEh0eC1XZmVsVGNZY21Z?oc=5",
     "time": "12/16 03:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台指期結算恐壓低收場？結算後還有三大變數法人點名它成止穩關鍵- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IMDlyZEdFZ2FmSGdSQmxLUVBkWDUxZXZocUV5cVpzZnNLYVlYaW9VSnJmeWw5MTNwZ1lKX2lNaEpINGxLcWtkUTFycGE1NlVjZVNLa3lURVpDQ2pOTFJB?oc=5",
-    "time": "12/16 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "中華電領軍創高電信三雄奮力撐盤- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zYTNDYWxfTG90QjlBeHNUN0I2eV8yLXh1OVgzSk9hTnczc0FjdnZHZXdlMGVJR1FuZW1HbWZqYjNpOEY5SW84TmFSVGVQLUw0TXFrRHlJSFRMZ0FOUExz?oc=5",
-    "time": "12/16 03:00",
-    "category": "電信/傳產"
-   },
-   {
-    "title": "台達電、廣達加碼美國投資鎖定AI電源、車用產品全球布局重點一次看- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEZHJ1Qks3OU1sTFVsTlAzV0NPakxoOHBlMjI0Nk1CTE8xcGdjanBNVDFpT1NUOGQ1aXExbzhlMl84TjAzVGE4eVBtSGNYQVRNTk1hUHFhUExHR3ZXREJR?oc=5",
-    "time": "12/16 03:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "11月營收年增98%創高！它股價逼近半年新高 AI網通、Wi-Fi 7與低軌衛星三動能助攻",
+    "title": "卡位PQC換機潮！這檔網安設備升級、邊緣AI助攻 2027年營收拚雙位數成長",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9960630",
-    "time": "12/24 21:47"
+    "link": "https://money.udn.com/money/story/5607/9960625",
+    "time": "12/24 22:48"
+   },
+   {
+    "category": "大盤/產業",
+    "title": "台股儀表板| 關鍵字新聞",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tT3M2SVc3ZUpxcVU3bDFuY1I4QnFtZ2VaLUNCYkNoVlhadlVBTmd4QkZfSEI4dkFsdjNKSzlzMHpNLTJBR0ZJYg?oc=5",
+    "time": "12/24 22:37"
    },
    {
     "category": "法人/籌碼",
@@ -10169,13 +10176,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laFAyMzBVOXlWRWZYdlQ1MzhpZFI4YVl6enVqbFdzb1hmcTRKMGwyWnJxYThKS2VET2RfREVxTmUxYUxVVWxFblNsUFgtVWwyZ0Y3TU54TkdyMUZZMkE?oc=5",
     "time": "12/24 21:26"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "耶誕節送大禮！台股今年市值暴增 每位股民今年帳面平均仍賺210萬元",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9961157",
-    "time": "12/24 20:45"
    },
    {
     "category": "國際/總經",
