@@ -1752,8 +1752,50 @@
   }
  ],
  "news": {
-  "updated": "2026-12-25 02:46",
+  "updated": "2026-12-25 03:44",
   "items": [
+   {
+    "title": "1/14登場！台積電法說3焦點受矚- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05Mkt6YjFXSHVkblc3Z0NYekF5ZHhVLS1ENTg3XzI1MjNnZndYU1VaeE5VRGZxUzVTMWpibTRUNzVLWUo0OTNYTFZOOU9vb2JRM3BQTG1aRDk4LTJSVXhN?oc=5",
+    "time": "12/25 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "奮力一搏收復38K 台股衝刺馬尾行情- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVZlk0R0F0U0ExbDRVd2NIcDVETGZOOE5WUVlkb2w4Qk0zb3hRRkgwaDZaWndXcDFpY18zTE5feEJsRVpOLWhubGdwY0JENVNQTXMxNWtEQU9DdFdTME5J?oc=5",
+    "time": "12/25 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "國安基金進場台股相對抗跌- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zemVOTi03Y0VfblNGQk5vNkRvUlI1SlNBM2oxa2VEU3dpUXA4RUhDNFVDZmhjS3FYWkxjQmptX1JoMjdWMkRSMHdJa3VnVXhvODAySXBfMkVZejBMWVNZ?oc=5",
+    "time": "12/25 03:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台股基金今年來績效大洗牌- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRjVGWHdEUHBQTS1iMUFGZU1sb1pmV0FtMWJTZFZqblJzcV9URXpnTkd0aU5DT3NBZGg5djJXNnc2MGJZamlkWFlNZEp1b1JSaG1OTE93NVVXMzFrcklR?oc=5",
+    "time": "12/25 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "大都會投信：台股中長線不看淡- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYWN6QVZKRXJtUGxxSlMwUlpRa2FlVEZ2Q2JtODFUdTdKOUJEamVfclZCdHFqQm1rTFI0ZUlTVlBWUHpaTmQya3JabVAyMG1iNlhHb1VOeWt2c0VSQUww?oc=5",
+    "time": "12/25 03:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "輝達信用評等調降台股靜待止穩- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYQlJqOU1yU2JrS2xaVW1scjRtUzBxOGRQVFBrZFlfMnc4QmtHcmh2ZU1XQVRRendvbzF3OFk2SGFzRVoyb2tfaG01RE5PdlJCb2dLLXhPY1VtYjdYZzVr?oc=5",
+    "time": "12/25 03:00",
+    "category": "半導體/AI"
+   },
    {
     "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
     "source": "經濟日報",
@@ -2165,6 +2207,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9960072",
     "time": "12/24 13:11",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "中美貿易休戰晶片戰仍在台AI供應鏈迎合規新挑戰- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PeTV5WHhPWjItUExSRU81dkF3SDlRelBUYlk5ZjRuclNFV1VjUVJTUlFQYm00dktlUTBNaGdpTzU5Q0lTOGhBSkxCdHZQUHNTcWJ1VnBFQXlkRDBkTnlB?oc=5",
+    "time": "12/24 13:00",
     "category": "半導體/AI"
    },
    {
@@ -10104,71 +10153,29 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
     "time": "12/16 07:09",
     "category": "半導體/AI"
-   },
-   {
-    "title": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWlmemZEMVhoUWpvZ3lXaVkwbm1ETUZRSVFLUmdMUTNzbkR6bEh2WUt2cmZaQm8ybHM0ZjRSa3RPZGNwMWRiX0RSSVNKTHdOVzJvc2R4eVNFUW1ScjJyUUVaSUQ0ZXdOWm52WVhUbUlmbmo0Z1M0X3BHMjNXdVI0NzFaUndrc2Z2NGNvcFZ1Z2ppX3Z3WEZKREdRVHphR24zbkZQUk1TVHdMNlA0MlE?oc=5",
-    "time": "12/16 07:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWlmemZEMVhoUWpvZ3lXaVkwbm1ETUZRSVFLUmdMUTNzbkR6bEh2WUt2cmZaQm8ybHM0ZjRSa3RPZGNwMWRiX0RSSVNKTHdOVzJvc2R4eVNFUW1ScjJyUUVaSUQ0ZXdOWm52WVhUbUlmbmo0Z1M0X3BHMjNXdVI0NzFaUndrc2Z2NGNvcFZ1Z2ppX3Z3WEZKREdRVHphR24zbkZQUk1TVHdMNlA0MlE?oc=5",
-    "time": "12/16 07:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "美股｜道瓊大瀉786點 輝達再跌3.6％ 台積電ADR下滑1.79％",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZHNTdV9fdUtTT0prZ1RycEkzeHR2YmlMQ1gxS0E4ZkplVW5tekhMTGVBdkZlaGlyX1Q5cXNMb3QtV014LTUtYldXUjdQSmRLSjd3RjEyblc3Y2U3SG40?oc=5",
-    "time": "12/16 06:45",
-    "category": "國際/總經"
-   },
-   {
-    "title": "紐約時報擴大與Google合作授權AI產品使用新聞內容| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85aTRBQjBtd2s3WXdWbFFyZUJtcTh3bzFyRkNwTDNONmNEa01YNEdBcGIyc2lPSjluVWNFUnFTdVdHcE4zY09rT3NjVW5ZTGp0U2lZLWRCUVkwdUMwZUE?oc=5",
-    "time": "12/16 04:56",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Lutnick blames Biden as US senators scrutinize his China chip record - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5",
-    "time": "12/16 04:42",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Watch Absci Plunges After Hair-Loss Drug Made with AI Disappoints - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelNDUnFXb3NXaE56bjRFcFJMWHR5MmlaX0NOaHB0cmJOUTVkQ0dkVWd1bDVoeUJFMHNfVmNMVzBRc25aTG5GcHhVZGl5YTg2aExWcTNLVTFGLVRPTjdiU2J1UUVVR0Q4V2liMjlOUmhxR3haTFFyc0hpLTBUelF0UDRqYUx0UkcxLTBoYWptMWdBN0Raa2pRZ212UmxzbzRUeWpHSFNsZ2I4ZnZOMWc?oc=5",
-    "time": "12/16 03:55",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "金融時報：輝達售亞馬遜AI晶片給予最長1年付款期| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43MDhhelJYR0RWT0dzYWlKbWFLVzJseEFjMUU3Z1ZqX1B3aUhjYXNCYmtpMjlyYzV2RzB0c09sc3dxa1lHaWNER2RWemh3RW1fSUJhRTk1d2Z4SmNHeG4w?oc=5",
-    "time": "12/16 03:41",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
-    "category": "法人/籌碼",
-    "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9961121",
-    "time": "12/24 23:37"
+    "category": "半導體/AI",
+    "title": "1/14登場！台積電法說3焦點受矚- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05Mkt6YjFXSHVkblc3Z0NYekF5ZHhVLS1ENTg3XzI1MjNnZndYU1VaeE5VRGZxUzVTMWpibTRUNzVLWUo0OTNYTFZOOU9vb2JRM3BQTG1aRDk4LTJSVXhN?oc=5",
+    "time": "12/25 03:00"
    },
    {
-    "category": "半導體/AI",
-    "title": "AI 加持 PCB 今、明年產值再上修",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9961123",
-    "time": "12/24 23:35"
+    "category": "大盤/產業",
+    "title": "奮力一搏收復38K 台股衝刺馬尾行情- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVZlk0R0F0U0ExbDRVd2NIcDVETGZOOE5WUVlkb2w4Qk0zb3hRRkgwaDZaWndXcDFpY18zTE5feEJsRVpOLWhubGdwY0JENVNQTXMxNWtEQU9DdFdTME5J?oc=5",
+    "time": "12/25 03:00"
+   },
+   {
+    "category": "法人/籌碼",
+    "title": "國安基金進場台股相對抗跌- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zemVOTi03Y0VfblNGQk5vNkRvUlI1SlNBM2oxa2VEU3dpUXA4RUhDNFVDZmhjS3FYWkxjQmptX1JoMjdWMkRSMHdJa3VnVXhvODAySXBfMkVZejBMWVNZ?oc=5",
+    "time": "12/25 03:00"
    },
    {
     "category": "電信/傳產",
@@ -10176,13 +10183,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9961190",
     "time": "12/24 23:15"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "Taiwan Semiconductor Manufacturing Company Limited (2330y.F) | Stock Price & Latest News - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1U29JR1NRdm9ZT21QblFQQzNaMjZaRENrcG8tdFZjRDVqS05ncmFuZ3VZNFRLRGtIaUtVVnNGbXpNcFRnU1M5bkhvZXEtNGNFNUNhUEhTM2VhdzRMSjBNTHBDd1lWbVBjd3JNR2JVUQ?oc=5",
-    "time": "12/24 22:51"
    },
    {
     "category": "國際/總經",
