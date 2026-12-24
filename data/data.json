@@ -1752,8 +1752,36 @@
   }
  ],
  "news": {
-  "updated": "2026-12-24 17:52",
+  "updated": "2026-12-24 18:53",
   "items": [
+   {
+    "title": "12／24台股雷達｜資金歸隊所羅門、奇鋐強勢表態原因一次看- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQlVGNnVTRElGU2xMd0RucnhXejNDSTdSREtHYzllb3FrSUgtdFN6WjhFWC11WWFUSGROa3NKWGpTbWhjcGZ0SE9BamYtN0tJMVMyVTgxZWJtVkh0UmFV?oc=5",
+    "time": "12/24 18:39",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "高盛揭量子運算四大共識 看好鴻海、信驊",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9960942",
+    "time": "12/24 18:13",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "美國擴大晶片出口管制輝達中國業務添變數| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSS1RclZqdng1MzJRZUFEb29MNjlSLWlpREo4aTByWXpMRThUdm80WHplTW9lMl9ZNW9jNFVSUFUtNWdnRGZYUk5oYkpKXzNLX1hwQkRJSzNCQjJReDZF?oc=5",
+    "time": "12/24 18:06",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股指數重返3萬8 投信警示：量能不足仍須留意短線震盪- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XdzlWcnVrUXR5VFM3bTloWnY4UjZMUU1WYmFBenM4RWtKZ0pVOEMzVXFfcl9mWjRSLXh6UEl1dDJPUFpKSWROUl9kZjdySWdIaXJCb0U3MThINElmTnpN?oc=5",
+    "time": "12/24 17:30",
+    "category": "法人/籌碼"
+   },
    {
     "title": "川普：晶片來自台灣 台積電市占近100%",
     "source": "中央社",
@@ -1774,13 +1802,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtcHB5YXA2V0tTU2ZCTk1IdWRPVnRoYU1heGRxSnJyS0Zjajc3Y2hFcnJEUXdIMmVRb0ZnSlBoazFnUFNkQk83Z2xmLTFVa0t6NTViWVR3MFVTbUZKZEM4?oc=5",
     "time": "12/24 16:39",
     "category": "大盤/產業"
-   },
-   {
-    "title": "蔡易餘：台積電設廠千載難逢 營造嘉義黃金10年【專訪】",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kVXl5SHpHZklMWnVvQVN3TWxPY3VkR3Q1dEw1Y0ExU3VZMkkzd3d1V19VSmVHbDRtTzZaNHVvblg5YkVRVVNrandoWXQ1Y05WelZmY1NoMmp1aUFNT0lF?oc=5",
-    "time": "12/24 16:16",
-    "category": "半導體/AI"
    },
    {
     "title": "台股上市櫃周線翻黑！五大權值靠鴻海獨撐 華芸周漲65%、信驊重挫22%",
@@ -1837,6 +1858,20 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SYUJGRUNMRF9zdXd0UUdKS3dvWGpJUnlPU0hsc3J3LTdsNVQwd2JKYWplOXlISU5tQVl4WVV4STYtNnA2WE9FQVIxSlZseTVuQkhsNzZDemQ2Z3BXaUE?oc=5",
     "time": "12/24 15:10",
     "category": "大盤/產業"
+   },
+   {
+    "title": "《國際產業》手頭現金太多 SK海力士砸百億美元投資AI、半導體",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuanAzN1pZU1ptd0ZLWTVBbHVfcF9xeEVTSk12bEV6SUZNalNFZjcwa0ZzZTNZc3hIT2dHVWRSZW02cURQTEpsM1g3QUlsTHRWcndvRFd3S0U5YXFUSjJF?oc=5",
+    "time": "12/24 14:57",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "蔡易餘：台積電設廠千載難逢 營造嘉義黃金10年【專訪】",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kVXl5SHpHZklMWnVvQVN3TWxPY3VkR3Q1dEw1Y0ExU3VZMkkzd3d1V19VSmVHbDRtTzZaNHVvblg5YkVRVVNrandoWXQ1Y05WelZmY1NoMmp1aUFNT0lF?oc=5",
+    "time": "12/24 14:56",
+    "category": "半導體/AI"
    },
    {
     "title": "蔡易餘：台積電設廠千載難逢 營造嘉義黃金10年",
@@ -1921,6 +1956,13 @@
     "link": "https://money.udn.com/money/story/5607/9960190",
     "time": "12/24 13:41",
     "category": "半導體/AI"
+   },
+   {
+    "title": "China Stages Maritime Drills East of Taiwan to Show Jurisdiction - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2VmUjFYc2FFenV6d2I2cHFZVldqbzdBUTgwOVo4Q0R1QzItb2ZZNVIwdUY3aFREVnB0R2VxWjI2M0d6NjllYnFwQ1hOU1FjRC1lRERfT0ZvVUpBUHM0aGJjTFlDVHl1WVdCa2pORHNIOXhMN05qNEFpSlNSWTI5aWdzRDhRcEdSTGFRYmliZFR1M1IyemdkSHdYenlHXzVQTkpETXpLQnJqSkFuVWNFcnYwRWZRdw?oc=5",
+    "time": "12/24 13:41",
+    "category": "大盤/產業"
    },
    {
     "title": "《半導體》AI最大贏家竟是詐騙業？威盛董座陳文琦點名兩大產業迎巨變- 證券",
@@ -10111,71 +10153,29 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5heV8wbmpDbkpNYnQzVEY0RE16bkFZMVZyOS1CZElBaEdVcE5vU2hYUHZubUJUVnRmMVMwSGxvWFB2QlhwNGJSck42WTVqV2NBMTJ1T1FNOHo2aUhJd0hz?oc=5",
     "time": "12/15 21:27",
     "category": "半導體/AI"
-   },
-   {
-    "title": "AI淨零／沃旭取得大肚1號840MW開發容量規劃透過CPPA售電| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yN3N6NGh1MmZwZWc4akpaRklYSkpySmlpM2t3R1d1VTQ4bFAzUFBnYU9pc21CMDlCS21LcUplbDl2SFZtRUJEYTdDYV96MTZhS0tERXloekgtSzNDNmc?oc=5",
-    "time": "12/15 20:57",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Taiwan issues workplace AI guidelines, clarifies limits on layoffs - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFNktXeHJUWUpwVGUzRnIzbzNIT29zb01hMDVueVF4WEppLU9ncl9xdlNaWFR1YUlwY1pfY0F0azFycEtOLU8zZ3U4OXI0OG9rYWNpbnF3?oc=5",
-    "time": "12/15 20:56",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "鴻海砸逾46億元取得台灣和暄綠能全數股份布局綠色能源| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96SHJkWGRIUVNSX0I1NEtTcmdqenVaUld2NDRfSzNxa2w3YkRaNDNNdHk2Q3ppUVBCWkEweWpwNjNwMVpXbzU3dUVpZTlQako5MTItbHlDVGFQb1VIWWc?oc=5",
-    "time": "12/15 20:56",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "共和黨議員敦促川普政府 擴大限制中國取得美國AI晶片",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYWFiejc4dGZvc0tQU0JpT0tybElLMjJWNWpTNGtPbTB2TFk4cDRUZnFFMDR0N0haZlFqSVhOTmdmbGpybGFrQnlsYjFZS1RxRnlkdUUtVThMRFFVVEl3?oc=5",
-    "time": "12/15 20:09",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "今日最夯股／正達爆量逆勢衝漲停 外資獨買有何消息？ | 市場焦點 | 證券",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YY0RQN25XQ0c1czlfN3NrenRFeXVwYzhHSUFnRTdFQVNPemJWd0NDNzdtN2RKYTFFaEIwYVppdnUtYm9vcEd4cHRqSG9WZVo3aUdkVGpfVVdhUQ?oc=5",
-    "time": "12/15 20:07",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "英國17日發布10年計畫 重點推動可信賴AI",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1MVF0ekZtMDJLZEw2dkd3dU9aYWtwM1hieFVfRHdUU3B0QVVLYmVyMjAtbEFOY0NuUVRQTWpBUnkxWUdObWV1TzdDeGpZZWFZT1RwLXV3NmZHMU9lcE5J?oc=5",
-    "time": "12/15 19:58",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
-    "category": "半導體/AI",
-    "title": "川普：晶片來自台灣 台積電市占近100%",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nckI0NnowTUJ5cmRQWjZoUmVfZjl0MEJrUHluam1zT3hfckpYT1EyT3pDc1BnZmh0bV8tWVNCUHkza19yQ2JGdUxKdHREZ1l3UWJOeWIydlJfVGc?oc=5",
-    "time": "12/24 17:09"
+    "category": "大盤/產業",
+    "title": "12／24台股雷達｜資金歸隊所羅門、奇鋐強勢表態原因一次看- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQlVGNnVTRElGU2xMd0RucnhXejNDSTdSREtHYzllb3FrSUgtdFN6WjhFWC11WWFUSGROa3NKWGpTbWhjcGZ0SE9BamYtN0tJMVMyVTgxZWJtVkh0UmFV?oc=5",
+    "time": "12/24 18:39"
    },
    {
-    "category": "大盤/產業",
-    "title": "台股擂台／「股市軒昂」張嘉軒：台股有機會挑戰4萬點 台林後勢有望攻高",
+    "category": "半導體/AI",
+    "title": "高盛揭量子運算四大共識 看好鴻海、信驊",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/123397/9960745",
-    "time": "12/24 17:08"
+    "link": "https://money.udn.com/money/story/5607/9960942",
+    "time": "12/24 18:13"
    },
    {
     "category": "法人/籌碼",
-    "title": "三大法人買超台股246.59億元",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9960481",
-    "time": "12/24 15:22"
+    "title": "台股指數重返3萬8 投信警示：量能不足仍須留意短線震盪- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XdzlWcnVrUXR5VFM3bTloWnY4UjZMUU1WYmFBenM4RWtKZ0pVOEMzVXFfcl9mWjRSLXh6UEl1dDJPUFpKSWROUl9kZjdySWdIaXJCb0U3MThINElmTnpN?oc=5",
+    "time": "12/24 17:30"
    },
    {
     "category": "國際/總經",
