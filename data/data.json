@@ -1752,8 +1752,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-25 06:44",
+  "updated": "2026-12-25 07:39",
   "items": [
+   {
+    "title": "台股破底翻、AI多頭回來了？14檔甜甜價名單曝光 專家卻提醒明年恐再探「這價位」",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PanFtZnpXQTRCU0t1LXZuTlgwYmFnZnUwVHNCUVlzRGVJUlR5bGtLc3lJZzFucUlxZW03eXBJbUNHRTljY3ZxUTV2YkFHaDNlc3NjVTZkWlBldENwc2hz?oc=5",
+    "time": "12/25 07:18",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台積電2030年綠電缺口恐近百億度！大立光也喊難買企業搶簽30年長約還嫌不夠- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wdjllbmxzaEVjOGFtQW1ELVN5S252VXFFSTBTNG1XdTRLZXN0SjUydVgzbVZ2bEpPa09MalhFeDVnQnY0X3RnSldkSWdVenVNS2t3TU5jYU5zZU8wYVpV?oc=5",
+    "time": "12/25 07:08",
+    "category": "半導體/AI"
+   },
    {
     "title": "台股拚重返40K 先過「升息、美債、晶片法」三關",
     "source": "經濟日報",
@@ -10139,23 +10153,16 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWa1A3cjZ0ZjZuQ3ZOWnNpZXk1bjFMbktsbFVXSDBzU3hUUXZCVHBaRE91NEhEZ0xUNUJaVVhuWWVlVDRwV0VkNkVKR1hQT1FHQS1PTzdrRzM2dw?oc=5",
     "time": "12/16 08:06",
     "category": "半導體/AI"
-   },
-   {
-    "title": "《電零組》川寶四大布局全數到位PCB設備、半導體光罩動能雙引擎- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HaHRhbE5sSG1KTDZnM2lQUnQ5eHo0XzR1NHJtVDJvMGFpbk90RGxMMVF5NmdZNWpxN2RQN0FmbkVZenpTaFpPaUVqMUxmVFFVblRzd2hzRFlXVjdyZ2hJ?oc=5",
-    "time": "12/16 08:03",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《基金》台股明年EPS成長率上看兩位數 逢低布局中小主動式ETF",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xdWxOUnFpb0liMXBEWkVWYkIwM2tTT3JnSkpadldGUXlSRzdRdVhqV0xsNURvS19XX3NrWVgtVm52SVZMdGZqaldBblZhSklKNG1MOHF5S2o0ZFo2b040?oc=5",
-    "time": "12/16 08:02",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "台股破底翻、AI多頭回來了？14檔甜甜價名單曝光 專家卻提醒明年恐再探「這價位」",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PanFtZnpXQTRCU0t1LXZuTlgwYmFnZnUwVHNCUVlzRGVJUlR5bGtLc3lJZzFucUlxZW03eXBJbUNHRTljY3ZxUTV2YkFHaDNlc3NjVTZkWlBldENwc2hz?oc=5",
+    "time": "12/25 07:18"
+   },
    {
     "category": "國際/總經",
     "title": "台股拚重返40K 先過「升息、美債、晶片法」三關",
@@ -10169,13 +10176,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9961338",
     "time": "12/25 04:09"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "1/14登場！台積電法說3焦點受矚- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05Mkt6YjFXSHVkblc3Z0NYekF5ZHhVLS1ENTg3XzI1MjNnZndYU1VaeE5VRGZxUzVTMWpibTRUNzVLWUo0OTNYTFZOOU9vb2JRM3BQTG1aRDk4LTJSVXhN?oc=5",
-    "time": "12/25 03:00"
    },
    {
     "category": "大盤/產業",
