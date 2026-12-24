@@ -1752,7 +1752,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-25 05:38",
+  "updated": "2026-12-25 06:44",
   "items": [
    {
     "title": "台股拚重返40K 先過「升息、美債、晶片法」三關",
@@ -1809,6 +1809,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYQlJqOU1yU2JrS2xaVW1scjRtUzBxOGRQVFBrZFlfMnc4QmtHcmh2ZU1XQVRRendvbzF3OFk2SGFzRVoyb2tfaG01RE5PdlJCb2dLLXhPY1VtYjdYZzVr?oc=5",
     "time": "12/25 03:00",
     "category": "半導體/AI"
+   },
+   {
+    "title": "China launches maritime enforcement east of Taiwan - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
+    "time": "12/25 00:41",
+    "category": "大盤/產業"
    },
    {
     "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
@@ -2361,13 +2368,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hSFVzelJEOHQxdWdCcjRDT2RqSTkyMWgyV2tWdGlJSFh6UWh5YkJsMlV1TFFYb184a3N3QUxJMzI4aWxQclpFVE9jcWtzLV9RMm1URnBIUTh1UWljWi1R?oc=5",
     "time": "12/24 10:20",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "China launches maritime enforcement east of Taiwan - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
-    "time": "12/24 10:13",
     "category": "大盤/產業"
    },
    {
@@ -3139,6 +3139,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RUDEzWXYzUUZDdmNuNFV2NnlXd0VUVEpEZmpUMi1kbXFHTUtCRURvNUl5YVVmaFQ4aGlrN0FlTHJzc1ZDMUgxNnRPREJwa2RSLWpPTHVfT1pWM1Jzblk4?oc=5",
     "time": "12/23 11:38",
     "category": "半導體/AI"
+   },
+   {
+    "title": "President Lai appoints new military strategy advisors - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOV2tCQ1VIYlNsNXBQQWVJbjNXNVZ4YUo4eUQzczVBVGFZOGM4ZEE0d01TMWp2Q3JSY2tnVEdCUkc5TWdvbzlNQ2gtQm9KQnVQZF9HNmNjZw?oc=5",
+    "time": "12/23 11:37",
+    "category": "大盤/產業"
    },
    {
     "title": "台股第4季回檔藏契機 瀚亞投信：掌握2027年首季反彈機會",
@@ -9364,6 +9371,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "TSMC's most advanced processes to remain in Taiwan: Minister - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EWUE3MEgtMW9KQUFBQnZaMmlILWJid0U4R0daRmhrU3FIcGVSQWdqSDFIT1FQWHVqR0xRSFNfNXo2cUI0RktYWFB5eTV2eG5IWVRIQlpPWQ?oc=5",
+    "time": "12/16 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台鋼集團 AI 光通訊生態系發表會 聯光通全面推進產品線",
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZ0QwREJFOS0zaTlLUU5MUldqM3huSmRoNUo5UERSRUkwNHU3V2lra2tDVEFfZHlpN2lQbzhvN2dya1I4VXJJTlJjMTFpRTRsU0RSSEg3NXdoZ9IBX0FVX3lxTE5YcXpXRWE0aHFEUGRxc2tnTldoZ2xSZEQxNGtfZndVdTZFbUFqUjhlMm9ONlFzLVNrRk1aNDJBYXBxTDNoOFFkREg5Mk5qT3BVYWZvc0VJZ1hOZ05rNi1z?oc=5",
@@ -9460,13 +9474,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EdTdCU21vVGFjd045UkNhT1JPVWJaa1ppbk1MQ1lXSHE5dElIODRVc2ZVYmJQZV9Ca0VodU5FRHpzUU9WS2FOVzhydDVEVm9ON1V5YkxhbTFfLU5xdEM4?oc=5",
     "time": "12/16 15:11",
     "category": "半導體/AI"
-   },
-   {
-    "title": "TSMC's most advanced processes to remain in Taiwan: Minister - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EWUE3MEgtMW9KQUFBQnZaMmlILWJid0U4R0daRmhrU3FIcGVSQWdqSDFIT1FQWHVqR0xRSFNfNXo2cUI0RktYWFB5eTV2eG5IWVRIQlpPWQ?oc=5",
-    "time": "12/16 15:10",
-    "category": "大盤/產業"
    },
    {
     "title": "吳政忠：無人化產業是台灣未來大機會如1980年半導體| 產經",
@@ -10146,13 +10153,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xdWxOUnFpb0liMXBEWkVWYkIwM2tTT3JnSkpadldGUXlSRzdRdVhqV0xsNURvS19XX3NrWVgtVm52SVZMdGZqaldBblZhSklKNG1MOHF5S2o0ZFo2b040?oc=5",
     "time": "12/16 08:02",
     "category": "大盤/產業"
-   },
-   {
-    "title": "《電零組》聲學大廠齊拚AI 致伸、美律結盟- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3YlhvOWtVaFNDcHk5dVNLSmxEbFF6YXNmcGRTUlE2elhGczhCQ29sVTNOaG1lTWJDMUNNUnFFcUhhVHVodzFYQjhPRkcwcGVWcVZVaE0yR2F0aGdQNnZr?oc=5",
-    "time": "12/16 08:01",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
