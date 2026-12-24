@@ -1752,8 +1752,50 @@
   }
  ],
  "news": {
-  "updated": "2026-12-24 19:47",
+  "updated": "2026-12-24 20:56",
   "items": [
+   {
+    "title": "國安基金護盤成績單出爐台股跌逾6％ 淪亞太後段班- 金融",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XeEtsYUV4VHFYMlh5cHRFczhISzBCbHZlcXpPU3JOZkhYWDBtRUJxc3dXOENDZVBwYzMtTkxmNU1CQThlTzhnX0VPOWZtanI0RU0wS1lTeWw5SXBPOGI0?oc=5",
+    "time": "12/24 20:43",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "AI資料中心催生新商機！六軸精密定位、光學對位成設備業新戰場",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9958493",
+    "time": "12/24 20:25",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "今日最夯股／正新漲逾8% 外資連買五日有何利多？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9961041",
+    "time": "12/24 20:08",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "升息半碼、台股震盪引爆房貸斷頭潮？逾放飆98.67億金管會這樣說- 金融",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96NzBCNFBQNzRRMjM3Nzd4NjBPc2RyNW1rTUQ2cGl5b0tSalNTVDl3WDZjd2QtekpBV3AxcWZvLWh0N1U2cnktMVd1UHVnSVNyRVdKYnJESlVMeXB3aVpj?oc=5",
+    "time": "12/24 20:06",
+    "category": "國際/總經"
+   },
+   {
+    "title": "今日最夯股／緯穎開高走高 投信連買有何題材？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9961019",
+    "time": "12/24 20:02",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／文曄納入00919成分股 AI 資料中心需求添動能",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9961017",
+    "time": "12/24 19:42",
+    "category": "半導體/AI"
+   },
    {
     "title": "華南永昌投信| 關鍵字新聞",
     "source": "中央社",
@@ -1951,13 +1993,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台股漲768.89點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9960238",
-    "time": "12/24 14:00",
-    "category": "大盤/產業"
-   },
-   {
     "title": "1月台股期指漲942點",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fUnFoeUE0RUxmc2h6ejk4Z2JLUVJNcTYzdTdmYlFFYm9ZWGZwdnI4QWUwcHV4NThPTXFFQlYxV3BTQVk1OURoeDR0UEQzYzF0MjRTN2xnai1zYnprMmc?oc=5",
@@ -1977,6 +2012,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FbkM0NnlYT3RkOUo2bUVkdl9YNnJWdkhuSU1HUVlMR2VzNEVvZXFFYjhzS3hUOWpza01vR3Fla1FEUnk0Sm5UdnpSWTRKazN1Zm1JUmxhS1duWGxKdUE?oc=5",
     "time": "12/24 13:52",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股漲768.89點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sSHZnNm9XZEkxQS1CWDV1VnZaUzV4aHNWOGxvbHluQTJvYVk0LU5SNllnT1M4TFl3cUFoOU96aS1PWGlwa2E2cmZlaHZqd25Qd3lha1NxME1IM2habmc?oc=5",
+    "time": "12/24 13:49",
+    "category": "大盤/產業"
    },
    {
     "title": "2027 AI 族群成長估33% 大都會投信：中小型股的配置回歸基本面",
@@ -10111,57 +10153,29 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ILWlnMTJodl9lYk9RdVZIc19fY3l4cXkxVkF1MF9CRjN0VHhBQVByRHVxMkcxcEVsT0pweFEzVVNiM2NXaEl2SmR5T2tPUUpicXlCQWZFTm1Hd9IBX0FVX3lxTE54c1ZKQXdETzZfWFREc2pqU1lhS2dtQXpYV2dXS0dvM1hWY0x3aE8zN2Q5bGNpNHU1ZlBqcENxS2U1ajh2a05QWlFBQlRGQWlqRVBoNS1pRVRpbHM4N2ow?oc=5",
     "time": "12/16 01:00",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "通膨降溫有助消費改善 法人點名看好這幾檔隱藏受惠股",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fWk8wU3pfT1BrTTRrVHkwWmdKR0lOZldPejRkaTJ5dXZjOFpFMmFDcWRXVERDRDJLaDdkdV9CcVp1U25QSUc0MkwtZTM2M0JMeHc0dm5YZXVmQdIBX0FVX3lxTFBHT0ZBeElKams1aWQ0ejFOZEptbDgwTHgzRmd5MU9vM2h3NG5RN25qZmE4M1FFcVhyLUFsUFN1Vl93M3ZuYnpNT1c5LVZsSnVEWi1vMGFvd3pSNGxvbVRN?oc=5",
-    "time": "12/16 01:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
-    "time": "12/16 00:34",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Republican lawmaker urges Trump administration to extend crackdown on Chinese access to US chips - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZUFaWkNyeVdmQXN5NFpRcmk3VUw3MDA0NHB2aDNJNEg4Wkd1OUJOaHdqYlVKSk1pSFczVGI3SjAzQkQ3UFd4S1g1ZHU2R0UybVo3NV9rbUFtOVVfZ3lJdE1jTFVHLWs5LUtYZjY4SGJnU1hlbGh3QVJKUlFwWk5KbEUyVDhVZTJaWlNqb1R1SEM0bUwzRWdRc09mTVJESDFEOXJzbUdKZ2VyNDZHQ1ZoWVc4Qmx5Tk85SThoYXY5UlJWMHZ5Mjlub21yOA?oc=5",
-    "time": "12/16 00:30",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "法人看亞股 明年投資機會多元 台韓陸表現有望領先其他新興、成熟市場",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zZDRLd0RveGJRWHVYQnlQNDBUU2xrcUoyWjR0TFF6eFVtc2hKYmpCYVB6SFl0MWt1MTljUnNJb01JSzQ0cDJmYUJ1ekxuWWJzdS1DOWlkeWtUUdIBX0FVX3lxTFBFVTZ2cUhlOWJwN3c2aGZXaDUzSUhibjlJMkJlQ0lxSkVCT1hwekxzb2FZdzk3UXVwSHV4OTdmUWNNLTZqN3hYWWRhZXl0OHhFR3pvWnhSVUtYOG1ZaUZF?oc=5",
-    "time": "12/15 23:55",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "12檔法人連買股逆勢抗震 啓碁、可成等可望吸引避險資金進駐 | 市場焦點 | 證券",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZDA0UzBEWkRRdUlTakhfQWNrd25NdldIWEZUVWV4QXNLM01TRzN0ZTdvY01EakpCOWZWMjhwRTNCRFhzQ0xYQjVkQlhENi1fTFZnYWhCS016dw?oc=5",
-    "time": "12/15 23:39",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台指期承接力道不足 緊盯電子權值股能否止穩",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RNXI3eEdWTWUxbERZbU0zN19rZjZmb05pcWFqeXpabkY2MEJ2MGFld0lzall4bWFVMzg1SGlzU2w4bl84RGxVc29TVUdWODNhUFdqanpTMWc4c1nSAWBBVV95cUxObFVGSGZPN1lySWFxNVlyU0lIcGlwdndhbGFmbndBeVg5V2NKRXo1eFpiY2JWbHZObDFMYm9qSW5xX3E5YUlWbFB0OFJRY0k1QkhTV0dJUDhtM2pHWUdHSUU?oc=5",
-    "time": "12/15 23:19",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
    {
     "category": "法人/籌碼",
-    "title": "華南永昌投信| 關鍵字新聞",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kMEZPRnRxNjFPVENMblZfZmJMc2M1VEFfeEhxeWgzS2kxeW42OVVkdWdWVE9aMXRRbkl0S21oUTNyMktwWk5pZg?oc=5",
-    "time": "12/24 19:38"
+    "title": "國安基金護盤成績單出爐台股跌逾6％ 淪亞太後段班- 金融",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XeEtsYUV4VHFYMlh5cHRFczhISzBCbHZlcXpPU3JOZkhYWDBtRUJxc3dXOENDZVBwYzMtTkxmNU1CQThlTzhnX0VPOWZtanI0RU0wS1lTeWw5SXBPOGI0?oc=5",
+    "time": "12/24 20:43"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "AI資料中心催生新商機！六軸精密定位、光學對位成設備業新戰場",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9958493",
+    "time": "12/24 20:25"
+   },
+   {
+    "category": "國際/總經",
+    "title": "升息半碼、台股震盪引爆房貸斷頭潮？逾放飆98.67億金管會這樣說- 金融",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96NzBCNFBQNzRRMjM3Nzd4NjBPc2RyNW1rTUQ2cGl5b0tSalNTVDl3WDZjd2QtekpBV3AxcWZvLWh0N1U2cnktMVd1UHVnSVNyRVdKYnJESlVMeXB3aVpj?oc=5",
+    "time": "12/24 20:06"
    },
    {
     "category": "大盤/產業",
@@ -10169,20 +10183,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQlVGNnVTRElGU2xMd0RucnhXejNDSTdSREtHYzllb3FrSUgtdFN6WjhFWC11WWFUSGROa3NKWGpTbWhjcGZ0SE9BamYtN0tJMVMyVTgxZWJtVkh0UmFV?oc=5",
     "time": "12/24 18:39"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "高盛揭量子運算四大共識 看好鴻海、信驊",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9960942",
-    "time": "12/24 18:13"
-   },
-   {
-    "category": "國際/總經",
-    "title": "12月24日盤前／美中延長休戰送暖 輝達領漲費半 台股力拚年底四萬關卡",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9959341",
-    "time": "12/24 08:50"
    },
    {
     "category": "電信/傳產",
