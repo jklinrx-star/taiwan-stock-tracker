@@ -1752,8 +1752,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-26 01:39",
+  "updated": "2026-12-26 02:47",
   "items": [
+   {
+    "title": "股海自由行／AI 奔向實體與太空 台廠新契機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/8543/9962823",
+    "time": "12/26 02:39",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股年漲三成 拚擴大戰果 六利多助威",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9962826",
+    "time": "12/26 02:37",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "高盛解析AI…四關鍵提問",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9962820",
+    "time": "12/26 02:16",
+    "category": "半導體/AI"
+   },
    {
     "title": "AI 應用、車用需求成長 導線架廠明年接單旺",
     "source": "經濟日報",
@@ -9707,13 +9728,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "《鋼鐵股》久陽揮軍AI光通訊 量子點雷射拚2028年導入AIDC",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92S3BOMnZIM2ZjeGx5M0xwMmRISXk4b0d4dUR0M1VOSWo0WUNIQ25YTHRJN3g3bzh0OENXWGRrNExkMVFKNWpRNVMzMnJramJFVVhTQndBN2RlS01uanZr?oc=5",
-    "time": "12/16 17:24",
-    "category": "半導體/AI"
-   },
-   {
     "title": "童子賢：AI重要性不低於網路須找商業模式落地| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zblZ3dXBqaXRtWnpjYjlMTmtuWVFWeXptMmxPeWJIRmY2WUZPbHdXb1RyRTJnOTVaNVJwVmVkR0JmTEtPTTU5dlFXTmpUbGt4NGtkdldNZzF0VjJIMHc?oc=5",
@@ -9837,6 +9851,13 @@
     "source": "經濟日報",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbVhNaHZGaFNSR0YyeW1fbmJqQm5mTURjNjlILW5RcENYMTZ0bVBTNFA5UUJfc2I1dVhUUGhyQnNOc1VBOVNkTmFEdXVkNlZDOVR0SjRjTi1RQdIBX0FVX3lxTE16akhPS0lUVDNBRWVCN0FqY1N2N09NUGNtYllwcEFwdFdJMnlubEZGZ0dMU2h0b0U2RFBpcVdwR3AwTzcyTGtFbkRFVjA2a18yNFZJWEJQS1dlcnY4QmU4?oc=5",
     "time": "12/16 16:02",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《鋼鐵股》久陽揮軍AI光通訊 量子點雷射拚2028年導入AIDC",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92S3BOMnZIM2ZjeGx5M0xwMmRISXk4b0d4dUR0M1VOSWo0WUNIQ25YTHRJN3g3bzh0OENXWGRrNExkMVFKNWpRNVMzMnJramJFVVhTQndBN2RlS01uanZr?oc=5",
+    "time": "12/16 16:00",
     "category": "半導體/AI"
    },
    {
@@ -10132,36 +10153,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiZ21JU1YxYnpDNzRHbGVKTVBfUEFYRGt6SFhjdm15TGVRY2JGT19takVPU0VkMk5Od1o0dFp4MXRwQTV0WTViRFJMRGo1MEZteFd0dVBqMjFVOXhqODl3?oc=5",
     "time": "12/16 14:58",
     "category": "半導體/AI"
-   },
-   {
-    "title": "《國際產業》重磅調查+1！紐約州對輝達出手了黃仁勳恐2次下台- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMWtDQTdWaGZyMU5Nb3hYcVZmTXN2SlB5YVBqdlNZcEVSZGIycGdVdC1vNUN6VFVGSHZqVHdxRUNaQmNjTFhmdV85ekJ5SkF6ZmR5NXlZRHRyODRUU1Nn?oc=5",
-    "time": "12/16 14:55",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "輝達推開源決策模型Nemotron 3.5 Decision 搶攻企業AI代理商機- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQR1ZSNGo3MkFXUWFCT2FHRHZuaFBRODB4TGREcGVCdmdNQ2E0Sl9zTHFhaFNvb003ak1XbjRiWWY4ZzMzTDNfS1hORUp3UkpUdVRweEFsLURFcTZEN1Bn?oc=5",
-    "time": "12/16 14:49",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股開低走高震盪2099點 台積電領軍收漲764點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwZDhnQkxzdXZoM1lOelBfb3NsTWxRWExSS2x2dzVKZC1hV2V1Q0F6ejNyOUxzem0wY09wMS1fWVc5dE9BY3lwUzN4OFcxRTdvdkdBWldNMGJJekdRenc?oc=5",
-    "time": "12/16 14:48",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "AI 應用、車用需求成長 導線架廠明年接單旺",
+    "title": "股海自由行／AI 奔向實體與太空 台廠新契機",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9962661",
-    "time": "12/25 23:19"
+    "link": "https://money.udn.com/money/story/8543/9962823",
+    "time": "12/26 02:39"
+   },
+   {
+    "category": "大盤/產業",
+    "title": "台股年漲三成 拚擴大戰果 六利多助威",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9962826",
+    "time": "12/26 02:37"
    },
    {
     "category": "法人/籌碼",
@@ -10183,13 +10190,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9962349",
     "time": "12/25 14:59"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
-    "time": "12/25 10:17"
    }
   ]
  },
