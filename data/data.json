@@ -1752,7 +1752,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-27 00:37",
+  "updated": "2026-12-27 01:33",
   "items": [
    {
     "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周押威強電、欣興",
@@ -2665,13 +2665,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "「鴻海」的搜尋結果",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQlBhSmdQTlJUM1MxMmtWVFl5T0x4TUFEZ1phTUR1NmVCTld4MXBhNkpELUs1Qk1RajJScUdhS0R6R3RRRWJpelVZdE5OcWNEdHFudGc4SDFCbHkydnc?oc=5",
-    "time": "12/24 15:32",
-    "category": "半導體/AI"
-   },
-   {
     "title": "三大法人買超台股246.59億元",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9960481",
@@ -3083,6 +3076,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CZmdqS0t0NC0yeFduaEZXM04zOVhlZFlJb19od3diejJ4QmhOc1JZYTZMa29KdXhkekxtVGs3UzRHbnQwZWQ4b1hrcGRDaVJ0NUYwUlIwSTlyWnBLaFE?oc=5",
     "time": "12/24 07:57",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "「鴻海」的搜尋結果",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQlBhSmdQTlJUM1MxMmtWVFl5T0x4TUFEZ1phTUR1NmVCTld4MXBhNkpELUs1Qk1RajJScUdhS0R6R3RRRWJpelVZdE5OcWNEdHFudGc4SDFCbHkydnc?oc=5",
+    "time": "12/24 07:55",
+    "category": "半導體/AI"
    },
    {
     "title": "台股告別AI齊漲時代！2027年資金大換檔ASIC、電力基建、AI應用接棒「這族群」最具爆發力- 證券",
@@ -8475,13 +8475,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "滙豐00427A聚焦台灣AI動能與長期資本成長",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jZ3JCaldmbEE5OTNwaXpGWmN4czhSeGhfVkJuRFpTWlliN1NDUm5sdG9WbjMwUWdfSE1DbDhSN01yb3FsbXdMWlYybjlxdnlBWkdGeW9mUzFOQQ?oc=5",
-    "time": "12/17 16:50",
-    "category": "半導體/AI"
-   },
-   {
     "title": "《國際金融》AI股升勢不墜 那指期大漲近1.4%",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tOTZlbWp2OXZna0xORy1HRVVhTDdHeWZUd2sxTWF3RUY4cWttWGtNRHZBbDUyTGxWYnEtTldzYm9VNWNlRDZGSjZwdlg2VDJ3TWVIa3dsenJqeG5WeWt3?oc=5",
@@ -8543,6 +8536,13 @@
     "link": "https://money.udn.com/money/story/5607/9946447",
     "time": "12/17 16:04",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "滙豐00427A聚焦台灣AI動能與長期資本成長",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jZ3JCaldmbEE5OTNwaXpGWmN4czhSeGhfVkJuRFpTWlliN1NDUm5sdG9WbjMwUWdfSE1DbDhSN01yb3FsbXdMWlYybjlxdnlBWkdGeW9mUzFOQQ?oc=5",
+    "time": "12/17 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "美國商務部長赴參院作證稱輝達晶片流入中國、黃樂會被起訴| 國際",
@@ -8674,6 +8674,13 @@
     "title": "2027世界年鑑上市一冊掌握AI競賽與強權角力新局| 生活",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CbU5nTUVVMGRKZXFoZmNYb0xmd2wwZ1B5YzZjMzJUMkRrVWJlNDh0RHgtR2RZQ29wejZoR0xfOUVXYkpMSnd2MDVoNEZpSUZHaUhrNjdleVFsWEZURUZZ?oc=5",
+    "time": "12/17 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "路透：SpaceX攜博通研發AI晶片擬委託台積電代工| 科技",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51S0NmbXBsYWdacWVhMG1lcGFVSDFpQmhlSzRHOGhBSGl5UlljRnQ1OG1PLWZLZEJYWS0zc1NlSmhnU1BDdnkwc3F2VjlrUVdTQ3JldmItOGNCeGFIdVE?oc=5",
     "time": "12/17 16:00",
     "category": "半導體/AI"
    },
@@ -9501,13 +9508,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Yd3Jqb2x3bG9pX0g5MzdvZGZzSmpqYnBpUm5Ga3VFazRPOVozNE9tQnlNM3JvbkFMdExjRlBvcC01RkJMUzBJVFNjRUQxUzN4U1NzZUhHX0p2SmNDUGtJ?oc=5",
     "time": "12/17 08:44",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "路透：SpaceX攜博通研發AI晶片擬委託台積電代工| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51S0NmbXBsYWdacWVhMG1lcGFVSDFpQmhlSzRHOGhBSGl5UlljRnQ1OG1PLWZLZEJYWS0zc1NlSmhnU1BDdnkwc3F2VjlrUVdTQ3JldmItOGNCeGFIdVE?oc=5",
-    "time": "12/17 08:31",
     "category": "半導體/AI"
    },
    {
