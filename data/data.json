@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-26 14:54",
+  "updated": "2026-12-26 15:55",
   "items": [
+   {
+    "title": "台積電現在能買嗎？分析師看好挑戰3,000元點名6大資金避風港、破解套牢族3大迷思- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJOFlCLWFhMWJOU0VpazB4SmY1RzZDalFZbUlYS0RpZDMybU9tRGw1YWtsOXM5UEQ3U3NYclptc1B6cHhzWUlrOU5OVjV3b1M4bFhvNWdudWZUVUtxbGFF?oc=5",
+    "time": "12/26 15:49",
+    "category": "半導體/AI"
+   },
    {
     "title": "中國前11個月實際使用外資年減4.6% 高技術產業逆勢增加| 兩岸",
     "source": "中央社",
@@ -2026,6 +2033,13 @@
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Ykh4czFMZzVuakJlc294QWt0VjBpTXluTy1RNmU4eDZCcmJucTFDejF5bmV0QkJReWFib0hTMEFIMkJPNTE3RzBJWnVmUlR4N2p0WWc2RWxiRHFvWEVQMDFxa3NUR0dGV3c?oc=5",
     "time": "12/25 14:52",
     "category": "大盤/產業"
+   },
+   {
+    "title": "韓國海關疑遭AI駭客入侵恐釀約86萬人個資外洩| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VRVFRWGhHeFN0SHZQTkh2eDBzZmUxTWFRcU80QkVHLXoyc3R0dmdaUU9oVnNkeXU1QUxVV21ZTldiUVhlRkVkUlRUdjgzT09CZ094eEVFc3AwQWdzS3Zv?oc=5",
+    "time": "12/25 14:42",
+    "category": "半導體/AI"
    },
    {
     "title": "海外業務與先進製程雙引擎帶動 法人調升崇越獲利預估值",
@@ -10139,36 +10153,22 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
     "time": "12/16 16:00",
     "category": "大盤/產業"
-   },
-   {
-    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
-    "time": "12/16 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台綜院估2027年經濟成長6.25% AI投資回報成關鍵變數| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWVloUFpnVkUyMTMtaE45RmVwVHZidGdaOFN3RXYxYjBZbTcwOXpVRWRvblVDcVdXdC11ek1yaUxIbV9RNzRZRFhSejJqbzFjR3hpMXNQS2FlUzRUTnc?oc=5",
-    "time": "12/16 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "台積電現在能買嗎？分析師看好挑戰3,000元點名6大資金避風港、破解套牢族3大迷思- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJOFlCLWFhMWJOU0VpazB4SmY1RzZDalFZbUlYS0RpZDMybU9tRGw1YWtsOXM5UEQ3U3NYclptc1B6cHhzWUlrOU5OVjV3b1M4bFhvNWdudWZUVUtxbGFF?oc=5",
+    "time": "12/26 15:49"
+   },
    {
     "category": "法人/籌碼",
     "title": "中國前11個月實際使用外資年減4.6% 高技術產業逆勢增加| 兩岸",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93aVIzeFd0d2F4T3NLUGZIMHpHYXE2clh2anFLY1lIOXRTX3hlVnhtSTdBSEdFclZIeU8wSlJGUExicEYxTm5PcmctUmZ4R0lmNnNrYkRPZUUwcC1vdUE?oc=5",
     "time": "12/26 14:15"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "紐時：美AI領先中國約6個月管制新法可望再添2個月| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBERWlYOFd4SWtGZFpqZXR2NFVpR3N2bENYZ3F4YmRoNGMzMG85SjUwd2ZQaFpDRGJBaXZCUldlUm5Wc3JPZlNLT1dXY2hMNGcyNjhfa2lfODFnVWc0ZHpn?oc=5",
-    "time": "12/26 11:52"
    },
    {
     "category": "大盤/產業",
