@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-26 09:56",
+  "updated": "2026-12-26 10:48",
   "items": [
+   {
+    "title": "2026台股ETF績效排行榜 半導體主題型包辦前5名",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfVTRoMjNvSEk3NERMWjVuS00zZy1ONFFBbXltQ1JhT0hwT3RUSnFsZVJhU0JjNWNFTXRUMkdvS1Jad3Y5eVRrWHJiSWg5bG1kUkJoZmc0UTkyLU1oQVE?oc=5",
+    "time": "12/26 10:30",
+    "category": "半導體/AI"
+   },
    {
     "title": "4大投顧高層展望2027年台股：慢牛走勢5萬點不是夢| 證券",
     "source": "中央社",
@@ -1814,6 +1821,13 @@
     "title": "台灣晶片機密成中國頭號目標？外媒揭3大竊密管道台積電、輝達都遭波及- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Um9XS2FCMEJVZF9xdkFIUjJPLURJcTI3N2xxS2pveW1aMExuTWNWUWdPc0g3WVF3TDcyTXZDMkhHZmswMldja18tQmdIRzQ2MHRwWDM3RVhTWFNmQlZJ?oc=5",
+    "time": "12/26 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
     "time": "12/26 03:00",
     "category": "半導體/AI"
    },
@@ -10139,36 +10153,22 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yZjBSSVI1WkFSVzJGZzROSTNTcHFTTzRES0FNRTJncjFLT1VNWmNtZmhsc1VjeVlTbUx4MnEtcFVMSmtOSWVReTloTVhQR3VWdmYwZnpGVEVmczhxbVE?oc=5",
     "time": "12/16 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台積電德州選址確定早盤挫 台股跌逾千點失守35000點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FUXhKVFRyZ1c4UEJodWkwSkFiZGZtR2tiSHV0UGNRVFJMRVRyb3p0M3c5ci1PMUluVHBSMTQ3QnloYTVOaHMtSWxTSmxkeXg0MjE2VVp3bUF2bEdJVlE?oc=5",
-    "time": "12/16 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "高盛喊台積電目標價3,500元 法人喊進半導體ETF",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15eHNrdkdtZkxNa0JxZk9RUU1PZmJ5M1ZTNEtnejA4d2NneXdVSml4UlNwclB4dHF0UGFCUEdZWl9EWGpZSWpkeEFnNzBEYUs4ZHpUdExNZUdTM2g1cWk4?oc=5",
-    "time": "12/16 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "2026台股ETF績效排行榜 半導體主題型包辦前5名",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfVTRoMjNvSEk3NERMWjVuS00zZy1ONFFBbXltQ1JhT0hwT3RUSnFsZVJhU0JjNWNFTXRUMkdvS1Jad3Y5eVRrWHJiSWg5bG1kUkJoZmc0UTkyLU1oQVE?oc=5",
+    "time": "12/26 10:30"
+   },
    {
     "category": "大盤/產業",
     "title": "4大投顧高層展望2027年台股：慢牛走勢5萬點不是夢| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wd2VBV2hTSUJoZnkweXFrVkNfUzRiLXI0OG1zdVVGSUdVd2s0eERncC1VajRpUkdaOW54MXRVVEdJYUNTUmNIbko4LVl4ZGhMY2oyenRFYW9McDkzZGc?oc=5",
     "time": "12/26 08:57"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "ASIC明年出貨量超車GPU？瑞穗：博通成贏家台積電、聯發科供應鏈迎新戰局- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKS1huUmp4b3VuSEZscnRiTUdvRGNmTThCbzNNdllwX1Y0aHp3aGpaRFhEWnZ1a2VtZHBYaU83eVFvWU1xVnMtaEhUZjkweHZIR2ZDNVRPR0JYREItN0pr?oc=5",
-    "time": "12/26 08:34"
    },
    {
     "category": "法人/籌碼",
