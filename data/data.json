@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-26 13:41",
+  "updated": "2026-12-26 14:54",
   "items": [
+   {
+    "title": "中國前11個月實際使用外資年減4.6% 高技術產業逆勢增加| 兩岸",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93aVIzeFd0d2F4T3NLUGZIMHpHYXE2clh2anFLY1lIOXRTX3hlVnhtSTdBSEdFclZIeU8wSlJGUExicEYxTm5PcmctUmZ4R0lmNnNrYkRPZUUwcC1vdUE?oc=5",
+    "time": "12/26 14:15",
+    "category": "法人/籌碼"
+   },
    {
     "title": "紐時：美AI領先中國約6個月管制新法可望再添2個月| 國際",
     "source": "中央社",
@@ -1811,6 +1818,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Taiwan's 'family friendly' tech industry holds back working moms - Nikkei Asia",
+    "source": "Nikkei Asia",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhoMkZKNWlsUGRMS1RGeTgyN2c3NlZWYlcyVmtYNjNzaS1NRzZST3B0NXBUZWZuRkNpMXBSamxEc3JzdjZ2Mmt4TWxJZURsejI3VnhrZ1V6Qy1mSnNueEdzRm0zTTdqeUJlN21LbVkwbmtqdUNPRmdIOUR2TUlzN1pibkFGNEVaN0dOZTBHVlFKSUNmLXhSZnA2TE9ZdS1oQ1c3RXNUR3lvYTlX?oc=5",
+    "time": "12/26 05:12",
+    "category": "大盤/產業"
+   },
+   {
     "title": "17檔外資認錯回補 南亞、聯發科等業績亮眼 有望扮台股攻高領頭羊",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9962843",
@@ -1856,6 +1870,13 @@
     "title": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
+    "time": "12/26 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "不只台積電受惠！AI晶片功耗明年衝破3,500瓦這12家設備、測試及分析廠也吃香- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XWGVIY1B2TVcyM3FNX2ZvYUVrbVVOT1BhenV6cTItak9PRU55Q0s2X0x3b3lPWlRrOTZNeWpwU2d6TlpEOUtJNTN4YU5hLUdVdy0xV3pwLTM4SVNoMnpj?oc=5",
     "time": "12/26 03:00",
     "category": "半導體/AI"
    },
@@ -10132,30 +10153,16 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWVloUFpnVkUyMTMtaE45RmVwVHZidGdaOFN3RXYxYjBZbTcwOXpVRWRvblVDcVdXdC11ek1yaUxIbV9RNzRZRFhSejJqbzFjR3hpMXNQS2FlUzRUTnc?oc=5",
     "time": "12/16 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "TSMC confirms new $22.6 billion factory in Texas - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5",
-    "time": "12/16 16:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "AI ASIC 概念股看誰？法人列2027六大半導體趨勢、11檔首選",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUzFsU05qVXZJS2N5QW5tV0VOaG9tYTJPSHlyQ04ybUNBMU9pdEtqSGRDNjhKNnNxVEVESlVoQnNNVmF5bVBuYVhySmpUTzRUdXFNOTBENkdCd9IBX0FVX3lxTE9iQ1l3VXFYWmdUVk4ybnNYV3lsODJwbkRKZzBTUTN4VFMxcXZIUlhfX2ZVNkswRkZOV0ExTU1NRW5VcWlGQzV0N0hOeFFDNktGbGpETjJRUmFjaDF1TDQ0?oc=5",
-    "time": "12/16 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "投信砍213億元比外資還兇！三大法人賣超298億元 台股挫926點、緊盯3變數",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XbWxrNWRhSzhRanNvRHdKSDVaU0hFSXRqZDU3WERfWGw2bnJXN3Q4U2NiODVNQXdZZFBrYUcwcGJIbjJ0bHpORmtKZnN2SFZMRjZ1NTRDb1FRZ9IBX0FVX3lxTE05NDBQaE96eEJ3Q3kxWkNISnJtbmktQzhnemFPakdaOV9LVXZscUNaZkppaFZIY1phTTd6UEZ0ZFZXdmVlcXpNNWhlV3JRSmVqZjMtWWRjZVYzVTRmYXpV?oc=5",
-    "time": "12/16 16:00",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "中國前11個月實際使用外資年減4.6% 高技術產業逆勢增加| 兩岸",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93aVIzeFd0d2F4T3NLUGZIMHpHYXE2clh2anFLY1lIOXRTX3hlVnhtSTdBSEdFclZIeU8wSlJGUExicEYxTm5PcmctUmZ4R0lmNnNrYkRPZUUwcC1vdUE?oc=5",
+    "time": "12/26 14:15"
+   },
    {
     "category": "半導體/AI",
     "title": "紐時：美AI領先中國約6個月管制新法可望再添2個月| 國際",
@@ -10169,13 +10176,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Fem5NUW9OTkNFQk9BOXBLN0ZxNm1tamVaRjNod0dZbVpCbERjM1R2ZXprUkxKWC1qemVrcE9acWE4Z0hMNWp4SndvMVlDRUM0VmtCX3p0NWxoTUpqcEpz?oc=5",
     "time": "12/26 11:36"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "17檔外資認錯回補 南亞、聯發科等業績亮眼 有望扮台股攻高領頭羊",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9962843",
-    "time": "12/26 03:20"
    },
    {
     "category": "金融/政策",
