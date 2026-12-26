@@ -1752,8 +1752,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-27 01:33",
+  "updated": "2026-12-27 02:42",
   "items": [
+   {
+    "title": "封關倒數 法人估短線破底機會不高 台股拚年漲萬點將寫五紀錄",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9963969",
+    "time": "12/27 02:08",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9963981",
+    "time": "12/27 01:45",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "十大投顧看2027台股 盤面五大族群躍主流",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9963987",
+    "time": "12/27 01:43",
+    "category": "大盤/產業"
+   },
    {
     "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周押威強電、欣興",
     "source": "經濟日報",
@@ -3916,6 +3937,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kVnk3dEd2MWxMUnJQV3gtZEFiUDR0U3F4OFNoM3J4Q2stNEJPV0ZILUtfcUR5WTF1a3UzQXUxaDB0dEpRNGx5T2U3YWVrLUx2azhFYjVOYXdGbW5NdnZz?oc=5",
     "time": "12/23 10:23",
     "category": "大盤/產業"
+   },
+   {
+    "title": "AI供應鏈變天？美銀砍台燿、景碩、南電目標價但仍喊買揭2027年ABF、CCL三大警訊- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SHFHZmYtSUZDSl9NNTU0M0FPX1VVWEJ2SjQ2UTY5Q3hQa1p6ODNNeS1GRXp4ZlZaRE9yZzY1YWx5ZjllQ1AzRzYtak1KV2FXdHB3bFlONFFVQzdkWjhF?oc=5",
+    "time": "12/23 10:22",
+    "category": "半導體/AI"
    },
    {
     "title": "台股又暴跌千點！晶片管制重創 AI 股 兩族群逆勢突圍",
@@ -10125,43 +10153,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91R1JSRmN3SUgxUzdTOG9iVFFGWG5ZTnpPeVlxMEJXek9KanVZTGpLaHRVN1F1R1ljUHRyWnJ3bjc1b0J5MDZmQkVONzdqS1d3S1BVaFI0R0hkQ0lRSE1B?oc=5",
     "time": "12/16 17:14",
     "category": "半導體/AI"
-   },
-   {
-    "title": "亞馬遜鞏固營運動能外資力挺金像電、緯穎- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZVZTUXlyVjRkVFJVWV9zNUpMMU1DbGpRNWc0Y21iTG1JVzFjUmhKU1ZSTHB0Mjl4UFNkVlVqbVkwRDUwaURNMmFtNGNXT29vZVhuWVFOdGFNckRxUE13?oc=5",
-    "time": "12/16 17:12",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "規模第三大台股ETF 00919換股 8進8出",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GcEJ4SXMtTWdOWVhlajctcWoyUkx5cDdTTDk5SnpNam9EalB6X2EtQmJUcXlVRjgyaDZZN2VxUE1CdGVDaDZ5T3ZnWmY0MGc4WjllRXg1T1MyOHBVZG00?oc=5",
-    "time": "12/16 17:09",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股逐洞賽｜大盤上演千點大逆轉電子、半導體族群扮反攻要角- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zY3cyZDNnQVlQczgxR0pNbkQzTGF5NUlPTjlHY2M2dDdZVEVzRXZqdzh2RVdkaUlJMjRsNFZRd0ZwbUJ4ZHRtNHJ6RWx6UGxMN1lNU3ZkYWlZYjVlMG40?oc=5",
-    "time": "12/16 17:04",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "國安基金護盤月餘台股沒起色經長：股市反映基本面- 要聞",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vOWM2UzlFVWxHVTR1RzhpWENmQ1lzdDh4dEYteEFKZkhyYzFQeHUzakxxbWM4SFNPbjdJemhGdF9qTG1lRXFwTEs5bmFNR1ZMa3RmWC1fWFl1SHlDV3hB?oc=5",
-    "time": "12/16 16:47",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
    {
-    "category": "大盤/產業",
-    "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周押威強電、欣興",
+    "category": "法人/籌碼",
+    "title": "封關倒數 法人估短線破底機會不高 台股拚年漲萬點將寫五紀錄",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/123397/9963822",
-    "time": "12/26 23:53"
+    "link": "https://money.udn.com/money/story/5607/9963969",
+    "time": "12/27 02:08"
+   },
+   {
+    "category": "大盤/產業",
+    "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9963981",
+    "time": "12/27 01:45"
    },
    {
     "category": "工業電腦/電子",
@@ -10176,13 +10183,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HZ0RtVVlGc18xZUlhZDFfejJ3ZnVIa1NPc0NDaHZYbkZYU2pwNGhoLVBwM0RUTHRtMjdMMUtEaWl0TjdnRDItVG51SWdQNjhmVkFPXzNtSDJmOEc3ZVZn?oc=5",
     "time": "12/26 20:13"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "《基金》連假前反攻！投信：台股後市區間震盪、緩步攻堅- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BQnViWndGZEt5WUtmUmFrTWlmV0NVTWN3eVBWS0hNX3JtbjNjTlRCclUyUGlkMG5rNVhRUXNsQW5OX0g5WElJQ2pLQ0xZQThMbEQtSEFpdXJ1bm5ZbWVz?oc=5",
-    "time": "12/26 14:46"
    },
    {
     "category": "金融/政策",
