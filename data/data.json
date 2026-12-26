@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-26 08:57",
+  "updated": "2026-12-26 09:56",
   "items": [
+   {
+    "title": "4大投顧高層展望2027年台股：慢牛走勢5萬點不是夢| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wd2VBV2hTSUJoZnkweXFrVkNfUzRiLXI0OG1zdVVGSUdVd2s0eERncC1VajRpUkdaOW54MXRVVEdJYUNTUmNIbko4LVl4ZGhMY2oyenRFYW9McDkzZGc?oc=5",
+    "time": "12/26 08:57",
+    "category": "大盤/產業"
+   },
    {
     "title": "ASIC明年出貨量超車GPU？瑞穗：博通成贏家台積電、聯發科供應鏈迎新戰局- 國際",
     "source": "工商時報",
@@ -1779,6 +1786,34 @@
     "title": "AI功耗破3,500瓦台鏈迎升級- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XWGVIY1B2TVcyM3FNX2ZvYUVrbVVOT1BhenV6cTItak9PRU55Q0s2X0x3b3lPWlRrOTZNeWpwU2d6TlpEOUtJNTN4YU5hLUdVdy0xV3pwLTM4SVNoMnpj?oc=5",
+    "time": "12/26 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "女股神伍德又買台積電！12月兩度敲進ADR 砸近2,000萬美元掃進近6萬股- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmSWpxOXh5NENPeXZrdjROb1ZMT0xlX3VtTWlaOUdHbmNWUW1YbHBTMkcteF90T2dVSTh6M0R1Z0FiX2EtUHJaNkozczN4ZEJWVHM4ZEFlY2tSa2pJelVN?oc=5",
+    "time": "12/26 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台指期夜盤失守38K！下周台股誰能撐盤？華邦電、仁寶等14檔法人翻多- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sUjlZSHJ0UVdiRGhFUEMzR2ItSHJZYXJDa0tZbGhWQUlaUG9yYzZaX29VU2g4RXp3X0ExZ1ZKRVROWXd5djBuMHBUVS1XcHpHZ1NDeVBMcnpyb2h6VWxr?oc=5",
+    "time": "12/26 03:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台股封關倒數！投信連3賣卻抱緊16檔聯電、廣達入列「這2檔」5天各掃逾13萬張- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tV2RPdEdKNlByQkpzSmlpYkpZX2xTZDFqMkx6Ym5MZmVKclVLTTIyVlc1NWxHRlBGTjB4QXpRWkJTaWs1VTlvQkpoODhKTVNSYmVDYXZrNGx1QTN2Ykk4?oc=5",
+    "time": "12/26 03:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台灣晶片機密成中國頭號目標？外媒揭3大竊密管道台積電、輝達都遭波及- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Um9XS2FCMEJVZF9xdkFIUjJPLURJcTI3N2xxS2pveW1aMExuTWNWUWdPc0g3WVF3TDcyTXZDMkhHZmswMldja18tQmdIRzQ2MHRwWDM3RVhTWFNmQlZJ?oc=5",
     "time": "12/26 03:00",
     "category": "半導體/AI"
    },
@@ -2126,13 +2161,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "Taiwan Semiconductor Manufacturing Company Limited (2330y.F) | Stock Price & Latest News - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tNXktNkJXc3h6M18zTzdwTU4zTW5zSndiaS1FLUQtdG40TlY3SEQ3RklHcF9BV2gtcmxQY2dJY2c5aFVJcGl4ZTBLdTZrb3VNY0RRQkxTeGFpOG55aFI3ZTEyajlNZG54NlhTdw?oc=5",
-    "time": "12/24 23:55",
-    "category": "大盤/產業"
-   },
-   {
     "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9961121",
@@ -2159,6 +2187,13 @@
     "link": "https://money.udn.com/money/story/5710/9961190",
     "time": "12/24 23:15",
     "category": "電信/傳產"
+   },
+   {
+    "title": "Taiwan Semiconductor Manufacturing Company Limited (2330y.F) | Stock Price & Latest News - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1U29JR1NRdm9ZT21QblFQQzNaMjZaRENrcG8tdFZjRDVqS05ncmFuZ3VZNFRLRGtIaUtVVnNGbXpNcFRnU1M5bkhvZXEtNGNFNUNhUEhTM2VhdzRMSjBNTHBDd1lWbVBjd3JNR2JVUQ?oc=5",
+    "time": "12/24 22:51",
+    "category": "大盤/產業"
    },
    {
     "title": "三一東林攻實體AI應用",
@@ -10118,44 +10153,16 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15eHNrdkdtZkxNa0JxZk9RUU1PZmJ5M1ZTNEtnejA4d2NneXdVSml4UlNwclB4dHF0UGFCUEdZWl9EWGpZSWpkeEFnNzBEYUs4ZHpUdExNZUdTM2g1cWk4?oc=5",
     "time": "12/16 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "博通再釋利多訊號！AI基建投資動能有望延續台積等11檔概念股可關注- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JWFRqdVVsTzJkVE1vYjVZN3ZCczRBeDI5TF9tMm9lUEtSQTZOZkpjanNGMF9aRnBTUTk2dTloY3JpVVJfMVdHOERuT0dMS19yX2hWTkFrNjdVdzlYeVpV?oc=5",
-    "time": "12/16 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台鋼集團 AI 光通訊生態系發表會 聯光通全面推進產品線",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnZ0QwREJFOS0zaTlLUU5MUldqM3huSmRoNUo5UERSRUkwNHU3V2lra2tDVEFfZHlpN2lQbzhvN2dya1I4VXJJTlJjMTFpRTRsU0RSSEg3NXdoZ9IBX0FVX3lxTE5YcXpXRWE0aHFEUGRxc2tnTldoZ2xSZEQxNGtfZndVdTZFbUFqUjhlMm9ONlFzLVNrRk1aNDJBYXBxTDNoOFFkREg5Mk5qT3BVYWZvc0VJZ1hOZ05rNi1z?oc=5",
-    "time": "12/16 15:55",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "解AI封裝產能荒聯電攜星國大廠攻面板級封裝- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RaTdoNFJOOXE2NndaeXVqMzBVOU5XZ0NGb1lFWGdvVlZJVUpEaWpyWlA1alVkMUlCWHZNbjNHV0tMdnEzRC1pbkFJbFV6Z2VZSWl1RGNyTW5JTVdrSmVV?oc=5",
-    "time": "12/16 15:41",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "甲骨文逆勢狂飆近10％ 法人：AI基建題材並未消失- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Oem11Z2tVNzdRN0dmTVZtYk1tdjN6MG9jdDBzamlncmlpUml3ZWc2ZlgwWTZkRVhOSzJXc3NkQU5CXzhZOTE3bzAtem5Xb1ZLaFJXWURRa3hCNC1jTzFF?oc=5",
-    "time": "12/16 15:37",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台綜院估明年經濟成長6.25％ 出口投資撐動能、AI訂單變化成考驗- 要聞",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YcEpDZ2F6NlBEMXhDRlRRRlBWWmx6WTBsZElrZ2R2cHlZZ1lIQVNacGNTeHZUWmtXTW1tWTBfdEhsOXZicHdxemF2WnhGUWtaUVA5c0djSTUxSXNfeWQw?oc=5",
-    "time": "12/16 15:31",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "4大投顧高層展望2027年台股：慢牛走勢5萬點不是夢| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wd2VBV2hTSUJoZnkweXFrVkNfUzRiLXI0OG1zdVVGSUdVd2s0eERncC1VajRpUkdaOW54MXRVVEdJYUNTUmNIbko4LVl4ZGhMY2oyenRFYW9McDkzZGc?oc=5",
+    "time": "12/26 08:57"
+   },
    {
     "category": "半導體/AI",
     "title": "ASIC明年出貨量超車GPU？瑞穗：博通成贏家台積電、聯發科供應鏈迎新戰局- 國際",
@@ -10169,13 +10176,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9962843",
     "time": "12/26 03:20"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "台股年漲三成 拚擴大戰果 六利多助威",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9962826",
-    "time": "12/26 02:37"
    },
    {
     "category": "金融/政策",
