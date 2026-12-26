@@ -1752,7 +1752,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-26 18:35",
+  "updated": "2026-12-26 19:34",
   "items": [
    {
     "title": "美媒：北韓駭客利用美國AI 竊取人臉資料、檔案及加密貨幣| 國際",
@@ -2091,11 +2091,25 @@
     "category": "半導體/AI"
    },
    {
+    "title": "SpaceX成AI基建關鍵推手分析師看好2027年帶動AI概念股| 科技",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbVR5dHpKbjF1NGhneEFpeUtWcUNEY0pTQXhFdC1sRG83cWFvZS04aThISDIyR1VYbFVqby0tdDQ4Q2VIMi1nY1haX3lXVkJWYnRud254VVUzS1Qtb3c?oc=5",
+    "time": "12/25 12:38",
+    "category": "半導體/AI"
+   },
+   {
     "title": "OpenAI執行長示警AI發展已到轉捩點籲美國政府加強監管| 科技",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hXzI3SUxCaWNOS0RzaTVsNmdGUUQyZ1dfMGkxT185bV9qV2tLQ1dOQ0ZYVGNteUZDanZzbkxWLWpYbWsxZUVFeHNfczUzU1BFcFBPbF85RXVqc3JJd1E?oc=5",
     "time": "12/25 12:09",
     "category": "半導體/AI"
+   },
+   {
+    "title": "東京通膨率破3%創今年最快增速為日銀續升息添動能| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xM2VOeVc1RVV0TnBPUmUwQmNEUlp5V1ZwdlJFMEF4NFg2SXBPMFYwRC1iNVVyWUkxQXd4UDRSdE53S0lUX0xERG0ya0tibEJmMl9mREJWeW1DaXVlTkE?oc=5",
+    "time": "12/25 11:32",
+    "category": "國際/總經"
    },
    {
     "title": "川普將簽晶片管制法案專家說對台積電影響有限毛利率要這樣看- 產業",
@@ -2497,6 +2511,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Arm：AI分散部署日益普及整個系統高效協作成關鍵| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SY0ZwU3FaZHpGNWdYcy1HMmJhMnY5cER5Z1BtOTdKUmtIcThabHJPWEpSRXVoaElJUXdrcEROZU1RVGF3Wng0am9ISGNERkRobzBiS2hCeDBlTXJlckE?oc=5",
+    "time": "12/24 18:14",
+    "category": "半導體/AI"
+   },
+   {
     "title": "高盛揭量子運算四大共識 看好鴻海、信驊",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9960942",
@@ -2592,13 +2613,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5cnBHQXhSaWhUR3RGMjhkci1KWlZZSXV1QUM5ZG5wQWVwUV9SSVRDOEVBbGw5RUxPNER0WGNxekJzeEpOSTZtVy1iX0wyMjVyS0ZvYkl6OEhPb1cwNTE4?oc=5",
     "time": "12/24 15:57",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "「鴻海」的搜尋結果",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQlBhSmdQTlJUM1MxMmtWVFl5T0x4TUFEZ1phTUR1NmVCTld4MXBhNkpELUs1Qk1RajJScUdhS0R6R3RRRWJpelVZdE5OcWNEdHFudGc4SDFCbHkydnc?oc=5",
-    "time": "12/24 15:32",
     "category": "半導體/AI"
    },
    {
@@ -3013,6 +3027,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CZmdqS0t0NC0yeFduaEZXM04zOVhlZFlJb19od3diejJ4QmhOc1JZYTZMa29KdXhkekxtVGs3UzRHbnQwZWQ4b1hrcGRDaVJ0NUYwUlIwSTlyWnBLaFE?oc=5",
     "time": "12/24 07:57",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "「鴻海」的搜尋結果",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQlBhSmdQTlJUM1MxMmtWVFl5T0x4TUFEZ1phTUR1NmVCTld4MXBhNkpELUs1Qk1RajJScUdhS0R6R3RRRWJpelVZdE5OcWNEdHFudGc4SDFCbHkydnc?oc=5",
+    "time": "12/24 07:55",
+    "category": "半導體/AI"
    },
    {
     "title": "台股告別AI齊漲時代！2027年資金大換檔ASIC、電力基建、AI應用接棒「這族群」最具爆發力- 證券",
@@ -4783,6 +4804,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9955070",
     "time": "12/22 11:47",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI風險難估推升保費看漲保險業2027年面臨嚴峻考驗| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EckVYQVlPT3R3UzVlWmJMRGJFMTd3U1RobFZCektoVWNjRkFZdmUtMjk4OS1GYnVOVFJVZUJZRENoY1NfZFRxeWZwTkxHUWlXU2NjTkU0ZS1zVmlXM1Y0?oc=5",
+    "time": "12/22 11:41",
     "category": "半導體/AI"
    },
    {
@@ -10125,34 +10153,6 @@
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94bzhROVQ1OF9VdmpCXzFlNTVmbkNiZ3VxcXNERkktaGYtdEZqYnJOQUhhU3RzT2k1enpxeC13aF9mWTVKRXZGOXR3ZmtuemlsVDdHeE5hNA?oc=5",
     "time": "12/16 16:24",
     "category": "大盤/產業"
-   },
-   {
-    "title": "台綜院估2027年經濟成長6.25%　AI投資回報成關鍵變數",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQVWs5LXd1d0dPbWFOU2pWU2w1Zk8xQ295dFE4cG15SDdHN1l3djhocXMtY0gyVzYxNmZYWGZFbXRMeF9KTmJaZWJTdkZJeTAtQ3huSDRZS29OSTTSAWBBVV95cUxOX0xGZDIyVFRkWmV6YnB0ZDFhNC1Mdkc2VGxET010cG4zcjFwdm5QQldqUXl1Uy1XczVScmJsa20xb19EV2EtaTdjb0ZHWllGRVRzYV9icnZST0hvY3JlOTY?oc=5",
-    "time": "12/16 16:12",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《光電股》能率集團整合資源搶攻AI與人形機器人商機- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92Z0o0WUNkMjdCY1JHVldHdFlXZ3FzZUx5OUJZLTJDTXdfbFYyTEljaTJudktvTnI1ZzBsckxLMTBVZGVBMTFKMUdpQkF6Qjc2UHlDS2VjbmFSS3RhWmxz?oc=5",
-    "time": "12/16 16:12",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-    "time": "12/16 16:11",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "挨批護盤滿月仍下挫財長：台股美股連動、國安基金審慎調整| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RQ0NGY0dXZTh1NEZMM1JhcjZXSTI2MFAtd1ZWaTJ2SXh1MGVDSmw1aGRWMktRV1JVaW16MUMxZlNMYS1hWXNwOUJtZUpxZjFPNXRwa1JUbGJ1Z080ZEE?oc=5",
-    "time": "12/16 16:10",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
