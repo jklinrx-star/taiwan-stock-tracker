@@ -1752,7 +1752,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-27 18:37",
+  "updated": "2026-12-27 19:40",
   "items": [
    {
     "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點",
@@ -5458,13 +5458,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSMm.BA) | Stock Price & Latest News - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnOXFMNDRhLWpJTkhSZDlPWlR2UDdCUmEydnBRUHlmYUZjN3Nldi1JWDdVTTNQNlB5dHhrVWZ2djc2NGJrQjZtVkU2aS1fbGpzMW9uVTlpVG9jMGtqZWRTOXdCN0hFTDRqM0w5TXh0RQ?oc=5",
-    "time": "12/22 04:15",
-    "category": "大盤/產業"
-   },
-   {
     "title": "台股拚戰 亞系外資沒放假 專家：後市留意期貨淨空單水位及匯率走勢",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9954211",
@@ -6709,6 +6702,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aY3lLR3dlaVFqYjJsREMta2pwLVRqbkVXOWs5QU5kUmtZZXktU3Noa3FtczJuNl8yVWxNM1NvN2UtSUVEWGFVa1g5czZkNkNQbDdTZjBBOUlwQV9GZjdj?oc=5",
     "time": "12/20 07:54",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSMm.BA) | Stock Price & Latest News - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzTjJGTnRHZWxJdjYtQVRGN3JqYjMzQ0JQMEl5bVY5QVRtUTdNSGh5WWR0b2d5VDAwVEV5VlJqS0xVNzNaVDFJZUI0TmVuTDFfUE9RZFUtOEpJUTEtSy1ZSnkyYkhBUGZfMjM2Ng?oc=5",
+    "time": "12/20 07:27",
+    "category": "大盤/產業"
    },
    {
     "title": "早安世界》賴總統：推AI新十大建設智慧醫院提升智慧國力| 生活",
@@ -9175,6 +9175,20 @@
     "category": "半導體/AI"
    },
    {
+    "title": "多頭回神台指期強彈千點- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5paGtTNkhnQ3YzNTFrTU5uR0pSV1o3UFFfdTU2QlhCLXlKMUxFM0ZDVGRKR1R1R2ZaaEpxLU5HdzNZQm9GVi1HaTBLT1BHRHdJVHNVZllaZDVkT2dPZE00?oc=5",
+    "time": "12/17 16:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "《盤中解析》AI利多點燃台股反彈 漲逾千點攻3萬8",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14WjJrLThBNGRaSHlMaG9USU1HMkYtQjJWa19IQlpuQXEyYlZLQUVoWVlpY2R2dU0tdjhQeXdVNDJpcWFpMkJRNDh5RmdEVnpFOE0wbnYydUZIeFcxdDBj?oc=5",
+    "time": "12/17 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "反彈行情不停歇台指期夜盤續揚- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjazJCT1N6LXBXb0ZER0RwM2RrdDBGd2ZZQWV1MjJLNk54aERBVHcwdWpjS2xfX21QVV9qal8teV9TUE1rZXBiSFhtWUVqR2hORXN3bEV2X0lmazYwNmo0?oc=5",
@@ -9658,13 +9672,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "多頭回神台指期強彈千點- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5paGtTNkhnQ3YzNTFrTU5uR0pSV1o3UFFfdTU2QlhCLXlKMUxFM0ZDVGRKR1R1R2ZaaEpxLU5HdzNZQm9GVi1HaTBLT1BHRHdJVHNVZllaZDVkT2dPZE00?oc=5",
-    "time": "12/17 10:56",
-    "category": "法人/籌碼"
-   },
-   {
     "title": "台股狂飆逾千點！高價股前20名「18紅2綠」 信驊亮燈、唯獨這2檔失色",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9945480",
@@ -9704,13 +9711,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fY1VXQzRMa2VSRi1UT2JlYmtYZnN5TjZ4aDdpbVJqZ3VrMjhydXMxM3dKeVozdGgtWFltSXFnZ05wY3UwMGZYSWl2cENnVDFZV0tUZ1hFUFhEcERQUTBz?oc=5",
     "time": "12/17 10:38",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《盤中解析》AI利多點燃台股反彈 漲逾千點攻3萬8",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14WjJrLThBNGRaSHlMaG9USU1HMkYtQjJWa19IQlpuQXEyYlZLQUVoWVlpY2R2dU0tdjhQeXdVNDJpcWFpMkJRNDh5RmdEVnpFOE0wbnYydUZIeFcxdDBj?oc=5",
-    "time": "12/17 10:37",
     "category": "半導體/AI"
    },
    {
