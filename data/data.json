@@ -1752,8 +1752,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-27 15:53",
+  "updated": "2026-12-27 16:44",
   "items": [
+   {
+    "title": "聯邦投信2027年投資展望：看好股市投資潛力與美國投等公司債",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9964802",
+    "time": "12/27 16:30",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "外資買超助攻台股重返38K 土洋對作下封關行情能否續旺？",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CVTZKNmlvQlNCeGhIQlZTRXNSenRGX0FpZTBXUzM0NWVLN1RQbExpdEhNdk5xak9GbVlJSWd4YjduUThpUS1nbTlTRUV2dE1lQW5TaFJBcjRacDJBR2tB?oc=5",
+    "time": "12/27 16:19",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "PIMCO：AI 風險已成為總體經濟風險 跨產業分散配置的保護效果減弱",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9964784",
+    "time": "12/27 16:02",
+    "category": "半導體/AI"
+   },
    {
     "title": "佳醫受惠心臟外科高階耗材等產品 法人看好後市營運前景",
     "source": "經濟日報",
@@ -10132,36 +10153,22 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4OGFXcWJDU2pkQmZMZXNLVDhsOTZaY2JOY05pR2lxNS1JckNDNmNFM0hDSWJ4RDRRcy1DS1pPQ1FSM0F6WFJ3OTJCX0hxb1J1aXZvZkV4c1doclRzMFE?oc=5",
     "time": "12/16 22:33",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "AI anxiety moves from layoff worries to existential fears - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
-    "time": "12/16 22:18",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台鋼跨AI光通訊市場看好主權AI 新產線2028年放量| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3QnZndDZxRGpIZXBRVTVaNUtlRnVqbnE1X0d5cDZCeUtBVHRGR095b2JoTl9MSl93UkFxRVBHRGtubVVWVmZ6VTVnTnI4N3dEUzhJVVJqT0lWYWxRQnc?oc=5",
-    "time": "12/16 21:51",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Cyera hits $20 billion valuation as investors bet on AI security - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0JWTnNsc1czSXY0Q1VqTldMX2F0dlpibjlEWU4wZDNMOXVab1FvUUxmSmRuMWg0VU5vWGpXNU4ybm1MRVkxdlUwMVBVRE5FZlI5V2pxQnB2OVE2LTVEeXNBZ3UwaGQ0a3FSS3FGR2d4dmhPZDFTVDNwLW5rRlNaN2hUTmdGYVE1S3Z3ZUdNc1c2WFBtQWVsLXRWNF9VZ3puNWNZNzRjb1ZaS2VoOHdmcXZnNA?oc=5",
-    "time": "12/16 21:33",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "法人/籌碼",
-    "title": "佳醫受惠心臟外科高階耗材等產品 法人看好後市營運前景",
+    "title": "聯邦投信2027年投資展望：看好股市投資潛力與美國投等公司債",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/11074/9964750",
-    "time": "12/27 15:36"
+    "link": "https://money.udn.com/money/story/5607/9964802",
+    "time": "12/27 16:30"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "PIMCO：AI 風險已成為總體經濟風險 跨產業分散配置的保護效果減弱",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9964784",
+    "time": "12/27 16:02"
    },
    {
     "category": "大盤/產業",
@@ -10176,13 +10183,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zNVRQbGtMWnF0ZVlMdHc5ZWdmQzhjckxROXRISTJDckVERE8xTFNSUlA1OWRWLWpfR0Vhd1dYbkh2OVJ5MTdQaDI1YzZEZ3lQSWxvMzFXYk9UdDRKV0E?oc=5",
     "time": "12/27 10:14"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "《基金》投信：基本面仍具韌性部分AI股浮現投資價值- 理財",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PVnUwQ1NDRzlrSENUQU9BUThxZncwN1c3T3JVekszWVNFX2ZCS2x1VzllaWpNYUxlTGtnQ2dPaVVvc3A0S0FxYVZWOHRUQjV6a1FEMVpES082U0x5Tktj?oc=5",
-    "time": "12/27 09:37"
    },
    {
     "category": "工業電腦/電子",
