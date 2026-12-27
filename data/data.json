@@ -1752,7 +1752,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-28 05:34",
+  "updated": "2026-12-28 06:38",
   "items": [
    {
     "title": "台股封關周決戰4萬點- 日報",
@@ -7719,13 +7719,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "AI基建前景轉樂觀亞股追隨美股漲勢多收紅| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hSWVnbTVZM0dzTjhkbk43Vk9sYU9saXMzM2tkX2ZrWGFXTlVsSU9pMGE3enBKLXNCV0VCNXFSR3RlSW10OXFHdkhrZzlHMUxRblpNS2VwdmhldFRHNVE?oc=5",
-    "time": "12/18 16:38",
-    "category": "國際/總經"
-   },
-   {
     "title": "China stocks lose their lustre as AI euphoria gives way to hard reality - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5",
@@ -7773,6 +7766,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlVmptX2JJTFVZSlZwSFFsTUVpYjIxZVR0ZEdvaDU5bWtudGZTdXMzUG9NWEtuZWd0cG5LTG9kUFJWVmNpNFU0akNxMk5qbmphZ2JXZ1l6R09YZEVaREE?oc=5",
     "time": "12/18 16:17",
     "category": "半導體/AI"
+   },
+   {
+    "title": "AI基建前景轉樂觀亞股追隨美股漲勢多收紅| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hSWVnbTVZM0dzTjhkbk43Vk9sYU9saXMzM2tkX2ZrWGFXTlVsSU9pMGE3enBKLXNCV0VCNXFSR3RlSW10OXFHdkhrZzlHMUxRblpNS2VwdmhldFRHNVE?oc=5",
+    "time": "12/18 16:00",
+    "category": "國際/總經"
    },
    {
     "title": "韓國副總理盼出口自研AI產品稱正與部分國家洽談| 國際",
@@ -8930,13 +8930,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "林憲銘：AI發展不會停緯創明年再捐200萬小時算力| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uUW8xMjJjMnVrMm1qMW9MY1g0YXl0UTdGWXE4SUR5ZGJPVFB4bklvNFV1b3plYmlYeUdpM0o0TWhGZm1wcVo5T0VqWHM0NVRYSXVQc3RZZmtMRmpmZEE?oc=5",
-    "time": "12/17 19:23",
-    "category": "半導體/AI"
-   },
-   {
     "title": "房市管制4鬆綁楊金龍：抵銷升息衝擊、房價再飆漲機率不高| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUUFVJbEh1dDBlbjhwNlA1UW11REFRMWd1SEJsSFNSRzNZTzFucng4ajNxM3JKem00cE1JZEY4MWk4ZTV5Sm9Cb05KeDBxTE85aDNPT0tCTmdycW5ZVnc?oc=5",
@@ -9159,6 +9152,13 @@
     "link": "https://money.udn.com/money/story/5607/9946447",
     "time": "12/17 16:04",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "林憲銘：AI發展不會停緯創明年再捐200萬小時算力| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uUW8xMjJjMnVrMm1qMW9MY1g0YXl0UTdGWXE4SUR5ZGJPVFB4bklvNFV1b3plYmlYeUdpM0o0TWhGZm1wcVo5T0VqWHM0NVRYSXVQc3RZZmtMRmpmZEE?oc=5",
+    "time": "12/17 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "台積電一檔占台股逾四成學者示警AI榮景背後隱憂- 產業",
@@ -9409,6 +9409,13 @@
     "title": "台股終場漲1400點收復10日線 台積電收2090元",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUakdVb3Y2UmNBSVUzLVpQTkpxUHA4a1c1S1pTbTBQYXlpWVhYSlBkdlpERWtPejdqS1U2cE5wUkRSZnU2XzNSdkZzaDlFbURvXy1YRzItTVBoLURvQ0E?oc=5",
+    "time": "12/17 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《日股早盤》半導體飆日經強彈1491點；稀土股漲- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fY1VXQzRMa2VSRi1UT2JlYmtYZnN5TjZ4aDdpbVJqZ3VrMjhydXMxM3dKeVozdGgtWFltSXFnZ05wY3UwMGZYSWl2cENnVDFZV0tUZ1hFUFhEcERQUTBz?oc=5",
     "time": "12/17 16:00",
     "category": "半導體/AI"
    },
@@ -9893,13 +9900,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUVhNd3A3MEppeHM3V2paOUpITUxzMTVlZTVxRGstMHgzTE1FQTNxbXYyOHFCNEp4VTREeW9YTUVDMkVWVTltcmxOMzhuVWJiSEtmUmpRaEhIR1NHQmJ3?oc=5",
     "time": "12/17 10:41",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《日股早盤》半導體飆日經強彈1491點；稀土股漲- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fY1VXQzRMa2VSRi1UT2JlYmtYZnN5TjZ4aDdpbVJqZ3VrMjhydXMxM3dKeVozdGgtWFltSXFnZ05wY3UwMGZYSWl2cENnVDFZV0tUZ1hFUFhEcERQUTBz?oc=5",
-    "time": "12/17 10:38",
     "category": "半導體/AI"
    },
    {
