@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-27 17:39",
+  "updated": "2026-12-27 18:37",
   "items": [
+   {
+    "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9964897",
+    "time": "12/27 17:53",
+    "category": "法人/籌碼"
+   },
    {
     "title": "2026年第4季台股歷經劇烈震盪 反彈機會在哪？",
     "source": "經濟日報",
@@ -1809,6 +1816,13 @@
     "link": "https://money.udn.com/money/story/5607/9964670",
     "time": "12/27 14:47",
     "category": "大盤/產業"
+   },
+   {
+    "title": "AI攻擊央行、減重藥衝擊食品業Syz列2027年意外情境| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pbms3VWlfM2RrQzh6REZXcmFUUUpxMDQtMDg4dHRRWDlpczNaU2p6MkpxRnZJTHk5aE1lQmtvZWk0dXF4ZzZ3eWh1bVY0Ymh2UWpVN2tSd0FaLXpSQk9V?oc=5",
+    "time": "12/27 13:37",
+    "category": "半導體/AI"
    },
    {
     "title": "台股波動牽動年節送禮預算糕餅業搶攻K型消費| 產經",
@@ -1951,6 +1965,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Bus driver dies in Pingtung crash; 3 foreigners among injured - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NOWVIdGNvMU5MTTRfSnJmdFNuSVh6NTJEWmM2V1NWT3IzVlVBY2RiSkNfUU92RmMwV0dwOVRfUVZrc2ZxOGZjWjl3eDN6TjFiTzNRTmR3?oc=5",
+    "time": "12/26 20:25",
+    "category": "大盤/產業"
+   },
+   {
     "title": "捷克學者：半導體為台捷關係支柱看好技術人才合作| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HZ0RtVVlGc18xZUlhZDFfejJ3ZnVIa1NPc0NDaHZYbkZYU2pwNGhoLVBwM0RUTHRtMjdMMUtEaWl0TjdnRDItVG51SWdQNjhmVkFPXzNtSDJmOEc3ZVZn?oc=5",
@@ -1963,6 +1984,20 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiT09udEtLTGtrMEFmSl9MTTZIOUpodlFTNWhWT29fUXBzRVlUWUhmNXNIWVdzT3QwOTVUMGtRaDNwdU5naFZRazEtVkZVcGxSQ0Y0N0VOeld1QVNraFJJ?oc=5",
     "time": "12/26 19:40",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Temperatures could fall to 6°C early Sunday: CWA - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaNlNUZjJtUFZsQ1BpT2V1Y0lSbjlWbU1XUzdrcGxoZl90dzJwOFdkN0MycGRDZGZsTlU3djgyM3NoemdMRFA2eTFxdWlXVHZJZTZSYXdR?oc=5",
+    "time": "12/26 19:30",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiex may reach 50,000 in 2027 despite slower gains: Analysts - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kYlg0XzVMak1CYnpzZTk5QjVxTzVNTGtEMzM1SnRzVVp4T2xSMGJhN1BjeEliWFl5MGg2WVpIWW5pSGFnOThfY2tiMF93aks1WEt4MUJ4aw?oc=5",
+    "time": "12/26 16:55",
+    "category": "大盤/產業"
    },
    {
     "title": "《半導體》威剛CES秀AI新布局陳立白看旺明年記憶體市況- 證券",
@@ -1998,6 +2033,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93aVIzeFd0d2F4T3NLUGZIMHpHYXE2clh2anFLY1lIOXRTX3hlVnhtSTdBSEdFclZIeU8wSlJGUExicEYxTm5PcmctUmZ4R0lmNnNrYkRPZUUwcC1vdUE?oc=5",
     "time": "12/26 14:15",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Taiwan welcomes calls within Honduras to restore diplomatic ties - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PYXpPY1BMcEdtcGNfazNqVS02WWtUOC0xdE85dm5QcmF2eE5SSHFGWlpYQi11aThVVEZBdEdBZXZLUGoxY0U0OVBEd19RYnRoenJQbjV0QQ?oc=5",
+    "time": "12/26 12:50",
+    "category": "大盤/產業"
    },
    {
     "title": "紐時：美AI領先中國約6個月管制新法可望再添2個月| 國際",
@@ -2238,11 +2280,25 @@
     "category": "半導體/AI"
    },
    {
+    "title": "KMT wins 14 of 22 local council speakerships - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rLURRSHhCemxNbW9iSndUQ2RYQ1ZzT1hQNVZ3anhMcmE0cTYwVER1YzNGaDZycTkzWk0yQXptcXQ5ZEx6S2FGaEdpa01IRDVNVXoyb2pwcw?oc=5",
+    "time": "12/25 18:40",
+    "category": "大盤/產業"
+   },
+   {
     "title": "女股神12月兩度加碼＋外資調高目標價台積電後市看俏- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2xFZ0dTTGdnYW50cXowQjNMbS1fYlg3TFdUcjlmeFlNNzAySVNuSFpQWkhLTERIQ3FnbTJIQkZnNGU5YnR1akkwTVZlcGNXeUl2NE9kUnJaUlIySjI0?oc=5",
     "time": "12/25 18:10",
     "category": "半導體/AI"
+   },
+   {
+    "title": "EVA Air to ban power banks exceeding 100Wh from 2027 - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNnBsYTkxY0xkZlFyUWZ0VDU3cm5DRW1OSE1GZ1RYRkhadTlzTURybDJCdmMwNkVLcmpLNTcwc2h6bzl5LThBd19OUjNub21mZ3haUkFn?oc=5",
+    "time": "12/25 18:07",
+    "category": "大盤/產業"
    },
    {
     "title": "台股年線負乖離創極端，穿越股市多空循環，林啟超教你時間換空間 Ft.國泰世華銀行首席經濟學家 林啟超",
@@ -2658,6 +2714,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Taiwan Costco says 870 members' records accessed in data breach - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2clA3bmV1Vl9DRjNYUm8wNWVxeXVsZzlHRFRJY2hYUTQ4amNqSW55UnNYVzczbmI3emdxM2pkMmltOEhtUTRHcWd6clM1N0gxZ1B5TGZGYw?oc=5",
+    "time": "12/24 20:15",
+    "category": "大盤/產業"
+   },
+   {
     "title": "今日最夯股／正新漲逾8% 外資連買五日有何利多？",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9961041",
@@ -2777,6 +2840,20 @@
     "category": "大盤/產業"
    },
    {
+    "title": "China shows no sign of easing military pressure on Taiwan: Minister - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RnRsWnJlMVNXOHlkNjBhdVRSOHdvaU1rX1dOeEM4NlFhSmdHZkFPb3p2TUhlWEhLWDhCcWlOeGhsYXNlMktGX3NuM05GS1k0c1R0ZE45Yw?oc=5",
+    "time": "12/24 18:04",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "80% unhappy with police killer's reduced sentence: KMT poll - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aY0p5al9ibVptamNURXo1UEc3QS1pRGswRUo5UWY1VFV1cXdPMFpRLWo2SV9qZkV6U3Nha0xkUDRlVVRTempHWnRvQjBZUGFMRXlDcF9Iaw?oc=5",
+    "time": "12/24 17:47",
+    "category": "大盤/產業"
+   },
+   {
     "title": "美晶片禁令恐拖累半導體投資？ 機械工具機拉貨熱度已到明年- 產業",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IRFVqUzJHOHZSVlFURHZZV2wwd1ZNZk1STVgyQUpaOXRkTnFRWmZqdERmdUV0N3RGZ0tTQTc2LUlROWxNYTl2LTdvVUp2MEE4V25fZGZ4X2hoc3YtVHRn?oc=5",
@@ -2789,6 +2866,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XdzlWcnVrUXR5VFM3bTloWnY4UjZMUU1WYmFBenM4RWtKZ0pVOEMzVXFfcl9mWjRSLXh6UEl1dDJPUFpKSWROUl9kZjdySWdIaXJCb0U3MThINElmTnpN?oc=5",
     "time": "12/24 17:30",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "DEFENSE President Lai invokes 'peace through strength' at joint military live-fire drill - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zdzF0OHdWTGd3Q1p4VDBhQ0pGcmZuUUl6Zk5uZjlGNEtyYjZYaDFNVkJGZ2VKb0cyU1JUOGlHYjRsZXo0MWNBU1B6cnRiRGl1cUFTeWhMRQ?oc=5",
+    "time": "12/24 17:16",
+    "category": "大盤/產業"
    },
    {
     "title": "東森國際前3季每股賺近1元 明年加速AI轉型",
@@ -2882,6 +2966,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "China has no sovereign rights in waters east of Taiwan: CGA - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YVnAzWVo4UXJfRndVQ196TW9TbVJmeHZadU5LY0hmdEw2WDZrdTN5VnBndWVQNFpXUVJ1S2owRlQ0Qnh6aDRNVWpqaUpXWDgybVJ4REU1aw?oc=5",
+    "time": "12/24 15:18",
+    "category": "大盤/產業"
+   },
+   {
     "title": "外資回補253億連二買！台股重返38K卻藏隱憂專家揭多頭扭轉弱勢關鍵- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0RzVoS1JyUlNBbVdlRkdJYS1VSTJULTFKaG1kLXBOMUFXT0JUWmJ0NEU1MVdhSk13ZlFMaEtabmlVd3JnOWpxbl9MeFJxNUgyVXFMZXl5UlBRc1d5ZUpr?oc=5",
@@ -2936,6 +3027,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTaTNWNi1UZEVzVXpTTkdMWUhtMEkwanZKTzFvc2xCUDhObW9MUWxFZkIzNG1QWWRkQ0ZIbGU4SGNhLV9qbW5aOW9hcmFVZ1ZadW5xNkVFMDFrQmpPVmc?oc=5",
     "time": "12/24 14:55",
     "category": "國際/總經"
+   },
+   {
+    "title": "Taiwan urges Beijing, Hong Kong authorities to release Jimmy Lai - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XYVRINDc2Tm5wRTZmQXJ1QVUtREJnOG9Ha21iMWtjZEtkeXF2eVpHSzRXOXlVV3dsQlRzaTFGeFdxb3cxSFJvbzN6cEhwVVlMQjl5TlI1dw?oc=5",
+    "time": "12/24 14:40",
+    "category": "大盤/產業"
    },
    {
     "title": "《半導體》華東產能利用率達7-8成拚封測漲價、明年營運更旺- 證券",
@@ -3005,6 +3103,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sSHZnNm9XZEkxQS1CWDV1VnZaUzV4aHNWOGxvbHluQTJvYVk0LU5SNllnT1M4TFl3cUFoOU96aS1PWGlwa2E2cmZlaHZqd25Qd3lha1NxME1IM2habmc?oc=5",
     "time": "12/24 13:49",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiwan shares close up 2.06% - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55ZEx4ZHo4b2hBSkR0NHpwR2Flc0tHVEgtX1B2aVF0c21ZNGFqVnpCbklqZ21lV2ZOVUNGNF9RbzdFQzR0UkVMdmJ6MU16WUpOcDhKY3dLQQ?oc=5",
+    "time": "12/24 13:45",
     "category": "大盤/產業"
    },
    {
@@ -3680,6 +3785,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Taiwan children report lower life satisfaction: Survey - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FczZnRkF1T1MyQ3dfYWQ2akVRTHZlMHdXZVl3b2tQT2gySWp3WThIYWVQV09icjBhZjZkVWpWdzBsamN2YVY1WTVBcFAyUmVubEZLMmVn?oc=5",
+    "time": "12/23 17:07",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台股逐洞賽｜大盤震盪加劇！靜待美通膨數據生技新藥、資安族群成焦點- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42eHFfT1VCbHJ4N3NTZEtXbnBLQUhtV0c2ci1tcnFjTGdZbEk5TWd0SVktbWRCMEZyMWZoVzhyekdjR0x4MDZPaDlMcEt0OUh3aVE0a3BwODRWbmNsd2Rr?oc=5",
@@ -3776,6 +3888,13 @@
     "link": "https://money.udn.com/money/story/5607/9957997",
     "time": "12/23 15:10",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "No timetable for bringing in Indian migrant workers: Taiwan labor minister - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VX2IwV1ZFc0VOdzNOR3E1YkUzdUxibnFFM0RaVTZYUldOd1R6SF9FV0F0bVpDcF9YTlNlTFNKa3E2amJ5NVExU3JVQmRfNXkzWnh1Y3JR?oc=5",
+    "time": "12/23 15:08",
+    "category": "大盤/產業"
    },
    {
     "title": "台股重挫1,396點 生技股逆勢大漲4.36%、資安股亮燈",
@@ -3881,6 +4000,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90REFURmI3QkN6SGtuWUZpa3RjcEhkMTJJZ1p5LXVweE1ydjRpYUQ2Nm1RcFItZVRZbW5UVkJDcXA1UGpyT091YXBjY3lyY3RmRzRwWkNuYm1iamphRlE?oc=5",
     "time": "12/23 13:51",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Taiwan shares close down 3.61% - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtd1NsUjA3T21kUTB5YTBNYUVNak9FT0dCb1YyazVvNGE0bmktTnhDcE1pUkphRnlEeHZJNEpQZEItb1p0ZVdXb2NETEltR0czdGVhNlpidw?oc=5",
+    "time": "12/23 13:45",
+    "category": "大盤/產業"
    },
    {
     "title": "Morning Bid: The good, the bad and the AI - Reuters",
@@ -4189,6 +4315,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jUVl0bjY2bkVmNGFCbEVsVHdKdnRjWGdWeVRVeHE4aFZBRk5wYUNLeWZzdVhiX1ZSWWVyR3VhZ1g5TWpPYXhOQW55RFVoVEVCNnQzT0ZTb0ZYNlpXcGtB?oc=5",
     "time": "12/23 09:32",
     "category": "國際/總經"
+   },
+   {
+    "title": "Taiwan shares open lower - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0cE02dS1JUmFveGtmS25MQmc3RmNpcDQzZ3h3RWQyeVM0UV9rN0tnNHNCRTJHTDEtN0p0eE5hOExYYVlSSVdqZXdUUVJMS2ZoZEh3YlV1Zw?oc=5",
+    "time": "12/23 09:26",
+    "category": "大盤/產業"
    },
    {
     "title": "台股早盤跌逾200點失守五日線！高價股一片綠油油 記憶體逆勢抗跌",
@@ -4688,6 +4821,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Taiex ends down as U.S. House passes chip export control bill - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mZ1gxcEdZdnlHblJNWWhsQmlJWm9rZUlydFp3RTh3c3Z2NU5uODZPbVVIRko4cFc5Z0dLNlVmYUdvbzAxLWIwR2FiUW5sdXFiNWd1TGJrMA?oc=5",
+    "time": "12/22 16:52",
+    "category": "大盤/產業"
+   },
+   {
     "title": "《日股》AI鏈全倒日經轉跌0.69% 輪動偏好3類股- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SMGJEc2J3Sk10ZFVlbmJyNjBPRWpSaDV4SGpYU0JZVHRRQ3pDbGwtUmc4R29YdUc4RnphOS1pVzl0eHRqY3FMWjhISHFyMjFidk1oZXhWSjlac3ZGakxF?oc=5",
@@ -4749,6 +4889,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MSFZLWVhFTFRnY21Md25LYkxnb1o4eW5QV0d5YkZLX3U4ajdjOW8tREdBd1lPaWs4bnNreXcwUXRFdHZ2WTNCSmFYTjl6VWxiY21vMXlJcnBvQmxwekE?oc=5",
     "time": "12/22 15:45",
     "category": "半導體/AI"
+   },
+   {
+    "title": "Premier, major parties question ruling overturning police killer's sentence - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJcmRXXzJaTmtfV2RkNURBSm1EQ0JnRzduNjNqV3kxMzAzb084dzhZenp3OEdLb0RmaFVDT2lmOGE2ejVqMDZTdmU4RGgySlpHbEtIZS0tYw?oc=5",
+    "time": "12/22 15:45",
+    "category": "大盤/產業"
    },
    {
     "title": "《半導體》AI助攻！聯發科品牌價值衝破25億美元、躍居全台第二- 證券",
@@ -4912,6 +5059,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Taiwan shares close down 2.16% - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yLWhRZ1NrRzhfUVJwQmlmSDNEOTZpZ0xzb2lqSnd5TDEyWmFWNE52RlNTWUJaNzU5THhUeG9COHBETXlVY3BzTTBhTlFOWTB2VHdCWEw4NA?oc=5",
+    "time": "12/22 13:53",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台股重挫853點失守3萬9、月線 台積電跌50元 電子權值股賣壓湧現",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9955424",
@@ -5036,6 +5190,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SNXhXUWJRYmFWOG1mRUF1VEQzTmFiQ3B6a0tjYXBlS1dIRGUwYVRnTkdib0lxTDVuUDdNU0FTbmo4MEMwbF92YUJTY2hOSTFDSVNzblE1aENBUDQwOERJ?oc=5",
     "time": "12/22 12:21",
     "category": "工業電腦/電子"
+   },
+   {
+    "title": "Taiwan requires doctors to honor patients' advance medical decisions - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RMjJnQXpzcUZWVG15ZGNsMllMMFZtTmRvVTRCYjJOR2VhSnllYXVWUGxrNXFoY3dlekFGMDRzcUVzS0NMOUpFNThBQndFUTZ1bjE0NEZncw?oc=5",
+    "time": "12/22 12:21",
+    "category": "大盤/產業"
    },
    {
     "title": "PQC 資安股旺 法人：別只看題材，這指標才是選股關鍵",
@@ -5605,6 +5766,20 @@
     "category": "半導體/AI"
    },
    {
+    "title": "DEFENSE First U.S.-made two-seat F-16V Block 70 fighter delivered to Taiwan - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfTEE2c1FLN3hIOURMYU1DWDMtYWF6dFZvODNucGVQdGdmM1FlcmNoRlhwOG5VQ0NqNU82ZnJGQVMydHJHRDF6TUNBcXRTaFBoTllfQ2JRbw?oc=5",
+    "time": "12/21 16:52",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiwan shares end sharply higher on tech rally after U.S. gains - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93ejJsY1NENDZxZHB0N28yY1h2LXNOMmdHRHBFV1JRVHp4NG81Z0NGSWJJTVVtT2M0VTc5b3BkV2xna0Z6UzE3aFd5SWFHcktfQXZTMEJBZw?oc=5",
+    "time": "12/21 16:48",
+    "category": "大盤/產業"
+   },
+   {
     "title": "外資買超台股472億元連2買　加碼金融股",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9953579",
@@ -5759,6 +5934,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "Prosecutors appeal reversal of death sentences in Tainan police killings - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BX2lhUEhzd3hERXB1WVZTVmpMOUliQjBPVmtGd1RmdUtwWmI1N2taajVDWkZMcjVCQXhtdExYQnl3WU5RdEx4eGdVT004RzdnX3hHTnln?oc=5",
+    "time": "12/21 14:49",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台股強彈1083點接近40000點大關資安生醫族群帶勁| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WekN0bncxbkYzbkhUVmxiWWRPbWI4TEN2MjZrSUtia3J5alY2R19Fdk9KM1pNODlXTWhvRnRUVzI4aENlWXhlcW5ZeE9MazhZMVZ2eE8xMW41U1liUlE?oc=5",
@@ -5812,6 +5994,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01ZFl4X1NrWlpGbVRiSExFdm0zRDNKSmQ4czlpd1dPSlVpSHk2ek9oeVVwVVN3azFyeEZ5MUhPS0hENlVkT1RoaEdMdExJaURNamJ1V04ybVAyVUo3akE?oc=5",
     "time": "12/21 13:51",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiwan shares close up 2.82% - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93V3VVTlJubS1pOTA1dnliODU4eG5yLVVnS2FTNmN1Z0wwcjFOejJnR2FpbXJBcnMtQWE3aUgtajF4TDktSjgtblZreHRRYUcxTkNCWWpJMA?oc=5",
+    "time": "12/21 13:48",
     "category": "大盤/產業"
    },
    {
@@ -6386,6 +6575,13 @@
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92WUZNNjduZnZpMXB5VkFBRUlDcm8xSW8ybFZoYzNxMld3SVNUUmpKVXU2SXB0VE5yZWZZS1N6NVZIZEwtbUxud3N3bTNRcWw2d3VzdG9zdw?oc=5",
     "time": "12/20 18:19",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "All 108 U.S.-made M1A2T tanks to be combat-ready by mid-2027: Source - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhV0oxT09qSE12SF9PN3BUVWo0RWw3V09WUHJibGlGWDNWYzJheGdiOEZtWk81dlYyTF9VRWdGOGhib0QxOUtMakd4cnZoTS1kb0ZoZVRxMA?oc=5",
+    "time": "12/20 16:36",
     "category": "大盤/產業"
    },
    {
@@ -8545,13 +8741,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "外資轉賣超96億元減碼主動式ETF與金融股| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mbTk2SERJVlQyandqVzJ4aWpaU1UtRWxVYS00THJJUlltZDNtdjdPVU0wWlZUOC1wTVJkVWdQUHhSOG02emphMVlDc2ZsVV9yS0RtRkU1RnVjcExndmc?oc=5",
-    "time": "12/17 19:37",
-    "category": "法人/籌碼"
-   },
-   {
     "title": "林憲銘：AI發展不會停緯創明年再捐200萬小時算力| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uUW8xMjJjMnVrMm1qMW9MY1g0YXl0UTdGWXE4SUR5ZGJPVFB4bklvNFV1b3plYmlYeUdpM0o0TWhGZm1wcVo5T0VqWHM0NVRYSXVQc3RZZmtMRmpmZEE?oc=5",
@@ -8794,6 +8983,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9946447",
     "time": "12/17 16:04",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "外資轉賣超96億元減碼主動式ETF與金融股| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mbTk2SERJVlQyandqVzJ4aWpaU1UtRWxVYS00THJJUlltZDNtdjdPVU0wWlZUOC1wTVJkVWdQUHhSOG02emphMVlDc2ZsVV9yS0RtRkU1RnVjcExndmc?oc=5",
+    "time": "12/17 16:00",
     "category": "法人/籌碼"
    },
    {
@@ -9957,218 +10153,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hR0dadDhNQ0E5QThaalhlc01ON0ZZYWUyX3VvSF9wSmFHRUNjSUVEajA3OVpsT1VpZDEwcFpLcEgxNHhZV0R3elZBZHpkamhfVW9wdnR5bHNNWmlIZ2R3?oc=5",
     "time": "12/17 03:47",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股止跌反攻能走多遠？法人曝四大訊號牽動年底行情- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01XzliX3VHa1Q1aDJWNXZhRjhUS3NGc3RQQTZnaE5nOFBhUFdGMS1CcF8zbmtjaTdjSW5oZm5yZ2t0bzZ4dnppYk9wZnFrdGp5Rk96Z1NHdFRJV2RrZUdn?oc=5",
-    "time": "12/17 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台股融資斷頭大洗2,350億元V型反彈多方買盤登場法人看好年底作帳行情- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0TkVCSEFSQllSdEdySUl5YWVUNVI2bk5EYnFvYW5ub0dMOWlqM0gtc3MzTWNJRzl1b3FYX2pONEdFOGNPbzNUOUExa083MjN6STBrbFBIdnFCTnMxaDlV?oc=5",
-    "time": "12/17 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台積電德州設廠拍板 直面馬斯克Terafab 台廠誰能兩邊賺？",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2XzhUV3hMTlNabmVwMEQxTFplZXJfeHdIWW1hZXM5dWR4OUtKTFVHODdNbmpLcmhWSTRiVDRWOU5GQ19mbXpwUWxpZ2dfWTFoYTZrS0R2ekdWMHQxRnpZ?oc=5",
-    "time": "12/17 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股破底翻後誰最有戲？法人點名12檔強勢股台達電、聯發科入列- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TY2xkVmtvMlZXcUphR0w2YnJ4RFUtRk9lV3hQcGZ5bmJOcEZGT3RGU2I2WnR4clFTQ3ItUnRPR2o1UElscmVYU2lkSE5WaVd2YjgzaEM2a19MXzNTV1Iw?oc=5",
-    "time": "12/17 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "真雪中送炭！台積電目標價 高盛喊上5,000元",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45TkE2MFlUV2lqcTd0cnhyS2x2TmxfRWNqdzRZaENMdE9vQ2tYTVJvV0JYZmZoWFpjZlJkVW5yczhNanMtaEtnbGRqVkZxLUFhRzdQV0Z3U1JuMmhzbExj?oc=5",
-    "time": "12/17 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股ETF漲幅前十強出列- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWUUx2RHZ0ck9xREhwbEc0NTZBakpzVFVRLW95SHI2SkFBM19FUEtUMjg5b2NkLTNVMXB6cExzN054TlpsTEYyWnNuTmp5RlB4N19XcWltcTN3bHhNV0c0?oc=5",
-    "time": "12/17 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "九檔台股高息ETF換股伺機進場- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VbzVlakN1VkpvOEtpUGdWcnNpSzNYOXhBSUNpX3JEZEF5QU9DQmRPOFNiNFIwcTk0TG5MdWRTaEdSOWE0YUVxUFpSLU9SNUlkbmZnY0NKZThpSUdJRGtj?oc=5",
-    "time": "12/17 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股均衡布局高息選股優先- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yOFJTZnhnTV9BWVJ4WEp3M1FDSE55MHBUOUViUVQ0WllCVGl0SDNIZTNwS2Fub25naUsycmx1MVpGZUdfc0VpZUxzUVVESF9MOUxsRjFDZU0ycmFBZl8w?oc=5",
-    "time": "12/17 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "4檔定期定額台股基金 漲逾3成",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ldm41cFlxWXZDSlQtcTRzeHNaQXU4U2l4ZVFSNGJyMVp0UFIyMlU5X3VXMDc5NkFmY3dYNXZjVlRKWVZUQmdYdUVhOFVTdkVCNEtQWFJ4Wk4zN3ZrMFhZ?oc=5",
-    "time": "12/17 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "美出口管制新規上路！日韓享豁免、台灣未入列台積電A16迎新考驗- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaVdIVG5SZmpXSl9KNHRNZFZOZWRnY1JoSlU5alhsZGdPbG9OS0ZKZVJtSGlEZ0JmdGxUMS1Td0JmY0NGWDVnaC1zRUlzcmtic1owZEpqZ3dvVHYzY3VB?oc=5",
-    "time": "12/17 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美時外資連四日買超- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYZUVnMEl6R24ya2RnSlBMd0J6U1FIV3dkczBYWXNadUlwaW4xOWwwdlh2UFdTT0FkNkxwSFlvdjdkSUhRRDhlSWM5RzZndExubE1nYmV4N3FMVEw4d1dB?oc=5",
-    "time": "12/17 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台指期結算急拉翻紅- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIR1BoWGdIdnZwTmFsM2lFUDRNVnJlV2tQSFYtaVhRR2ZadURkcWp6eG9KM2xvRXI4QkZuQnJZUU9iaUxxRnV4SmtndUlrMHFLU2RybmF0UUpOVENiajFB?oc=5",
-    "time": "12/17 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "台股融資斷頭大清洗V型反彈多方買盤登場法人看好年底作帳行情- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0TkVCSEFSQllSdEdySUl5YWVUNVI2bk5EYnFvYW5ub0dMOWlqM0gtc3MzTWNJRzl1b3FYX2pONEdFOGNPbzNUOUExa083MjN6STBrbFBIdnFCTnMxaDlV?oc=5",
-    "time": "12/17 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "臻鼎11月獲利為何翻2倍？三大業務年增逾4倍 法人估光模組毛利率明年突破5成",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPejlVQU9PYWlDNWs1SzF5T0RULWJCNmZsYklhaWc1R3FGRXB1cTVrWGlLZExYdmdCU24xZWxYcC1zZ08wODduZ05qSllCYzVOTTV5eUxvalN3RnRjdnk0?oc=5",
-    "time": "12/17 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "聯電豪砸千億攻AI晶片財！獲智原IP授權大降開發驗證期董事會重點一次掌握- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JQkpYLTNvTE0yRFRLTl96bnlyQ1FwU1BPdUlOOU84ZVNtY1RaUjhtNHhOcm5lRmM0elp6b1ZYbzlnZXFCWFZqTm9oMUN2SEZIWVB5WjFFc0dzTHFCZ2dF?oc=5",
-    "time": "12/17 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUR3Nk5SQ1Q0eXFJR1RmMEl5c1FxcFp3d2VLZFFIcEhzeGg0LU1ibElXb0s5UFEtLVVMRDBWT3lkR3RJcXdYaFhLUFV5MXU2eHI2bld3bGNRa3IxM2NGdW1tQXI0MUJiTVRLWUdlc3Y5WmNtN09hTjRVM21hTFFxMHItSXVRZXY3TzV5MHluWTQyelBpYkZIc1NBWWFqcmJiLXd1ZlkxeUtHZFBH?oc=5",
-    "time": "12/17 02:51",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "2027 ETF 創富／玉山投信市場策略部主管葉家榮：主被動式混搭 創造報酬",
-    "source": "經濟日報",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZExPcUhYZDl6RGVqMTNlbU5zQi15MldCMVVLZGZJZnpMeEthTWVIQkhIbVpBcE1yUTRCY2swSk55QS1ZUFpuSkVPT3BwQVBFUXktTmcyMTBfQdIBX0FVX3lxTE5HdmFZa2hqQVFnajh2Um5kSUxEaWJ1LW1rNjhSaFdlT21qZ0J3M24zTzNLTEgwbVdtTEZaME8ycWx1NWZCTjdHNmxhcFhaeEZqdG1uLWtyUDhpa3R1ekJR?oc=5",
-    "time": "12/17 02:30",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "Fed高官示警AI融資風險恐致市場崩跌及信貸緊縮| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BOEVvb2VkdXd3OXlIU1F5dGFwUThxcmNrNU1FVEluSlE3WjRmRXg3TE15N1BITjVMdUFsWEYzMTZCYnZyMmRJYWhWY1BveTBuM3VaYmh4WmM3TzZzLWQ4?oc=5",
-    "time": "12/17 02:12",
-    "category": "國際/總經"
-   },
-   {
-    "title": "市場憂AI前景歐股收跌| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xWVhhWWVSdFk3VFlQMFFtalZHYmNQa3hFN1Bob3pQZS03T3JDV0FRRlV1a19jbnl0VDJUYjBQTkR3MkwzdnhQQkhxa0tNLXpOTG5KRUNJSi1JYW5JRmc?oc=5",
-    "time": "12/17 02:05",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美參議員追查輝達晶片是否流入中國台灣等10國列入調查| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JSE02NnJKVldVeGhKOG5wTVM2N3RmemZFWGlpV0xKai1ITTBfNU91Y3ZNMC10QWJSNUlmTVN2V2JiczIwRk5LTFZsd3JGcV80UDhCNzZJUlpmaXFyZVZj?oc=5",
-    "time": "12/17 01:55",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Conventional DRAM price tops advanced memory chips on AI boom - Nikkei Asia",
-    "source": "Nikkei Asia",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQam12T2x0dDZJc2Z3Q0k4cHlTU3R6QmhqRFFKUnF5d05abENXdVlZOGdCR1Y5cGJ2OXFsNzRNcE9aanNtWnl1bHlKLUk5UHRuMGF6cXA2R2c1aFhDVHEzNDdYSTU0Y0lwcFE5RVhaR1VPUnBaT2hyckNaREpSandDM2RZTHNYVzZRRXBfUC0xQ0dpSWd2bFBERnBUTkhhV0pBZ0ZOYjNteFFjSmJ1VWNzeEY5VV8?oc=5",
-    "time": "12/17 01:24",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美4州聯手告美中AI巨頭 OpenAI、阿里巴巴列被告| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03YXd1LTNQYUFKTjlJdlNxbWJNSEZLRTNiNlVsU3hadlowTVNIQTVaRWZYN1ViMGltTGxsa1VPSnROSzBHRFRyMEVtZ1c1dkJqTGZIR0RBMHloNmlFRHFn?oc=5",
-    "time": "12/17 01:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Luckey’s Erebor Bank Strikes Taiwan Fund Deal to Counter China - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVRrbDNZSzZoNi1oenJwTG5oTUF4Ymk0aEctYkdaanBzX0tOb2RjNk5ET2Zfc3djRU9ONTZXdldpLWZoZ3kzR3RCQW5uby1xbVlmVXVXWjFTSzZ6YVplUkU2YVV6NVpHTUQxblR3V3l5XzRueXc1bEJLLU9adWlVX3F2LVVRYUJsNkUzMFNiMXBtTy1FakhqRThjd1pWY1JPaVVIdzlHWEFueVhlRTFrSXprcw?oc=5",
-    "time": "12/17 01:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Luckey’s Erebor Bank Strikes Taiwan Fund Deal to Counter China - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQVRrbDNZSzZoNi1oenJwTG5oTUF4Ymk0aEctYkdaanBzX0tOb2RjNk5ET2Zfc3djRU9ONTZXdldpLWZoZ3kzR3RCQW5uby1xbVlmVXVXWjFTSzZ6YVplUkU2YVV6NVpHTUQxblR3V3l5XzRueXc1bEJLLU9adWlVX3F2LVVRYUJsNkUzMFNiMXBtTy1FakhqRThjd1pWY1JPaVVIdzlHWEFueVhlRTFrSXprcw?oc=5",
-    "time": "12/17 01:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei Asia",
-    "source": "Nikkei Asia",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaElSWXB2TzFvaVNjeV9KMUx3cUN3ZlN2U3NPZHhFUDFOVmRnbk9sUF9fd1EtakdRLUdBODJsbDJaNHUwbDVlaDR4d00yOEVTZy1KczA4VTE3UW4tYmRtT2s1Rk5LaW01Vnh1X0E2T3ROT1NrdklTUEJNLTlKRF9PR204QWg0b0hobVNGb1BHUDhtaWxCS1h1OG1IaFN5elNXNThETFlYTlM3UQ?oc=5",
-    "time": "12/17 00:52",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2F0Z1lKWE5UelpCbXl4eGpMR3VNYTlFVlcxZ0lJenE5c0xIWm9lcGk5U0k5Q3NKaTE3OF9oQ0Q2UW0ydzRpTzFRZXR2UGZXV1pFb2dtcl9IWTdFWWlnSVJTUEdzcWNiQ1k5UEdyNlhlRE1UcmFCcHcwd01qU3BpUVJ1MjdhajRoTXg0Xy1JMDF3dG00VkVSNmt4bmZUZmItOWtiZldlTVNCZlo1cWhGT1ZsTzAzSV9lUXhsTURDdXhzbzgwZmNHamdLUjVJZllHN3JMR0p1cw?oc=5",
-    "time": "12/17 00:44",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Adobe launches AI agent to help brands sell via personal shopping agents - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5",
-    "time": "12/17 00:05",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI類股反彈回升美國股市開盤走揚| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uQkVDU2FKWmVzVUNVOVlIbDNfZENQbFBiak5wZ0NVV3o2UUlhSHVuVnEzRjJyWGNucE9kNW5ocTVoVDFaWWZlcXRTV0gyWHBxSkpMTEM1SU1MdWFEWGc?oc=5",
-    "time": "12/16 23:02",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9964897",
+    "time": "12/27 17:53"
+   },
    {
     "category": "大盤/產業",
     "title": "2026年第4季台股歷經劇烈震盪 反彈機會在哪？",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9964834",
     "time": "12/27 16:50"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "聯邦投信2027年投資展望：看好股市投資潛力與美國投等公司債",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9964802",
-    "time": "12/27 16:30"
    },
    {
     "category": "半導體/AI",
