@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-27 16:44",
+  "updated": "2026-12-27 17:39",
   "items": [
+   {
+    "title": "2026年第4季台股歷經劇烈震盪 反彈機會在哪？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9964834",
+    "time": "12/27 16:50",
+    "category": "大盤/產業"
+   },
    {
     "title": "聯邦投信2027年投資展望：看好股市投資潛力與美國投等公司債",
     "source": "經濟日報",
@@ -10146,16 +10153,16 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uQkVDU2FKWmVzVUNVOVlIbDNfZENQbFBiak5wZ0NVV3o2UUlhSHVuVnEzRjJyWGNucE9kNW5ocTVoVDFaWWZlcXRTV0gyWHBxSkpMTEM1SU1MdWFEWGc?oc=5",
     "time": "12/16 23:02",
     "category": "半導體/AI"
-   },
-   {
-    "title": "國安基金：提高基金規模確有必要建議增至1兆元| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4OGFXcWJDU2pkQmZMZXNLVDhsOTZaY2JOY05pR2lxNS1JckNDNmNFM0hDSWJ4RDRRcy1DS1pPQ1FSM0F6WFJ3OTJCX0hxb1J1aXZvZkV4c1doclRzMFE?oc=5",
-    "time": "12/16 22:33",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "2026年第4季台股歷經劇烈震盪 反彈機會在哪？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9964834",
+    "time": "12/27 16:50"
+   },
    {
     "category": "法人/籌碼",
     "title": "聯邦投信2027年投資展望：看好股市投資潛力與美國投等公司債",
@@ -10169,13 +10176,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9964784",
     "time": "12/27 16:02"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "台股要封關散戶怎麼辦？杜金龍7檔口袋名單大公開多頭行情續航關鍵曝光- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jMFFvdTMycnBjYjFLUHBtWWUyTmg4X08yTU9ucE1KWk1KQ0NYS2VDck9oYmlMMWowUVZCYnJHTk5fT0hoY2tWUWZKRGs0SHZFRjdueDdaNXg3Sl9LRmpR?oc=5",
-    "time": "12/27 15:24"
    },
    {
     "category": "國際/總經",
