@@ -1752,8 +1752,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-27 22:36",
+  "updated": "2026-12-27 23:34",
   "items": [
+   {
+    "title": "台股年底要攻四萬點？法人點名這三大族群 亞翔、凱基金等逢低偏多布局",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9965181",
+    "time": "12/27 22:59",
+    "category": "法人/籌碼"
+   },
    {
     "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點",
     "source": "經濟日報",
@@ -2789,6 +2796,13 @@
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kMEZPRnRxNjFPVENMblZfZmJMc2M1VEFfeEhxeWgzS2kxeW42OVVkdWdWVE9aMXRRbkl0S21oUTNyMktwWk5pZg?oc=5",
     "time": "12/24 19:38",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "生成式AI著作權指引經部籲建立過濾機制、保留生成紀錄| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxLUJCTXg4TXZOXzNyT1RZNnR0aHBKb1FLX0dwUzVybWhpTEN5R0FSUmRud2l1Ti1TMTlLUklFVEU0QW92QU5uZDV2X1I3RVhqRl9RZnI3YThQWjA1NVE?oc=5",
+    "time": "12/24 19:26",
+    "category": "半導體/AI"
    },
    {
     "title": "亞大推動「一生一Agent」 跨校倡議AI教育回歸人本與自主思考| 全球中央",
@@ -10139,29 +10153,15 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85cEVkSVlsdUswMW5tRE4wQzFTalZzaDBYNzJrTW9PX2NTcHhiZTFybktDSzQtdUdMX1JEWTBwMUh6WFhGU1ExaGQtaGZhdi1ibXdCTXd2TVFVemtnVWRJ?oc=5",
     "time": "12/17 06:30",
     "category": "國際/總經"
-   },
-   {
-    "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
-    "time": "12/17 06:01",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "「Tech Taiwan」的搜尋結果",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtVXZVMW9EU3U5a2I2NFJDZ2hoODZfRjB4Mm5MT1R0S0VIRWVLSW1GNkllMk5PMlB3UWM1NFkzODNHS08xRFRDUnl1OER6eGpiS3pYMDZ2cw?oc=5",
-    "time": "12/17 05:46",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
    {
     "category": "法人/籌碼",
-    "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點",
+    "title": "台股年底要攻四萬點？法人點名這三大族群 亞翔、凱基金等逢低偏多布局",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9964897",
-    "time": "12/27 17:53"
+    "link": "https://money.udn.com/money/story/5607/9965181",
+    "time": "12/27 22:59"
    },
    {
     "category": "大盤/產業",
