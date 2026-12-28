@@ -422,10 +422,7 @@ body.light .icon-btn{background:#fff!important;color:#0369a1!important;border-co
 <div class="page-head cat-days"><h2>每日資料</h2></div>
 <div class="hint">依月份切換、搜尋事件關鍵字、篩選隱藏訊號；點欄位標題可排序。</div>
 <div class="controls">
-<button data-month="all" class="active">全部</button>
-<button data-month="2026-10">2026-10</button>
-<button data-month="2026-11">2026-11</button>
-<button data-month="2026-12">2026-12</button>
+<button data-month="all" class="active">全部</button><span id="month-btns"></span>
 <input id="q" type="search" placeholder="搜尋事件，例如：國安基金、輝達">
 <select id="signal">
 <option value="">全部訊號</option><option>護盤</option><option>斷頭</option><option>衰竭</option><option>連賣</option><option>同步賣</option><option>內資撐盤</option>
@@ -537,7 +534,7 @@ async function load(){
     ["期間盤中最低",fmt(Math.min(...days.map(d=>d.low))),"2026-11-23"],
     ["交易日數",days.length,"2026-10-01 起"]];
   document.getElementById("cards").innerHTML=cards.map(c=>`<div class="stat"><div class="k">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
-  renderHome(); renderSim(); renderPreopen(); renderExtras(); renderReports(); renderWatch(); renderDays(); renderTiers(); renderNews(); renderUS(); loadIntra(); route(); setupReveal();
+  renderHome(); renderSim(); renderPreopen(); renderExtras(); renderReports(); renderWatch(); buildMonthButtons(); renderDays(); renderTiers(); renderNews(); renderUS(); loadIntra(); route(); setupReveal();
 }
 let chartObj=null, chartKind="price";
 function makeChart(){
@@ -1044,6 +1041,13 @@ async function renderPreopen(){
       近20日 ${t.pct_20d==null?"—":(t.pct_20d>0?"+":"")+t.pct_20d.toFixed(2)+"%"} ·
       ${t.reason}${t.note.length?"｜"+t.note.join("、"):""}</span></div>`).join("")}
     <div class="hint" style="margin-top:10px">組合包共 8 檔占 80%，現金保留 20%。依梯級、當週與近20日表現、試撮強弱配比例；跳空過大自動扣分。08:00 先給組合，08:45 試撮後調整。研究資訊，不是投資建議，開盤買賣請自行評估風險。</div>`;
+}
+function buildMonthButtons(){ /* month-btns-dynamic-v1 */
+  const months=[...new Set((DATA.days||[]).map(d=>String(d.date).slice(0,7)))].sort();
+  const wrap=document.getElementById("month-btns");
+  if(!wrap) return;
+  wrap.innerHTML=months.map(m=>`<button data-month="${m}">${m}</button>`).join("");
+  document.querySelectorAll("[data-month]").forEach(b=>b.onclick=()=>{month=b.dataset.month;document.querySelectorAll("[data-month]").forEach(x=>x.classList.toggle("active",x===b));renderDays();});
 }
 function renderDays(){
   const q=document.getElementById("q").value.trim(), sig=document.getElementById("signal").value;
