@@ -1788,8 +1788,71 @@
   }
  ],
  "news": {
-  "updated": "2026-12-29 02:50",
+  "updated": "2026-12-29 03:50",
   "items": [
+   {
+    "title": "台股量能探一個月低點 法人：短線觀盤留意三大變數",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9967296",
+    "time": "12/29 03:01",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台股下跌量縮國家隊救場- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kcFlIVkwxMGsyeWI3Mk1OUFJYbEhXb3VkNnhfTDF6NjhnTEYxZUNYTFRSVTFsUzVpcEtmRTlaTzJqMUVGZUVMTEp5QzJySmwzMmFKaElETGV1NlgyN1Zz?oc=5",
+    "time": "12/29 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股挑戰年漲萬點 股民今年帳面平均賺206萬",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LWVR5YXp4cGwtWmhuMXNwLW9LZV9GMzhhc2RNX3BGQUJva1RZcTA5Qm0xX24xSU9PWDZJMUxPR1R3OTd6VFgyWHBsUkZxSWxHcGZXMVJycFcxenJoX1pr?oc=5",
+    "time": "12/29 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股ETF受益人續創高連3周增- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OSFpnelNvQU9oN0c2YTA3MnB5SUZjNkxsZDlXVTBlbFQ3ZU5uZ2N3LVlKVXZjVldnazhtaVVSQUx6bWtVWEN6VGsxUFBFTHJxOUF6VDFfaXhrNU12TlQw?oc=5",
+    "time": "12/29 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "AI晶片出口管制+美國升息預期雙重壓力衝擊台股震盪走低- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jQkRHQ0xWMFNZOHJ0U2hCOFFBdkdJdy1Mb1FReEhEc2pJSVFqRnV4SEhnR0kyZjI4b1YyYzlFc24xRTQwcGtUTm9tV1JtN0dFT3NRaVZ6YlpHQnRRNmQ0?oc=5",
+    "time": "12/29 03:00",
+    "category": "國際/總經"
+   },
+   {
+    "title": "台股震盪整理資安族群成焦點- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tMEJLLVZKdVp6bWFyZk5XNngxLXZwdTl1V2NYVFJOcVlzRWFXeDFBaHplX3lGWnFWZVVMcnZ2Zk9GLTAyMXBnODZQaWRlRThOZU9MU2xORENsUXRQRU1j?oc=5",
+    "time": "12/29 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "外資錢進台股周買超冠亞股- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSbkhRTndGZk8xdWpLenZMVGlfa2FHUDk3QVpUdHpKQ0lZbElqZ3FyWXZHTkpKOXFXcWxidHEtZUc2SENaYnlyR1RubDdnNjByWFJyRm1qNXljUExRQTgw?oc=5",
+    "time": "12/29 03:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "How China Can Hit Back at US Over New AI Chip Curbs - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9RWk10TldDcEhLU1hzeWVQbFdBNVhxMU9IT25zeEI5ZnB4TVNTbW1LZldWOER5NW9nMy1JT1pGSUdORlY1ZVdTWFNFQTdjR01NTGJCeXdaZnR6SVlYd0hpLXFNVDFKQ0JBYmY5WGM2V2cxYVFzUlB5ZmtQckhyMko3ZHpCLTczZk5UM3VIX2dFZE15QVJlTW40S1FJdG9VUjFLOA?oc=5",
+    "time": "12/29 02:44",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "time": "12/29 00:41",
+    "category": "半導體/AI"
+   },
    {
     "title": "就市論勢／AI 基建、先進製程供應鏈 聚光",
     "source": "經濟日報",
@@ -1858,13 +1921,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uMTU4MTJzSm00elF1emNFNGhTSU9VT0VJS0FmTXFkTjVNQnNialMyclV6aDk5VHJCYkVOUWFVbFVILVJoTXJrV21jRHpIQ2loTEswRXlDLUVRZHNDTFE?oc=5",
     "time": "12/28 18:29",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "time": "12/28 18:05",
     "category": "半導體/AI"
    },
    {
@@ -3749,6 +3805,13 @@
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kMEZPRnRxNjFPVENMblZfZmJMc2M1VEFfeEhxeWgzS2kxeW42OVVkdWdWVE9aMXRRbkl0S21oUTNyMktwWk5pZg?oc=5",
     "time": "12/24 19:38",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "阿Ken談AI幻覺與詐騙陷阱籲使用者應思辨與查證| 娛樂",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YTld2dmdHb0M0Q24xdkE1em5XSlNybThUWVhqbWJmalpRMEpfMlVxeUpERHllckNwZXZxcDdzU1R0d1l4RFlYSlppUmIzZmpENFhXbzhvSi16TGMtaXJz?oc=5",
+    "time": "12/24 19:27",
+    "category": "半導體/AI"
    },
    {
     "title": "生成式AI著作權指引經部籲建立過濾機制、保留生成紀錄| 產經",
@@ -9099,6 +9162,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "耶誕周前 台股跌深反彈可期- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zeHBQMUlqNE5sOURWWnJxSU04Znl5WHBTZ0FjMndqWEdOdXh5VEtYS0JCbzJFeDBLNHdiWXcxLUI4cU1YcWpKcUlhbVRkSDdSalZQYUZvQnpwMGZWLVZr?oc=5",
+    "time": "12/18 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "《台北股市》通寶半導體申請創新板上市- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXZ2xyWFIwVXF2OE5SampQWXBpeXpWNXA1WlZNUzNvaHczcnAwUGJEYzhsM2VYcW9GVm8tVGNIQ0ZlVW1hSXlGcktsb21fZ2twbTNxMF9pN2NjbDd3Yk1N?oc=5",
@@ -9862,13 +9932,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "耶誕周前 台股跌深反彈可期- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zeHBQMUlqNE5sOURWWnJxSU04Znl5WHBTZ0FjMndqWEdOdXh5VEtYS0JCbzJFeDBLNHdiWXcxLUI4cU1YcWpKcUlhbVRkSDdSalZQYUZvQnpwMGZWLVZr?oc=5",
-    "time": "12/18 03:00",
-    "category": "大盤/產業"
-   },
-   {
     "title": "升息潮來了台灣跟進》台股股災後新主流出列！20檔率先收復失土強勢股一次看- 日報",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wTy1KdS1fclVkRTM0Um1aeHR3Rnk2aS1MREZDWS1qRnlFVFVsamlXZmR4VDloMHJJOTNOb3ptbGZyblBDTE1mU3RWZlJjcjlOdHNiMEJTS093SkxSZWJz?oc=5",
@@ -10126,78 +10189,36 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpeXFLM1poRHlaRFFLNWZWaE5SNUpFYjRhSkRWVjVqQ29BOFBnUDBjcDBLNE8xRVlzdlNQWVlXaHJ6cmpBSVp5NXZ6S2RiRFhkQWxXc3RNLVFSNmNjZ0hR?oc=5",
     "time": "12/17 18:59",
     "category": "半導體/AI"
-   },
-   {
-    "title": "貝森特：輝達H200是美國銷中最先進晶片未來門檻將提高| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wWXd5VkVHTVRWOUE0Q2cwT08xOFc4RTJEOUtZUHpvR3VqOXk1REwwM0RvYVJRRTVxOGFFSFZQdWFUYzFyakFWaG5YZFA5My1NQi1ReDFscXRMb0hzaUtr?oc=5",
-    "time": "12/17 18:49",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "緯來推運動創作者品牌 APP升級活動抽台積電股票1張",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RYTI4S3pUYWlRc1JKT0NTQ2lQeXF6S0NTZC01QUhIVEdQX2hWYkk2aVlCQ3ZaU0NfLUpyRkEyZkFrVU9jLUpGdGZ4Y2RhS2pTeFBtTHhGRE1CMnVvS2Mw?oc=5",
-    "time": "12/17 18:48",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "和椿：半導體次系統接單看佳明年規劃擴產| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45YldEX2lCbnFhWlVLeTFFclZ5X3ZjeFdqbHRkb29BMjlEemNlcHA3cE5YZmlrZkNCWmxqY0xic0h0bGxuN0NaRXJoUF9tVGhHdk1HZ3hfUHppVEktTUE?oc=5",
-    "time": "12/17 18:36",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "連賢明：台灣明年經濟有「3率」變數 AI續熱與否看資本支出| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ia1pzN3dzc2luVWxPS3RfOHR6VTNkbjE5LVNaSFF1Q3l1WFNHUUJVZHVqelZpZUZlQ0JwVnM4YWpWR0xnYkpzeEEzZ1hza21RWVRod09TS2l3UGptNXc?oc=5",
-    "time": "12/17 18:32",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlE2MkJOQzVnd0M4U3o5aUplYktCYUctU0xFOHRSOWo2V1NpdTVuSzZUN1lXaEtFQmtZVVIwRlBzdVpOSnFhNlZ6Vk5IMDBiYzl6T1pJaWJ0SUU2RlMxb01XTlFxMTRjMXNNNHQ0UlFSc1pSaWVfdnIzNXRqM2tKRi01bEVNMFR1cEhjOTQtLTBtZkFpb2NRSmtR?oc=5",
-    "time": "12/17 18:23",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "Taiwan Defies Stock Selloff With First Rate Hike Since 2024 - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkN2ZllMcXpZX0JJeEtsVGRrYlpoS0pIU0FHaXg4b1J1YmNnVWlxb0VyUG9UN0hHVU81NEYySVBxMGZvWXRiZzRzM3h0X2JvQlY5MHA3QXJSUDFoQkRtaEs4dm9QSG00Nng4N2FBUlc1VUdscm4yMGVUeEJBZjhxbUlzTEc1M2VuX0xyX0dqaVZmYkhLbjZUTThKVF8zUXdVaXZxUDJlcWRad05wXzVIMnBWdXhWUQ?oc=5",
-    "time": "12/17 18:21",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股注意股標準18日再放寬 金管會估權值股落入次數減9成",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03ZFZuaU1peXlJa2dXcjc1cXlfVnR1eFUtV2U3MkdiZFFNTFdZZ0U1eVR3VHZMcjhBVHd4Ylp3S0FSajRUVUxzZUEydDhuRWdqVENKM0UwV0pvSEhMRXc?oc=5",
-    "time": "12/17 18:15",
-    "category": "金融/政策"
-   },
-   {
-    "title": "鴻佰員工傳竊輝達晶片鴻海：違法零容忍涉案人員已解僱| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tRGUyUW1iRlJDcDRhVFZkQUdzRk9wcHF2eVY2SWtWSEVIRzlBM0pvYWRqMEFFZE9KZG5ZVVItTjRTa1ZTNGZvcWQ0TVN3LWNfWFBvU1BzSXloVmtPcGc?oc=5",
-    "time": "12/17 18:11",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股上演大逆轉！野村投信揭反彈續航關鍵- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBja0IxdDlBVFc0ckIzclJJRDJyTzJoM2c4dTF6WktTdC1EZ1FiWm9FLUZlclNmZlNaSVBfN3Ita2VpRDNxQU1NM2tKUUdaTDRRcVJITUctcF93eE5IYVRZ?oc=5",
-    "time": "12/17 18:08",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
    {
-    "category": "半導體/AI",
-    "title": "就市論勢／AI 基建、先進製程供應鏈 聚光",
+    "category": "法人/籌碼",
+    "title": "台股量能探一個月低點 法人：短線觀盤留意三大變數",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9967052",
-    "time": "12/29 00:29"
+    "link": "https://money.udn.com/money/story/5607/9967296",
+    "time": "12/29 03:01"
+   },
+   {
+    "category": "大盤/產業",
+    "title": "台股下跌量縮國家隊救場- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kcFlIVkwxMGsyeWI3Mk1OUFJYbEhXb3VkNnhfTDF6NjhnTEYxZUNYTFRSVTFsUzVpcEtmRTlaTzJqMUVGZUVMTEp5QzJySmwzMmFKaElETGV1NlgyN1Zz?oc=5",
+    "time": "12/29 03:00"
+   },
+   {
+    "category": "國際/總經",
+    "title": "AI晶片出口管制+美國升息預期雙重壓力衝擊台股震盪走低- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jQkRHQ0xWMFNZOHJ0U2hCOFFBdkdJdy1Mb1FReEhEc2pJSVFqRnV4SEhnR0kyZjI4b1YyYzlFc24xRTQwcGtUTm9tV1JtN0dFT3NRaVZ6YlpHQnRRNmQ0?oc=5",
+    "time": "12/29 03:00"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "How China Can Hit Back at US Over New AI Chip Curbs - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9RWk10TldDcEhLU1hzeWVQbFdBNVhxMU9IT25zeEI5ZnB4TVNTbW1LZldWOER5NW9nMy1JT1pGSUdORlY1ZVdTWFNFQTdjR01NTGJCeXdaZnR6SVlYd0hpLXFNVDFKQ0JBYmY5WGM2V2cxYVFzUlB5ZmtQckhyMko3ZHpCLTczZk5UM3VIX2dFZE15QVJlTW40S1FJdG9VUjFLOA?oc=5",
+    "time": "12/29 02:44"
    },
    {
     "category": "電信/傳產",
@@ -10205,27 +10226,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9967027",
     "time": "12/29 00:25"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "Trump calls Taiwan part of China in social media post - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-    "time": "12/28 22:38"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "今日最夯股／全球傳動訂單滿手 為何外資還在賣？",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9967078",
-    "time": "12/28 20:41"
-   },
-   {
-    "category": "金融/政策",
-    "title": "台股大起大落心驚驚？年終財務總體檢保險打造資產抗震網- 金融",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93dDhESVJBVWs5RTRBdzV6cGNYaUZVdGZ0WDhVUVMxc2lkLTNqd0lMcHI2aEN6UUtaQ1AxQ0NaaEtFVjdfSUtiVE1seGswLXhRLWNKQjV0aXJ1Z0YwUXVN?oc=5",
-    "time": "12/28 17:57"
    }
   ]
  },
