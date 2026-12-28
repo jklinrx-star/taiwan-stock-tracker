@@ -1788,8 +1788,36 @@
   }
  ],
  "news": {
-  "updated": "2026-12-28 23:51",
+  "updated": "2026-12-29 00:53",
   "items": [
+   {
+    "title": "就市論勢／AI 基建、先進製程供應鏈 聚光",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9967052",
+    "time": "12/29 00:29",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "美國晶片管制再升級 台灣半導體供應鏈迎轉單與新風險",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9967436",
+    "time": "12/29 00:28",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "中華電目標價喊193元 預期明年營運穩健成長 給予「買進」建議",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9967027",
+    "time": "12/29 00:25",
+    "category": "電信/傳產"
+   },
+   {
+    "title": "啟碁前進 CES 秀三利器 搶攻 AI、連網跨域融合商機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9967028",
+    "time": "12/29 00:24",
+    "category": "半導體/AI"
+   },
    {
     "title": "Trump calls Taiwan part of China in social media post - Reuters",
     "source": "Reuters",
@@ -9043,6 +9071,20 @@
     "category": "金融/政策"
    },
    {
+    "title": "三大法人買超台股205.01億元| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAweG5HSExfWHlWRVY2allCOHlYUktNaTVNNFdmNnlZVXFYRXhoZ2t0dXMtOHY4QXczLUpLQTR4NmJTeVVqOUdoX2l3NnVPRjk1Rm5HWHhnOGU5Vk5HVVE?oc=5",
+    "time": "12/18 16:00",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "彭博：美商務部長稱輝達若客戶審查不力恐面臨巨額罰款| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FZkZBSzRwNE83eTNVVUg5Y3hDTDgyb29YaGlEWklGeWd3ZERyaXpYWXVhcU9ReGZ3YUtBbmpVbjRfYW9nVDROMm5SVENJOVdOS1k5U2hzLWkxa2t2dDJJ?oc=5",
+    "time": "12/18 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "《台北股市》通寶半導體申請創新板上市- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXZ2xyWFIwVXF2OE5SampQWXBpeXpWNXA1WlZNUzNvaHczcnAwUGJEYzhsM2VYcW9GVm8tVGNIQ0ZlVW1hSXlGcktsb21fZ2twbTNxMF9pN2NjbDd3Yk1N?oc=5",
@@ -9132,13 +9174,6 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KMGRYc2Z4STBlQWVwT0htZkxTOXpyT1FVdGl2dFdfVkItSTF1dTVlYzh5N1QwbUdiN1pSazBFUnFjbWFpVnpsQU13SlF1VEk2elZDU2tkQnU4RG9vYXc?oc=5",
     "time": "12/18 15:14",
     "category": "國際/總經"
-   },
-   {
-    "title": "三大法人買超台股205.01億元| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAweG5HSExfWHlWRVY2allCOHlYUktNaTVNNFdmNnlZVXFYRXhoZ2t0dXMtOHY4QXczLUpLQTR4NmJTeVVqOUdoX2l3NnVPRjk1Rm5HWHhnOGU5Vk5HVVE?oc=5",
-    "time": "12/18 15:10",
-    "category": "法人/籌碼"
    },
    {
     "title": "彭金隆出席「台灣金融界奧斯卡」菁業獎點名AI科技創新、資安韌性、全齡信託為未來關鍵核心- 金融",
@@ -10154,44 +10189,23 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWTVQ2emhMMGZhcl9jSzdNMjlpNWQxY0FKTVZTNy03X3hSTHBSNVJPaTVXdnFhMmEzVjhpS3U3eXZtby01SmthN3JjWkN5aTF0OTF2dkZB?oc=5",
     "time": "12/17 17:43",
     "category": "大盤/產業"
-   },
-   {
-    "title": "「00406A」連霸成交量、外資買超榜首！華邦電、中信金上演土洋對作",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9946654",
-    "time": "12/17 17:28",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "《半導體》封測廠續擴產矽格、台星科資本支出合計89.11億元- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JamFmTHlSVG52R0tncFdZVnRmODUxM1RqbXRNSG1fS01CZlNoTkI5Y3RMSlo0czFVbnVTMllmdkFXbjBCS19GNjhjZV9UdWhnY0VEeUg2RnhucmU4WjRj?oc=5",
-    "time": "12/17 17:24",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmYm9ud2xpcFZJN1RLb3FOTkFVVmhLak9OMFVUVDJCeE1WdWRMN29kYVI3TlVZREVITjhiUTBORndrSHgtUmZNMDNXVURnM2V1aWRmbHAwSQ?oc=5",
-    "time": "12/17 17:17",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "央行房市管制4大鬆綁不限第2戶貸款成數、上調豪宅線| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51elluXzM3aGktQzRscDNkeTktTGtxaldnNk1RcWRTa09aeUY0REVYNXhmYWxNWXVmZGpseHRHQ0l5d0pIUUptalUxR043bk9UNnhFQkh3SFBjdWRsZUE?oc=5",
-    "time": "12/17 17:10",
-    "category": "金融/政策"
-   },
-   {
-    "title": "Taiwan shares rise 1,400 points, led by tech stocks after U.S. rally - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OMjd3elpPTUJiMmRvR3ZsQkE3eFItZm5iazNKQ1RpVFQ2OVVQZDhmeW04VFZQcTF1SU9LVFNubV82YXRaenNGZXRCci1mcVIzUjNhSk9Kdw?oc=5",
-    "time": "12/17 17:03",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "就市論勢／AI 基建、先進製程供應鏈 聚光",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9967052",
+    "time": "12/29 00:29"
+   },
+   {
+    "category": "電信/傳產",
+    "title": "中華電目標價喊193元 預期明年營運穩健成長 給予「買進」建議",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9967027",
+    "time": "12/29 00:25"
+   },
    {
     "category": "大盤/產業",
     "title": "Trump calls Taiwan part of China in social media post - Reuters",
@@ -10207,25 +10221,11 @@
     "time": "12/28 20:41"
    },
    {
-    "category": "半導體/AI",
-    "title": "00929成分股16進16出台積電入列、鴻海遭刪| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uMTU4MTJzSm00elF1emNFNGhTSU9VT0VJS0FmTXFkTjVNQnNialMyclV6aDk5VHJCYkVOUWFVbFVILVJoTXJrV21jRHpIQ2loTEswRXlDLUVRZHNDTFE?oc=5",
-    "time": "12/28 18:29"
-   },
-   {
     "category": "金融/政策",
     "title": "台股大起大落心驚驚？年終財務總體檢保險打造資產抗震網- 金融",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93dDhESVJBVWs5RTRBdzV6cGNYaUZVdGZ0WDhVUVMxc2lkLTNqd0lMcHI2aEN6UUtaQ1AxQ0NaaEtFVjdfSUtiVE1seGswLXhRLWNKQjV0aXJ1Z0YwUXVN?oc=5",
     "time": "12/28 17:57"
-   },
-   {
-    "category": "工業電腦/電子",
-    "title": "台股盤中震盪逾千點 終場收跌169點 台達電逆勢走強難撐盤",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9966274",
-    "time": "12/28 14:02"
    }
   ]
  },
