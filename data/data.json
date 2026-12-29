@@ -1810,14 +1810,28 @@
   }
  ],
  "news": {
-  "updated": "2026-12-29 19:45",
+  "updated": "2026-12-29 20:55",
   "items": [
+   {
+    "title": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92YVRGVFI1bGtYWlFHbVY1Sm9LMjdEcWEzWk55ZmRnUG0wUzZ2U29fOFd0U0lNb3FBd0ZESm10bVZiMExJQlVUQ0hZZEM3WUM0bTRzcVlDUzMzSmRvSnc?oc=5",
+    "time": "12/29 20:22",
+    "category": "大盤/產業"
+   },
    {
     "title": "今日最夯股／龍德造船股價連六漲 三大法人齊買有何利多？",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9969103",
     "time": "12/29 18:59",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "台股遇亂流凱基金控7.2億股現增案喊卡- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mNkdnZzNFc2ZleEJ5VEdYNHh2ZGJnVVp5X3lUWDlTd05nc0JzMHJESFFVc2FuNy0za2V5eTNoVFVyaWN4Z2ptUVhpSUlDMmswV0tXemdCcjl0ZXVuZVpJ?oc=5",
+    "time": "12/29 18:53",
+    "category": "金融/政策"
    },
    {
     "title": "12／29台股雷達｜AI需求加持欣興、穩懋、華城帶量衝原因一次看- 證券",
@@ -1993,13 +2007,6 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdm1EVzJodHk3d0wzaTRfeUE4dGxpSnlneWlSOHhsd2hVZGZpYkowT3UxMGo2SURlYUV6cVVvVEZCX1VhdG1rM2sySDFzQjVXR2psNVJPcGxHVHdYdmc?oc=5",
     "time": "12/29 14:11",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92YVRGVFI1bGtYWlFHbVY1Sm9LMjdEcWEzWk55ZmRnUG0wUzZ2U29fOFd0U0lNb3FBd0ZESm10bVZiMExJQlVUQ0hZZEM3WUM0bTRzcVlDUzMzSmRvSnc?oc=5",
-    "time": "12/29 14:10",
-    "category": "大盤/產業"
    },
    {
     "title": "台股回神收復38K！ABF載板三雄亮燈漲停千金股同步狂飆- 證券",
@@ -3255,6 +3262,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "台股封關戰4萬 外資卡位16檔月線翻多黑馬股 達欣工暴量25倍 準備噴發？",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MaFJoMHI5NjB3Q1QtV2Q5eTFZMjNwUXZfRDFFRFpGM0hlN3FOeHhrSDZrWWRvV1hIUTFxZ05JSHVHYVFOdHc0TEhaNEZmbXVqV2MzdF9DR0RwcDB5RjVn?oc=5",
+    "time": "12/28 03:00",
+    "category": "法人/籌碼"
+   },
+   {
     "title": "台股五大助力衝刺年終行情 力拚4萬點亮麗封關",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9965246",
@@ -4320,6 +4334,13 @@
    },
    {
     "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+    "time": "12/25 02:35",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
     "time": "12/25 02:35",
@@ -7644,6 +7665,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "代理式AI改寫網路需求！網通三雄迎三大升級浪潮2027年營運看旺- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03VDgxcWgzSVJybUN2MzBqbEhmb3FaV0RfNjhWOURvTWlpZUN0T2VoWmRnem93b19kWHpEUlR1bVdkWUZmZWpBdFRTRTgyTmYwUDl1dE1veENmVWhIQXNz?oc=5",
+    "time": "12/22 03:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "大量產能滿到明年下半年 孵育半導體小金雞",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9953895",
@@ -10183,43 +10211,29 @@
     "link": "https://money.udn.com/money/story/5710/9948785",
     "time": "12/18 15:51",
     "category": "半導體/AI"
-   },
-   {
-    "title": "路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UUUNadWloYUNWNG54ZWFLWG1kY3hVamtHQVF6MnUtbmRVQnktZU1HM3Z1R3hpd3pLSEF6Uy05aE5iaVIwdDQ2MWpiMDN1MWxnVmhlME45S1FoUkNZTGc?oc=5",
-    "time": "12/18 15:50",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《科技》AI吸金力太狂！全球十大IC設計廠營收飆增81％ 輝達獨占65％",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1ck1DQk1kYTV4SFg5aDlzZmhLNEZ1bmNPWGY1elo1eVMzbXFjSVVDYktVb3RhLTNaR1Q5d0VDdHFGRzM3NnhiWGtaOTM5RXdFMWZFSjlMMXBoeHJXQlBN?oc=5",
-    "time": "12/18 15:43",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "通寶半導體今日向證交所送件申請股票於創新板上市- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OeC1jczNZYlBHYzZFcHRSdTlVSGRMbm90bjBHR181ZjFMQ0FFZEFHSkhhWWtoWlo2QWI2S25veUZkelpld2F3OEMwaG43WFhsQTA2TVN2cGM1cEg4YlZ3?oc=5",
-    "time": "12/18 15:35",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股連3漲卻爆量收黑K！外資買超208億分析師揭後市3大隱憂- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdEh5WGlGOXFqYjQ1ZG9LVU1iTjQ2QmxjSXhvQmcyaGhfOVhYV2hoM0RVRG1mY0FiSUhZNGVDamxSQ2xZRDBYanduUUpzVmpQelR1QndVaWd1Y2tQWjRV?oc=5",
-    "time": "12/18 15:31",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92YVRGVFI1bGtYWlFHbVY1Sm9LMjdEcWEzWk55ZmRnUG0wUzZ2U29fOFd0U0lNb3FBd0ZESm10bVZiMExJQlVUQ0hZZEM3WUM0bTRzcVlDUzMzSmRvSnc?oc=5",
+    "time": "12/29 20:22"
+   },
    {
     "category": "法人/籌碼",
     "title": "今日最夯股／龍德造船股價連六漲 三大法人齊買有何利多？",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9969103",
     "time": "12/29 18:59"
+   },
+   {
+    "category": "金融/政策",
+    "title": "台股遇亂流凱基金控7.2億股現增案喊卡- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mNkdnZzNFc2ZleEJ5VEdYNHh2ZGJnVVp5X3lUWDlTd05nc0JzMHJESFFVc2FuNy0za2V5eTNoVFVyaWN4Z2ptUVhpSUlDMmswV0tXemdCcjl0ZXVuZVpJ?oc=5",
+    "time": "12/29 18:53"
    },
    {
     "category": "半導體/AI",
@@ -10229,25 +10243,11 @@
     "time": "12/29 18:33"
    },
    {
-    "category": "大盤/產業",
-    "title": "多頭引爆18檔三大族群漲停潮 台股封關最後兩天全攻略",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9969034",
-    "time": "12/29 17:13"
-   },
-   {
     "category": "國際/總經",
     "title": "台股一度漲逾千點 法人：費半指數收紅 大盤今日醞釀反彈",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9968374",
     "time": "12/29 13:01"
-   },
-   {
-    "category": "金融/政策",
-    "title": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zSTNray1DSGdaRXliWFRPVmppZHZjWEM3d2pvSFE5aHRtU2I4QVMyV01iYU8zZ2ZCSEo0YkRaM1RTeDlwSFhQM1NrcV9YSkNvaFRwMDAzNGNDMzNmZmc?oc=5",
-    "time": "12/29 12:43"
    }
   ]
  },
