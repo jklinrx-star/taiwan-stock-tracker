@@ -1810,8 +1810,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-29 18:52",
+  "updated": "2026-12-29 19:45",
   "items": [
+   {
+    "title": "今日最夯股／龍德造船股價連六漲 三大法人齊買有何利多？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9969103",
+    "time": "12/29 18:59",
+    "category": "法人/籌碼"
+   },
    {
     "title": "12／29台股雷達｜AI需求加持欣興、穩懋、華城帶量衝原因一次看- 證券",
     "source": "工商時報",
@@ -1960,13 +1967,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "台股漲904.1點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9968579",
-    "time": "12/29 14:22",
-    "category": "大盤/產業"
-   },
-   {
     "title": "台股反彈904點收38774點　PCB與CPO多檔漲停",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9968569",
@@ -1978,6 +1978,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TeGMyS04tSm5kbzdWMkI3VlpmYWNpYkFlRU9xNmhvTTRwMFFlT3NybTFhNGllRmJ3YjBfSlRXUEFWU1otcUNzVzFjc2hRZWRqbGNrbmNua0xiUVdmU2c?oc=5",
     "time": "12/29 14:20",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股漲904.1點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EODg4SnZCLWNRU1c5cVZ5RUVoUFo2MS1zN29qMTc5RnlQaWc4QVRzSUpJLU0zTHhicDhQUEJPRVJQTlJYZlpOWHdDVzJlYWhOTHhDQlNNZ25vV3FjN0E?oc=5",
+    "time": "12/29 14:15",
     "category": "大盤/產業"
    },
    {
@@ -2084,6 +2091,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hNnNfak9XclJabHYyRjFlb3IwRDhPSmJhNWhnZWxUbkpfVnZPQUpFc3lMT1drbDBmWVNWWU1GTl9oNE9vZFllUlJkeW1UYTVpczU0eTY2SHA1QTdhYmc?oc=5",
     "time": "12/29 13:00",
     "category": "半導體/AI"
+   },
+   {
+    "title": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zSTNray1DSGdaRXliWFRPVmppZHZjWEM3d2pvSFE5aHRtU2I4QVMyV01iYU8zZ2ZCSEo0YkRaM1RTeDlwSFhQM1NrcV9YSkNvaFRwMDAzNGNDMzNmZmc?oc=5",
+    "time": "12/29 12:43",
+    "category": "金融/政策"
    },
    {
     "title": "台股強彈逾千點神隊友！矽光子國家隊發威 穩懋等6檔亮燈、惠特衝百元",
@@ -10197,36 +10211,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSdEh5WGlGOXFqYjQ1ZG9LVU1iTjQ2QmxjSXhvQmcyaGhfOVhYV2hoM0RVRG1mY0FiSUhZNGVDamxSQ2xZRDBYanduUUpzVmpQelR1QndVaWd1Y2tQWjRV?oc=5",
     "time": "12/18 15:31",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "通寶半導體送件申請創新板上市 今年第11家",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KS2dFamhIMTFmVk1zd0VadWlUTXFQckJHUHNidDlDNExoOGoyV25XR2hBdmp0UGx5STY0NDJGRzlJTjFJd2JpWE5lQVNLZEp4ZVVrZFZQYkxOMkx3Y1E?oc=5",
-    "time": "12/18 15:23",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "三大法人買超台股205.01億元",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9948711",
-    "time": "12/18 15:21",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "今日最夯股／龍德造船股價連六漲 三大法人齊買有何利多？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9969103",
+    "time": "12/29 18:59"
+   },
    {
     "category": "半導體/AI",
     "title": "12／29台股雷達｜AI需求加持欣興、穩懋、華城帶量衝原因一次看- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2WkdtN3VubFBTMmpvbzF3US1XX29jOWFkLWEzRGhRSUREYmd0SjVwMG1qaEZhMV9oZEJLTDRQTzdiUk05SGdxRHdLWVhUb09xMDdOUG9DeHhEY1M1eGZn?oc=5",
     "time": "12/29 18:33"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "今日最夯股／台塑量增收紅 外資認錯轉買是為什麼？",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9969198",
-    "time": "12/29 18:29"
    },
    {
     "category": "大盤/產業",
@@ -10243,11 +10243,11 @@
     "time": "12/29 13:01"
    },
    {
-    "category": "電信/傳產",
-    "title": "中華電目標價喊193元 預期明年營運穩健成長 給予「買進」建議",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9967027",
-    "time": "12/29 00:25"
+    "category": "金融/政策",
+    "title": "中研院估今明年經濟成長13.62%、7.16% 優於央行、主計總處等機構| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zSTNray1DSGdaRXliWFRPVmppZHZjWEM3d2pvSFE5aHRtU2I4QVMyV01iYU8zZ2ZCSEo0YkRaM1RTeDlwSFhQM1NrcV9YSkNvaFRwMDAzNGNDMzNmZmc?oc=5",
+    "time": "12/29 12:43"
    }
   ]
  },
