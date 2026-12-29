@@ -1810,13 +1810,13 @@
   }
  ],
  "news": {
-  "updated": "2026-12-29 20:55",
+  "updated": "2026-12-29 21:58",
   "items": [
    {
-    "title": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92YVRGVFI1bGtYWlFHbVY1Sm9LMjdEcWEzWk55ZmRnUG0wUzZ2U29fOFd0U0lNb3FBd0ZESm10bVZiMExJQlVUQ0hZZEM3WUM0bTRzcVlDUzMzSmRvSnc?oc=5",
-    "time": "12/29 20:22",
+    "title": "台股震盪築底 16檔技術指標偏多股仍具續航力道",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9969489",
+    "time": "12/29 21:45",
     "category": "大盤/產業"
    },
    {
@@ -2007,6 +2007,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdm1EVzJodHk3d0wzaTRfeUE4dGxpSnlneWlSOHhsd2hVZGZpYkowT3UxMGo2SURlYUV6cVVvVEZCX1VhdG1rM2sySDFzQjVXR2psNVJPcGxHVHdYdmc?oc=5",
     "time": "12/29 14:11",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92YVRGVFI1bGtYWlFHbVY1Sm9LMjdEcWEzWk55ZmRnUG0wUzZ2U29fOFd0U0lNb3FBd0ZESm10bVZiMExJQlVUQ0hZZEM3WUM0bTRzcVlDUzMzSmRvSnc?oc=5",
+    "time": "12/29 14:10",
+    "category": "大盤/產業"
    },
    {
     "title": "台股回神收復38K！ABF載板三雄亮燈漲停千金股同步狂飆- 證券",
@@ -10204,22 +10211,15 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FZGh5S2xHVmFQTWtYdU82dHdaZVUxSVFvOEtoTHdBc2JmT2JRd2ZjX2pNdTJndGNjLUk1Wm02UXVTMG5vOVl5N0ljeFRBTV8yUmhBSHkzSk5IMVpyZEVn?oc=5",
     "time": "12/18 15:53",
     "category": "半導體/AI"
-   },
-   {
-    "title": "大大寬頻每股53.17元掛牌上市 要成為 AI 應用的最後一哩路",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9948785",
-    "time": "12/18 15:51",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "大盤/產業",
-    "title": "台股反彈904點收38774點 PCB與CPO多檔漲停| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92YVRGVFI1bGtYWlFHbVY1Sm9LMjdEcWEzWk55ZmRnUG0wUzZ2U29fOFd0U0lNb3FBd0ZESm10bVZiMExJQlVUQ0hZZEM3WUM0bTRzcVlDUzMzSmRvSnc?oc=5",
-    "time": "12/29 20:22"
+    "title": "台股震盪築底 16檔技術指標偏多股仍具續航力道",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9969489",
+    "time": "12/29 21:45"
    },
    {
     "category": "法人/籌碼",
