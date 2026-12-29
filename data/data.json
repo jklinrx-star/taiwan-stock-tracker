@@ -1810,8 +1810,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-29 23:49",
+  "updated": "2026-12-30 00:50",
   "items": [
+   {
+    "title": "川湖目標價 外資調降",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9969406",
+    "time": "12/29 23:37",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "三大電子次族群點火 法人建議操作量力而為",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9969403",
+    "time": "12/29 23:37",
+    "category": "法人/籌碼"
+   },
    {
     "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg.com",
     "source": "Bloomberg",
@@ -2555,13 +2569,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "Trump calls Taiwan part of China in social media post - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-    "time": "12/28 22:38",
-    "category": "大盤/產業"
-   },
-   {
     "title": "今日最夯股／全球傳動訂單滿手 為何外資還在賣？",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9967078",
@@ -2716,11 +2723,25 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Trump calls Taiwan part of China in social media post - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+    "time": "12/28 16:51",
+    "category": "大盤/產業"
+   },
+   {
     "title": "台股逐洞賽｜多頭趨勢未明兩關鍵掌握資金流向- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2OEdacm90bklSeUItaEwzcDdtcDNoOTNLN0lKTnVJY3lvbC1KZ1JDUy1wdklFa1dTZTl3RzJFbzZkTU55Tk1zOFRBaXJzM2pEaEhDMGJydUZXSEdYX25z?oc=5",
     "time": "12/28 16:50",
     "category": "大盤/產業"
+   },
+   {
+    "title": "4大AI平台議題覆蓋率 中央社全數拔得頭籌[影]",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZcjhlUF9QS1Z5X2g0SFl3WGRDV3FWdHBTMUlxOThERTYtWHgzZ19WUklCSXJMZ2RRTk5DU01SM05kZGFqeHYwTmlXckhUaHNvZWgweVZRTTd2eWRXZm1J?oc=5",
+    "time": "12/28 16:37",
+    "category": "半導體/AI"
    },
    {
     "title": "《日股》半導體股走弱日經失守6萬點- 國際",
@@ -3504,6 +3525,13 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pbms3VWlfM2RrQzh6REZXcmFUUUpxMDQtMDg4dHRRWDlpczNaU2p6MkpxRnZJTHk5aE1lQmtvZWk0dXF4ZzZ3eWh1bVY0Ymh2UWpVN2tSd0FaLXpSQk9V?oc=5",
     "time": "12/27 13:37",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "閱讀扎根幼兒、AI伴長者教育部雙管齊下跨世代學習新日常| 生活",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43enkxLWl4UGJ0cVJPRG9ZTnB1clY0ampFUk5aTlI5d0pnRUZRZmdJZ0JvYUdNTHJIRHRMVzY3eFZCV1dFU2ZhTjQtYTRWTmdVLXBkNFBxTWdnMlBWRnJV?oc=5",
+    "time": "12/27 11:03",
     "category": "半導體/AI"
    },
    {
@@ -6132,6 +6160,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "國安基金曾5天內大虧92%？阮清華：9次護盤全獲利| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pYzZJdHk3LXVPZnJfbXdmSUJzSUh2T0dKSFU3NDZDQ0tXWFR5VHlHeXFsTHhNRm1jZDNHVHBZdU9FSkQxeEh0Tjk2MGhNSTJiU21RVlVMNDRoVnloY2c?oc=5",
+    "time": "12/23 10:32",
+    "category": "法人/籌碼"
+   },
+   {
     "title": "美中AI競賽傳美CIA向OpenAI等頂尖業者分享情資| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tNnhnb09GWXJOUXk3WC1NbHhHNEhCdEhxdkhhRnpsSGctR0RsZ2xRVmVEYzFSSkJLNFNQX2FJZ2piakt0ekduZEZFYnFjLUtRLTZFY2RwZnJPVFpnTjl3?oc=5",
@@ -8008,16 +8043,16 @@
     "category": "大盤/產業"
    },
    {
-    "title": "算力缺口持續擴大AI股超跌物美價廉台股中小主動ETF反彈空間大- 理財",
+    "title": "AI多頭行情還能旺多久？外資端出市場定心丸精選台積等12檔台系科技股- 日報",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZlNJRVFucDRPSnlSNExxQl9CbEhodHlYeFlrT0ZIdXk1VFhTOUlUSDVwSTdPTjRtQXNqR0tHcnJqRWJKQ2pCTjVqUjh0S3BObjJGeVZMWF8xZzF2cE5V?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IWGF4S0ZjZVhPeXpJRjlGNmhBWVU0MzR3T1hhX3BvSkduVGFCRHdIT3Jla09NUUx2ajlscFdsVHQtLWI2RTY2T0l1cHljMmpyUmphNl9TcmQ1ZUhoU1dN?oc=5",
     "time": "12/21 16:00",
     "category": "半導體/AI"
    },
    {
-    "title": "AI多頭行情還能旺多久？外資端出市場定心丸精選台積等12檔台系科技股- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IWGF4S0ZjZVhPeXpJRjlGNmhBWVU0MzR3T1hhX3BvSkduVGFCRHdIT3Jla09NUUx2ajlscFdsVHQtLWI2RTY2T0l1cHljMmpyUmphNl9TcmQ1ZUhoU1dN?oc=5",
+    "title": "台股早盤漲逾500點收復39000點關卡 台積電漲35元",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aSURDQkkyTHVOYUpjLXAta0JIdWdBS21IcHBlUzdUaG1vRVJMUVBTal96SVVpQnc1ajFkMXJKS2ktNXFmSHE1Sy1PUE1ZVl93SjE2bkhhR3poZHJieHc?oc=5",
     "time": "12/21 16:00",
     "category": "半導體/AI"
    },
@@ -8610,16 +8645,16 @@
     "category": "半導體/AI"
    },
    {
-    "title": "轉單效應顯靈！台積電上漲35元 台股早盤直攻39K",
+    "title": "算力缺口持續擴大AI股超跌物美價廉台股中小主動ETF反彈空間大- 理財",
     "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMWpXSjUyM0hlTGRGM1VTd0dzVC1BNkhJMEFacUZLRFU3NXZwZkxWR1AzTG04aWZhLUZCaVpJWE9QbTNLLWNOa0hibVp4LXNhdkNpU2xhekIyT040ZV9z?oc=5",
-    "time": "12/21 09:16",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZlNJRVFucDRPSnlSNExxQl9CbEhodHlYeFlrT0ZIdXk1VFhTOUlUSDVwSTdPTjRtQXNqR0tHcnJqRWJKQ2pCTjVqUjh0S3BObjJGeVZMWF8xZzF2cE5V?oc=5",
+    "time": "12/21 09:30",
     "category": "半導體/AI"
    },
    {
-    "title": "台股早盤漲逾500點收復39000點關卡 台積電漲35元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aSURDQkkyTHVOYUpjLXAta0JIdWdBS21IcHBlUzdUaG1vRVJMUVBTal96SVVpQnc1ajFkMXJKS2ktNXFmSHE1Sy1PUE1ZVl93SjE2bkhhR3poZHJieHc?oc=5",
+    "title": "轉單效應顯靈！台積電上漲35元 台股早盤直攻39K",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMWpXSjUyM0hlTGRGM1VTd0dzVC1BNkhJMEFacUZLRFU3NXZwZkxWR1AzTG04aWZhLUZCaVpJWE9QbTNLLWNOa0hibVp4LXNhdkNpU2xhekIyT040ZV9z?oc=5",
     "time": "12/21 09:16",
     "category": "半導體/AI"
    },
@@ -10176,44 +10211,16 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EX1NHTW91TFFfTHIwdUtSUVh3Mlg5a2hYSmdnRmR2YkhaUVFhcTZybjZWeVgwWTVJc1BudWwxMi1JUm9zbVdWQXBiMWhfcEtwbXFmdkJxallhNU53RkJB?oc=5",
     "time": "12/18 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股39000點得而復失 週線上漲1622點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Cc0gzOXI3SE9ZREU0dDlZbTJfeFZzeHVJcXpMeGE1a3c5b1V5Zy1GTi05TVpsU3hTVU1KVkFKal9VcXpKdnhoNExfTFp1S1g5MzNETk5mUGd3ZHRyb3c?oc=5",
-    "time": "12/18 16:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "美股｜盧特尼克力挺黃仁勳 AI資金全面回流 輝達飆12％重掌兵符 費半兩天狂漲15％",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zOEstSXYxQ1d5WmtfMnhtendiYWxJcVNqQ2dDWnJVcDFTaVptUTRiNl93a0JLZVhOMjJsR19sZ2wwU25ZMXZBS19YNndHdzJSZFdlR3RxOFRIYmROckFr?oc=5",
-    "time": "12/18 16:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "台股漲逾千點後拉回 收漲170點39000點得而復失| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSYk9uTTdkMFZkVTR6c3IwY3VpNmJ4cVM3b0drSkJ6SlUzeWtTc0EzWVpvbzVrRk42SlhidGh1VmxiTjBRa3NBSm8xbXJlWjVqUThLMmNaa0V2ZlRNTnc?oc=5",
-    "time": "12/18 16:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "調查：遇心理困擾逾6成台灣人問AI 信任度僅3成",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QTFlKNnVwb281VENVT0hESWV1cU94aEFBc1VRcjlTRE1LSnNhTzQtbUo2RzZQMWs2S0E3NHQ4TW9EU2s5RnhoMGQ4UlZuMGdBLWxMZy1yNGhXQlFKRFJz?oc=5",
-    "time": "12/18 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "央行鬆綁信用管制營建股走揚、京城欣巴巴漲停| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FQ2hSd2hLTVFvdDFKVGFOc1BnRGhiTzlVUmJhQTl5ZVdoc1JLRF9hY0RpdHM4aGR1UXU4VjRYcDFwRnlERUl6dnVBclhDc1NqbmYwLWlwUFVYYXA2alE?oc=5",
-    "time": "12/18 16:00",
-    "category": "金融/政策"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "川湖目標價 外資調降",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9969406",
+    "time": "12/29 23:37"
+   },
    {
     "category": "大盤/產業",
     "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg.com",
@@ -10227,13 +10234,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlOGlnLVA2VEJFdzdTbTZmazVSbWtRYkM1MDlXUXZNZHJ4OHhJRGZRUTEyZ1Vldm1nSHRSMHA2TFJHRzVRYkhBN3BpbzBMZGpjcllGcjA1VWJWUmFjcXE0?oc=5",
     "time": "12/29 21:46"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "今日最夯股／龍德造船股價連六漲 三大法人齊買有何利多？",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9969103",
-    "time": "12/29 18:59"
    },
    {
     "category": "金融/政策",
