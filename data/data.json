@@ -1810,10 +1810,31 @@
   }
  ],
  "news": {
-  "updated": "2026-12-30 06:37",
+  "updated": "2026-12-30 07:37",
   "items": [
    {
+    "title": "Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+    "time": "12/30 06:20",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "聯準會公布會議紀要前夕美債殖利率攀升美股收低| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHeEY3THViWWV5TTNfcWMxUENFMXlYVVlBNUl0YkNKWEtNdjhQQjlsTkNncW9nUWxQTWR4MWpqbE5fbnFFSUJKMFU1Qnl3aGtOdXpRcVI4NDVLc0pxOXc?oc=5",
+    "time": "12/30 06:09",
+    "category": "國際/總經"
+   },
+   {
     "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3FRWk14aHhwOW04cmdlQzR1NkVOeVpOeHJhZURDdVV3SDRNM0JXUTF5RnJBNUE2a1lrektyTXlEUzE0QlJXSkYtVGV0UUVYVGpUWFRoMldZckhycFlWR0tMZU1YajZyTjF5VHpydk5lNEU3ZXRyQkQ5SzJ6NXVheThTbzRHbFdzU1c1N0RkVEhMRlIzX1VuaDM5N1BrajBDcktWOWFpN1pNd3ZZY2lUMmJTSEk?oc=5",
+    "time": "12/30 06:07",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3FRWk14aHhwOW04cmdlQzR1NkVOeVpOeHJhZURDdVV3SDRNM0JXUTF5RnJBNUE2a1lrektyTXlEUzE0QlJXSkYtVGV0UUVYVGpUWFRoMldZckhycFlWR0tMZU1YajZyTjF5VHpydk5lNEU3ZXRyQkQ5SzJ6NXVheThTbzRHbFdzU1c1N0RkVEhMRlIzX1VuaDM5N1BrajBDcktWOWFpN1pNd3ZZY2lUMmJTSEk?oc=5",
     "time": "12/30 06:07",
@@ -2618,6 +2639,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "time": "12/29 00:35",
+    "category": "半導體/AI"
+   },
+   {
     "title": "就市論勢／AI 基建、先進製程供應鏈 聚光",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9967052",
@@ -3322,13 +3350,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUjlING1oWFVUaGZCYUtXbkgtTGVWYzI3bkc5cHpoN21iY3pEUWRkNEVsb3I4NVhrMV95VHIyOG1YRHJtQkY5dkRZZmprTndXRXJ5eXIwTm5EQzhROWhB?oc=5",
     "time": "12/28 07:42",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "time": "12/28 05:39",
     "category": "半導體/AI"
    },
    {
@@ -9653,6 +9674,13 @@
     "category": "國際/總經"
    },
    {
+    "title": "《科技》歐日韓掀主權AI投資潮台廠搶商機不能只靠硬體- 產業",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wOXVxS3FEZ3Z1ekJNamNVc3h1UmJuSS1MN2dSNk9paktCZ1I2dDRZVDhadWhubkNWaVM2WGtsdWNoSWRndXRYZ0VGZVFPTmFncnQ5YVlmQ2dwb1JfcVBF?oc=5",
+    "time": "12/19 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "AI算力帶動散熱需求北科大與產業共探智慧冷卻| 生活",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04a3gzYmpmLVYxQ3FRWThoR0VJT3dSVUlyR3pyaEhFNmZXREp2UzNuZ2thR3BmdlJiNWVkYWZHQVJPaXdsSWZCczF1Z3dRekV6SGNTNk9zb1p4blBnT2xV?oc=5",
@@ -9685,13 +9713,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RbUc5X0doTzBCOWlnOVlsMUpTLVYyV2hxd3pWcXhJRXUzVVdYR0xpbkluaHd4VmhhNld2ck9rNF9WZGxQRnpscjdzcHFIRHJHb25OeWJneGtnY3QwR2xV?oc=5",
     "time": "12/19 14:05",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《科技》歐日韓掀主權AI投資潮台廠搶商機不能只靠硬體- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wOXVxS3FEZ3Z1ekJNamNVc3h1UmJuSS1MN2dSNk9paktCZ1I2dDRZVDhadWhubkNWaVM2WGtsdWNoSWRndXRYZ0VGZVFPTmFncnQ5YVlmQ2dwb1JfcVBF?oc=5",
-    "time": "12/19 13:59",
     "category": "半導體/AI"
    },
    {
@@ -10190,43 +10211,29 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0RnJHVWNrWENodjctZ2ZER3VsR3ZuVHA5LWh6MlNNRUJWYmFYdzJyNGR5Z0xOM2hLRUJoZ3FoTk1rQ0xKSkZUVzZqT1VwXzBoUTJ4YURSQW1RLUVIcnAw?oc=5",
     "time": "12/18 16:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "路透：華為訂明年出貨逾200萬顆AI晶片恐受記憶體短缺影響| 兩岸",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KZEltYWJfVW1LalVwMm9lVlNkejh6UE5VOXR1WC1SWkp2UUR4b3ZDdXpXSTlRTVFPckt0a0owNlRxY182R0NGMmV3cG5sZUh3aEMxRXhkNGxSWktaTUE?oc=5",
-    "time": "12/18 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI基建前景轉樂觀亞股追隨美股漲勢多收紅| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hSWVnbTVZM0dzTjhkbk43Vk9sYU9saXMzM2tkX2ZrWGFXTlVsSU9pMGE3enBKLXNCV0VCNXFSR3RlSW10OXFHdkhrZzlHMUxRblpNS2VwdmhldFRHNVE?oc=5",
-    "time": "12/18 16:00",
-    "category": "國際/總經"
-   },
-   {
-    "title": "韓國副總理盼出口自研AI產品稱正與部分國家洽談| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ra1hKeHhHSWtzTW1zWjdtNE9qWmZsZnVHWjgwRDY1WDFETFR3QU54b3pBRFIzREJBQWxxcjV2RHotZk42N25lTy1zeXlUblNUT3lud1hqa2xod0NLWWJZ?oc=5",
-    "time": "12/18 16:00",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
+   {
+    "category": "半導體/AI",
+    "title": "Asian Stocks Set to Drop as AI Concerns Resurface: Markets Wrap - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+    "time": "12/30 06:20"
+   },
+   {
+    "category": "國際/總經",
+    "title": "聯準會公布會議紀要前夕美債殖利率攀升美股收低| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHeEY3THViWWV5TTNfcWMxUENFMXlYVVlBNUl0YkNKWEtNdjhQQjlsTkNncW9nUWxQTWR4MWpqbE5fbnFFSUJKMFU1Qnl3aGtOdXpRcVI4NDVLc0pxOXc?oc=5",
+    "time": "12/30 06:09"
+   },
    {
     "category": "大盤/產業",
     "title": "Taiwan Rattled as Trump Echoes Xi’s Talking Points, Strikes Cuba - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3FRWk14aHhwOW04cmdlQzR1NkVOeVpOeHJhZURDdVV3SDRNM0JXUTF5RnJBNUE2a1lrektyTXlEUzE0QlJXSkYtVGV0UUVYVGpUWFRoMldZckhycFlWR0tMZU1YajZyTjF5VHpydk5lNEU3ZXRyQkQ5SzJ6NXVheThTbzRHbFdzU1c1N0RkVEhMRlIzX1VuaDM5N1BrajBDcktWOWFpN1pNd3ZZY2lUMmJTSEk?oc=5",
     "time": "12/30 06:07"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-    "time": "12/30 03:41"
    },
    {
     "category": "法人/籌碼",
@@ -10241,13 +10248,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mNkdnZzNFc2ZleEJ5VEdYNHh2ZGJnVVp5X3lUWDlTd05nc0JzMHJESFFVc2FuNy0za2V5eTNoVFVyaWN4Z2ptUVhpSUlDMmswV0tXemdCcjl0ZXVuZVpJ?oc=5",
     "time": "12/29 18:53"
-   },
-   {
-    "category": "國際/總經",
-    "title": "台股一度漲逾千點 法人：費半指數收紅 大盤今日醞釀反彈",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9968374",
-    "time": "12/29 13:01"
    }
   ]
  },
