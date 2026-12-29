@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-30 04:45",
+  "updated": "2026-12-30 05:41",
   "items": [
    {
     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
@@ -2618,13 +2618,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "time": "12/29 00:35",
-    "category": "半導體/AI"
-   },
-   {
     "title": "就市論勢／AI 基建、先進製程供應鏈 聚光",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9967052",
@@ -3329,6 +3322,13 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUjlING1oWFVUaGZCYUtXbkgtTGVWYzI3bkc5cHpoN21iY3pEUWRkNEVsb3I4NVhrMV95VHIyOG1YRHJtQkY5dkRZZmprTndXRXJ5eXIwTm5EQzhROWhB?oc=5",
     "time": "12/28 07:42",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "time": "12/28 05:39",
     "category": "半導體/AI"
    },
    {
@@ -4156,6 +4156,13 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNnBsYTkxY0xkZlFyUWZ0VDU3cm5DRW1OSE1GZ1RYRkhadTlzTURybDJCdmMwNkVLcmpLNTcwc2h6bzl5LThBd19OUjNub21mZ3haUkFn?oc=5",
     "time": "12/25 18:07",
     "category": "大盤/產業"
+   },
+   {
+    "title": "日股追隨費半跌勢半導體類股軟腳- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZVMwSm84XzZJV19JdWJTdC1KVlV4azBPQ283MENCeklNeTBuWV9xM3lpOGdoMUtMMzBWRXBtRUdhYjM3bXhiUFBndjlRNWJCNE9KSFJpRmpFVWRmNG9J?oc=5",
+    "time": "12/25 16:48",
+    "category": "國際/總經"
    },
    {
     "title": "TFDA orders recall of Spanish seasoning over toxic rosary peas concern - Focus Taiwan",
@@ -9639,6 +9646,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI前景疑慮緩解美股連3天走揚| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xVUlFTHRxSGRJM3J2VkwzOWREY0U0TTRCMl9oTTJidVFEai14ZXNGbWtneVJkRDdyRnVVeDJxNld2cWlxSzZFbFdzb0NYdkgyTlhhRmRocndaV3Z5SlE?oc=5",
+    "time": "12/19 16:00",
+    "category": "國際/總經"
+   },
+   {
     "title": "AI算力帶動散熱需求北科大與產業共探智慧冷卻| 生活",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04a3gzYmpmLVYxQ3FRWThoR0VJT3dSVUlyR3pyaEhFNmZXREp2UzNuZ2thR3BmdlJiNWVkYWZHQVJPaXdsSWZCczF1Z3dRekV6SGNTNk9zb1p4blBnT2xV?oc=5",
@@ -9840,13 +9854,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiVHhUMk4tS0RxdE5CQlRzemxEUXFFbk54Uk04UmEwejZGU3RUc3U1RUlBS0xoLVB1MWI0SW1rZWJBV291ZkdYcXBiemd5bW1mZzlzYS1KZzZmaUxKdEFJ?oc=5",
     "time": "12/19 07:07",
     "category": "大盤/產業"
-   },
-   {
-    "title": "AI前景疑慮緩解美股連3天走揚| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xVUlFTHRxSGRJM3J2VkwzOWREY0U0TTRCMl9oTTJidVFEai14ZXNGbWtneVJkRDdyRnVVeDJxNld2cWlxSzZFbFdzb0NYdkgyTlhhRmRocndaV3Z5SlE?oc=5",
-    "time": "12/19 06:28",
-    "category": "國際/總經"
    },
    {
     "title": "美民主黨新國會鎖定AI監管與川普科技政策分歧浮現| 國際",
@@ -10202,13 +10209,6 @@
     "title": "韓國副總理盼出口自研AI產品稱正與部分國家洽談| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ra1hKeHhHSWtzTW1zWjdtNE9qWmZsZnVHWjgwRDY1WDFETFR3QU54b3pBRFIzREJBQWxxcjV2RHotZk42N25lTy1zeXlUblNUT3lud1hqa2xod0NLWWJZ?oc=5",
-    "time": "12/18 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "德律看好明年良好成長新產品、半導體和AI基建驅動| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83aEZ1ZUFQOGphX0F6MkhsSFVTX3JTaHdpUGJMb2NCX21jNnF1NEJrNFVZeWlKYjNyUWthUlVUazhlc04xd0ZmQ3Zfcjh3bUhfRTB5Wlk2WHcxQUZCUXc?oc=5",
     "time": "12/18 16:00",
     "category": "半導體/AI"
    }
