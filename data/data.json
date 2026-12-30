@@ -1810,8 +1810,29 @@
   }
  ],
  "news": {
-  "updated": "2026-12-30 10:51",
+  "updated": "2026-12-30 11:56",
   "items": [
+   {
+    "title": "台股跌逾400點翻紅 台積電、聯發科聯手拉抬",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9970490",
+    "time": "12/30 11:47",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台積電逾1,815億元季配息將於1月7日入帳 下次除息拉升至9元",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9970407",
+    "time": "12/30 11:29",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Google、Anthropic 資安連爆！資安股再掀漲停潮 法人提醒一關鍵",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9970269",
+    "time": "12/30 10:41",
+    "category": "法人/籌碼"
+   },
    {
     "title": "戰火、晶片封鎖都不怕台股利空鈍化？分析師揭兩大布局路線點名6檔2027新年潛力股- 證券",
     "source": "工商時報",
@@ -10190,36 +10211,22 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55NWV4UDduV2FXWnhFdmdxMlRsaFhwUXB6djZxZ3hDMFZWTjVYcEtMM01XLVFLSFh5MVZPZjJhTnlpWnNKSWtRd3E1ZTFfMDhtaEI1RmFQZHlvdGl0ZGtB?oc=5",
     "time": "12/19 12:15",
     "category": "半導體/AI"
-   },
-   {
-    "title": "5萬點雞排對賭！反指標女神巴逆逆：台股今年恐白玩 勸「該停損就停損」",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EUDRWMTdtRGtudGFFSVBjbW5YSDEtVk5hcHNFeTJ5eUlRSFB3STBLVmVsUmlmRE5jSDRvQ3JyTEZpUlJxM1FhLTlNOUM4ekU2dG5tYjFVLTRmOFlkaEVF?oc=5",
-    "time": "12/19 11:36",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "正面槓上川普！美民主黨接掌國會倒數5大優先任務曝光、AI監管擺第一- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rbU5qR1dZMHVxY04yOG1hdGNlb3R0QnROVG1GdmF0cU1MTWVJMEZXMjBHQ0lKMThGNVlrYm9ic2xuc0NLQ3RIUElNU1pPMXM3U0U1MVo2SGNJcXRjWUV3?oc=5",
-    "time": "12/19 11:36",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "川普多次稱「晶片在中國製造」又提台灣！美官員澄清對台、半導體出口政策均未變- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxSjVBNHJvNGVqSHJHY3NsODhuWExuNjdvZE9UU0taYkpnRktlUkQ1aldxUFUyRkxiSWE3SmZORWktU0lZME9haWFXV2R4VHhkNVF2ZUwwbVZZMm1kdG9z?oc=5",
-    "time": "12/19 11:28",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "半導體/AI",
-    "title": "戰火、晶片封鎖都不怕台股利空鈍化？分析師揭兩大布局路線點名6檔2027新年潛力股- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSVXFhd3YzZjVIcEJfMmVaYVBtaDJhSFNGcUxBMEZnUWlWbFhIZHBDbzJ5d09LYkc1RnI4ZnlhY1V4WkxMSmYyQXM5VWhCcEY3bXVJWEVtLWU5VUI3c1Zr?oc=5",
-    "time": "12/30 10:25"
+    "title": "台股跌逾400點翻紅 台積電、聯發科聯手拉抬",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9970490",
+    "time": "12/30 11:47"
+   },
+   {
+    "category": "法人/籌碼",
+    "title": "Google、Anthropic 資安連爆！資安股再掀漲停潮 法人提醒一關鍵",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9970269",
+    "time": "12/30 10:41"
    },
    {
     "category": "大盤/產業",
@@ -10234,13 +10241,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZenQ1dFhleUstb05wSUh1TUt6TGtmRXowcHBTQVU1a3pwa3VRQXlRNjNLTl9lUERUU01MVTZjVkJQV1R3cXItRHowWDlvV0pTaEloZmdFdkxTUHJkdmh3?oc=5",
     "time": "12/30 09:13"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "12／30盤前｜外資提款台股近尾聲 逆勢低接10強榜 誰是年終抄底王？",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwVnR3elFHTUM1bUR6M2lfMWpkMW1LZXEya0lJTjBEZWlUb0FFVS1hS0hjQ1RjQktMVlZtUUo5eFpHOGNrLU9jWWFUaDEzTFZjVHpGZGtsUGttVldCRmVr?oc=5",
-    "time": "12/30 07:36"
    },
    {
     "category": "金融/政策",
