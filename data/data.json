@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2026-12-31 03:51",
+  "updated": "2026-12-31 04:44",
   "items": [
    {
     "title": "台股2026封關 四名師喊抱股跨年 持股比維持五至七成",
@@ -1911,6 +1911,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+    "time": "12/31 03:00",
+    "category": "國際/總經"
+   },
+   {
     "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
@@ -1985,13 +1992,6 @@
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5",
     "time": "12/30 20:48",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-    "time": "12/30 19:13",
     "category": "半導體/AI"
    },
    {
@@ -2220,6 +2220,13 @@
    },
    {
     "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5",
+    "time": "12/30 14:50",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5",
     "time": "12/30 14:50",
@@ -2891,6 +2898,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+    "time": "12/30 01:03",
+    "category": "半導體/AI"
+   },
+   {
     "title": "川湖目標價 外資調降",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9969406",
@@ -3011,6 +3025,13 @@
    },
    {
     "title": "外資連4買加碼台股224億買超ETF與電子股| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IakpTR25aakp5OV9FeU9wTUlMdlg5VUsySlRXbTZ6WTdGQTVJMEVCWGNEWWNLMkk1UEppUUdnT2dlbUlfdUhyeml4RmhVSENCRTNTODBfa2h6b19PN2c?oc=5",
+    "time": "12/29 17:41",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "外資連4買加碼台股224億 買超ETF與電子股 | 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IakpTR25aakp5OV9FeU9wTUlMdlg5VUsySlRXbTZ6WTdGQTVJMEVCWGNEWWNLMkk1UEppUUdnT2dlbUlfdUhyeml4RmhVSENCRTNTODBfa2h6b19PN2c?oc=5",
     "time": "12/29 17:41",
@@ -5719,6 +5740,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Watch Fears Have Eased Expectations on AI Trade, Says Jeanne Sun - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREJKd2c0SmM4eEQ0Q2JHc2hEWjlIQ2NpUThTM0d4TWYxNnNWdW1xQ25RUXlmdVMwOHF0QnRLYmZmWDVoTG9oTGdFcVBWQ3ZYZzZIUkQ5TGtSM3M4RncxSVdTSFo0ekp0WkxleUJiMDhhZVNjQkoxdkRPckJNdk1yaU8wREg3eUt3SnpTdm42YVFoa1RPMnhUNDlsQVd6cDZ0TkFBRVVYbjJEQ2s?oc=5",
+    "time": "12/24 23:52",
+    "category": "半導體/AI"
+   },
+   {
     "title": "12檔短多強勢股 文曄、上銀等法人簇擁",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9961121",
@@ -6578,13 +6606,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lOFBpbm91YjR3eXd2RnEzNElkaUJrNUNrdUxZVTBUTjByVTFUTEFEbFdWOUh2Q3pxLVZHOXl2djV2ekp4bEd4eG1CSFJTWDJ0NV9nOHdBS0FMTFNmU21n?oc=5",
     "time": "12/24 08:20",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "Watch Fears Have Eased Expectations on AI Trade, Says Jeanne Sun - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREJKd2c0SmM4eEQ0Q2JHc2hEWjlIQ2NpUThTM0d4TWYxNnNWdW1xQ25RUXlmdVMwOHF0QnRLYmZmWDVoTG9oTGdFcVBWQ3ZYZzZIUkQ5TGtSM3M4RncxSVdTSFo0ekp0WkxleUJiMDhhZVNjQkoxdkRPckJNdk1yaU8wREg3eUt3SnpTdm42YVFoa1RPMnhUNDlsQVd6cDZ0TkFBRVVYbjJEQ2s?oc=5",
-    "time": "12/24 08:00",
-    "category": "半導體/AI"
    },
    {
     "title": "台指期夜盤漲近800點投顧：台股跌勢止緩醞釀反彈| 證券",
@@ -10190,27 +10211,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40UU5ra3RyZ2VoSkc4ZGxfaTA5eHd3UTNid1BmODlNdzYycVVxRk5RT0VfMHhuYnI3WWF5QkZ3aER2SVRvQ3pYcUxoTFU4c2pUVlpNcS1JT3Q2a1hRbUJV?oc=5",
     "time": "12/21 10:01",
     "category": "半導體/AI"
-   },
-   {
-    "title": "《產業分析》泰國產業轉型台資租賃業攻設備、綠能融資商機- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KWEFzYXdFWkFPTmh4NHNyamhScnlhYzFzSUdZNmdhaW5qX2J6UVl1MTRWSEVuTGlBcVZCOTc3N19KVEtSbXMwZ28zM1ppR0t0WGxTbFZZQVo2YWxicmFj?oc=5",
-    "time": "12/21 09:59",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "AI千億美元債務誰買單？投資級AI債券踩煞車 垃圾債接棒 最高票息逾10％",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sMU1haUctbF9qWW1VdmlIMDhjOVYyeWp6UHhfR2VHVVFtX092dWNmYzkxd0hIbzJhWXZLdVZISjJ6V2loRFRTSjdxZE4yODY1WmhudmYzWWNaSHY5X3h3?oc=5",
-    "time": "12/21 09:53",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "半導體立大功韓12月前20日出口締新猷- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mcEI5aEhSM05wdVJZY0xtRlF1R3BpOXd0d3prUDhwclFrVHlfbTd3T0VsMGpWbVg0Q05zay0xZDg3Ml9FUng0T0hXZ09IbUZFdVhuWngxOXA4WksxQjJV?oc=5",
-    "time": "12/21 09:35",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
@@ -10230,10 +10230,10 @@
    },
    {
     "category": "國際/總經",
-    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
+    "title": "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg",
     "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-    "time": "12/31 01:06"
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
+    "time": "12/31 03:00"
    },
    {
     "category": "法人/籌碼",
