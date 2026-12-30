@@ -1810,8 +1810,106 @@
   }
  ],
  "news": {
-  "updated": "2026-12-31 02:50",
+  "updated": "2026-12-31 03:51",
   "items": [
+   {
+    "title": "台股2026封關 四名師喊抱股跨年 持股比維持五至七成",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971948",
+    "time": "12/31 03:28",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "國家隊尾盤奇襲 穩台股多頭信心",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971950",
+    "time": "12/31 03:26",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "封關倒數台股刷新十紀錄- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5Z05zelA5WDdYUXpyR2pmNWJaYUU1TlVER0NXd3AyWVNERmh0c2N4S0RSZGNBMk44S3UwWFBHU3hQMnltei1nYm1DTmMxUk9VX04wNTdTeXc5Y2hLTXlR?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "價量齊揚台股ETF 十強出列- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51NzJ2TXMyeUh2TFp3TWJYTGlEbzE5aW1hM3JnYlpVQUFRUEJLT0h3bUVuUWt3Z3FLYjYwUDlNYjBlQTNhU1FHRmI0LUVlek01NXNjcHR5SW5WaWl0ckxV?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "半導體強彈台股ETF常勝軍- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBONDlLemZ0MU02ZEw4dHMwOGpkQ2kxTFBDMjBtZ2F0SmxPVmRlZW5nU1lfMWdIQ19IcjdJUWgzTzIxSFdpdm1PQkhBM3YyRUlobmlSUnZjVHJGX3FMVlhv?oc=5",
+    "time": "12/31 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "拚封關收紅主動式台股ETF績效突出- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EYjJaaHZhQl9tNGE1eHlpN05fX3VWdzVJM2l0X3Qwam13Y1ZIU2VMeVVLcGxWdFhrczBtU1FFdVp3d0h4RERueDlhcXc0UjFoZXZLTFFFS1l0bXcxdUNn?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "大摩看台積電維持優於大盤評等- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkS09NdmtsLTlEaWVSUVBuNVUwMEZyLVJaSkd1UEJzbVVielZlSnhmOGlsZGE0cDdXc1JPbllDdnpxQ0FKS1BTT2JZOTdpRnhtZ0tsRldkdS1UNFpXako0?oc=5",
+    "time": "12/31 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "國家隊12月護盤台積電成重心- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rUjk3VUlua3FXel9JdTc2MEJDV2R5OUI5a0lHdzlRdE9DaWVDRUZxRnc0ZEVTTXFJc0lYYmphQXVMc2c5bGx0U1d0bkxrUWtlVll5Qzg1d1Q5WGVVQ200?oc=5",
+    "time": "12/31 03:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股市值型ETF暴增逾2兆績效衝高- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpNTVzY2ZNVWVCNmJfY0NnLW9GaHk1OFlLRE1XTWI0TjFlQ0ZTbkxLS21HNXl0eGNkbzZ6MkFhUlR6UFN4d2hIWmJ6U0pUTTd0Rk5WLVpWTDVyS3c1Vktz?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "獲利強台股迎中長期布局契機- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pX0R2S0k3bVJDR1dZcWNtYmJSbjg2RnBDNnZOeDhYaEtsX0o5VGZpNFhoWFo5ZVFJcTZCUlN4WEt6WnRmbEhreHcxNnVCd2FRTFBSeHIxV2lhNHFFT053?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股市值大躍進15檔出列- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DUVo2cHlvTHd4M0lwYjF3NjFoQ2d2SHk5MHpNWG9OYV9pRXZSRlNROEVlcmtudmZhUjZHcHhDMENEaFhGVHBkUF80SHY0N194OVF1c3Jia1RvM0x1WE9v?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股掀年底上市潮- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBYzdscHo3elJkUEVUbGZKQnQwYVpEVFhJWXhEMjM5SkZoUG4wcHh3LVBPNGY2TGk5SEl3LXNoeUJ5NkptbmhFR2tuYnk1Mkh2YkRfQnF0Q1FCWkg1VGw0?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股蟄伏台積開年法說受關注- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CNXFOTm9HMEwyZUJRaUFGWDVHWENqQm54LU5ydWNsa2lkcFJTbEFpRFVhNmtEcEVpZzJVM01tYWk0MmFsc05DazFQTEFrZmkxc0FyU2UzR1U5anlZd3JN?oc=5",
+    "time": "12/31 03:00",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台積電法說領航 首季挑戰45K",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tQWpMLVNqS201bTk2OGdKVEhEdHc0M18zWk5uNlJlZ0k1elI5Y18zbExQU1NPWGV5bWZFTl9QRkpiSnFiaUxINnpwOTF6R3NmZVF3bGtEV2RMcl9lbjZr?oc=5",
+    "time": "12/31 03:00",
+    "category": "半導體/AI"
+   },
    {
     "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
     "source": "Bloomberg",
@@ -1838,6 +1936,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5710/9971636",
     "time": "12/30 23:39",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
+    "time": "12/30 22:26",
     "category": "半導體/AI"
    },
    {
@@ -1898,6 +2003,13 @@
    },
    {
     "title": "Xi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
+    "time": "12/30 18:41",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Xi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
     "time": "12/30 18:41",
@@ -3473,6 +3585,13 @@
    },
    {
     "title": "Watch S&P 500 Sends ‘Death Cross’ Signal on AI Selloff - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHcyNlY4TU9SOHdra2ZvcUZaMDdYZXV6OHU1VTR4MFI1NEdYcmFDc3h0eDFEUUFHOTdzZUJuQk1jR3dGdFN0a0FmTFcyb28zR0hkTVpfTVRMTFdZLUwxb2dZdXV1UFh4Q1VFOWFmMVlISl8ybWhNTXlpaEhtd0FsVVRYQXYxVnpEN0gxYkQ0YjJHaFJabVJIandNMmFfZTNzY09v?oc=5",
+    "time": "12/29 08:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Watch S&P 500 Sends ‘Death Cross’ Signal on AI Selloff - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHcyNlY4TU9SOHdra2ZvcUZaMDdYZXV6OHU1VTR4MFI1NEdYcmFDc3h0eDFEUUFHOTdzZUJuQk1jR3dGdFN0a0FmTFcyb28zR0hkTVpfTVRMTFdZLUwxb2dZdXV1UFh4Q1VFOWFmMVlISl8ybWhNTXlpaEhtd0FsVVRYQXYxVnpEN0gxYkQ0YjJHaFJabVJIandNMmFfZTNzY09v?oc=5",
     "time": "12/29 08:00",
@@ -6459,6 +6578,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lOFBpbm91YjR3eXd2RnEzNElkaUJrNUNrdUxZVTBUTjByVTFUTEFEbFdWOUh2Q3pxLVZHOXl2djV2ekp4bEd4eG1CSFJTWDJ0NV9nOHdBS0FMTFNmU21n?oc=5",
     "time": "12/24 08:20",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Watch Fears Have Eased Expectations on AI Trade, Says Jeanne Sun - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREJKd2c0SmM4eEQ0Q2JHc2hEWjlIQ2NpUThTM0d4TWYxNnNWdW1xQ25RUXlmdVMwOHF0QnRLYmZmWDVoTG9oTGdFcVBWQ3ZYZzZIUkQ5TGtSM3M4RncxSVdTSFo0ekp0WkxleUJiMDhhZVNjQkoxdkRPckJNdk1yaU8wREg3eUt3SnpTdm42YVFoa1RPMnhUNDlsQVd6cDZ0TkFBRVVYbjJEQ2s?oc=5",
+    "time": "12/24 08:00",
+    "category": "半導體/AI"
    },
    {
     "title": "台指期夜盤漲近800點投顧：台股跌勢止緩醞釀反彈| 證券",
@@ -9520,6 +9646,13 @@
     "category": "法人/籌碼"
    },
    {
+    "title": "《日股早盤》AI/半導體揚日經漲754點；商社嗨- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OWG9JR2RhWERRUFdmUVRiMmtxSnlwRzI5cmxPVDh3dmd1NnA5SXBkNVRKMUQ3WjdaRkxDWEtNZnZnMml6eGxab1NoQ3g0a1ROQi0zVGN3ZWFWVU1QMHZn?oc=5",
+    "time": "12/21 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "鴻海成立52年首進軍CES 秀AI、機器人、數位健康與電動車| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43RGtlb01qNlg1Y05HelRLV2trS0h6MjVoNjc0dTlFMTNOdVBoYmVMcVdVMzUxYlZpNGxrd2ZCdVc2bEgxRkNEY003T2l5U3hmTjRxbjh3amp2ZE1IQ1E?oc=5",
@@ -9996,13 +10129,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "《日股早盤》AI/半導體揚日經漲754點；商社嗨- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OWG9JR2RhWERRUFdmUVRiMmtxSnlwRzI5cmxPVDh3dmd1NnA5SXBkNVRKMUQ3WjdaRkxDWEtNZnZnMml6eGxab1NoQ3g0a1ROQi0zVGN3ZWFWVU1QMHZn?oc=5",
-    "time": "12/21 10:37",
-    "category": "半導體/AI"
-   },
-   {
     "title": "當Google與AI什麼都能答 「以答案為導向的科技」讓我們失去了什麼？",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JZGl0NWJCeWVhSWx1czlwVDV6RHlqMHhsYnNGRmUxdmV5aklfM1NEVjFBY1ZkcHR2VlZ6Z1lsN3V5NVI3T1hYY0Y1NldoalVBdmdKRGFfTWFfY0t2dzBJ?oc=5",
@@ -10085,135 +10211,23 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mcEI5aEhSM05wdVJZY0xtRlF1R3BpOXd0d3prUDhwclFrVHlfbTd3T0VsMGpWbVg0Q05zay0xZDg3Ml9FUng0T0hXZ09IbUZFdVhuWngxOXA4WksxQjJV?oc=5",
     "time": "12/21 09:35",
     "category": "半導體/AI"
-   },
-   {
-    "title": "轉單效應顯靈！台積電上漲35元 台股早盤直攻39K",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMWpXSjUyM0hlTGRGM1VTd0dzVC1BNkhJMEFacUZLRFU3NXZwZkxWR1AzTG04aWZhLUZCaVpJWE9QbTNLLWNOa0hibVp4LXNhdkNpU2xhekIyT040ZV9z?oc=5",
-    "time": "12/21 09:16",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "和頌深化半導體與低軌衛星產業布局啟動越南兩階段擴廠計畫打造跨國虛擬工廠- 商情",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nRzZCZWVEQ1J4TFJwSzk1QWxXRVZWY2tYN2lNMnFaM2RMS2s0WWVUdjBXM0thQ09IZWM2NW1LWFF1OEV1T1pzamNJUmJuYnB6MlZtbnJUT1d3R01veGNF?oc=5",
-    "time": "12/21 09:16",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美股連3紅助攻！台股開高一度漲近580點 台積電戰月線、鴻海逆勢走弱",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9952400",
-    "time": "12/21 09:14",
-    "category": "國際/總經"
-   },
-   {
-    "title": "台股開盤漲442.33點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Wal82WHVlNHhxcjVNb0FDV3AxYnBRcy1jWXBfYS1YRl9zdWV1MWlXc2FQMkZDM0d1T1QwNTRxV0ZMWTNub0ZZZDNiZ0liTjcybm5KRVlSMWVHOTVnalE?oc=5",
-    "time": "12/21 09:04",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "OpenAI也爆出融資警訊！晶片抵押貸款遭砍至3年 450億美元燒錢壓力引爆破產疑慮- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IUDJETGwza2pCTUhDdGZzdDVDa3NEczhSZmU4cEFqdXltcURoN3ZuMWN4Wloybmc4bGdrN09RN0ZZbGNwa1VUaG5aM180bmwxdGlnNGd0Nk5yZkpTalln?oc=5",
-    "time": "12/21 09:04",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "甲骨文的資料中心興建進程落後 AI 市場聚焦點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9952363",
-    "time": "12/21 08:49",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI防駭成永久稅負？納德拉示警 微軟加速PQC轉型",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wcGdMa0FzZ2M2QTN2QlZOUFE3T0lLcWhoNFQwR0JTTnltZHQ5dlFSZTNfUU9BcTBnOUhYdF9nN3dJRjZWMFFXVUxMRThfQm9IZjdONUJNN21ieG5CZk1j?oc=5",
-    "time": "12/21 08:44",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "江國中｜台股反攻誰領軍？一張表揭露17檔年底AI黑馬！",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCYkhxblZFWkpvZ3pQUU9Dc09oZ0pjTVZhYmx3NmRLOFRRUllSbUxzRDROSE9fS1N1OUNuWmk1TDVoRFRfa2NPVG1RVHNYTV9Fbk5jd2NFNlZBVG0tTUd3?oc=5",
-    "time": "12/21 08:41",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "12月21日盤前／夜盤強彈842點重返月線 AI 領軍挑戰4萬大關",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9952337",
-    "time": "12/21 08:31",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美股連3紅、台指期夜盤漲842點台股伺機挑戰4萬點關卡- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcEU2QzFNRWhId1c4SWZGczV5a1JVbjhzTFMzd2dxNnVTNmwzbFk0N09QWlJMWG9JM1JnaXpsRjV0cmFVVjdXei1TNktqRjMwQVBpYkhZQU9Sc2djejJn?oc=5",
-    "time": "12/21 08:30",
-    "category": "國際/總經"
-   },
-   {
-    "title": "《國際產業》擺明針對輝達！參院通過AI晶片管制案最快今完成立法- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MOU1GQ2RrcG5IRnBSYVdmVkJQOVBnZ0tMNEQ3TjZ1RUVlYUtoQXRuZ2dHNThhSDg0V0V6R2p5dmU1NFBPLWFmOFJZVVlTRDVuSkZFRDVmTWN6WTRmLUsw?oc=5",
-    "time": "12/21 08:30",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhnbEp5TVAtWnRmMWlTQndpZW1zcW1RbEQxR0ZuNzhsWlUtZkhaMnktTWR5UnF4NVVuMTZjVUVUVTRaTzhvZ2ZoTWt6XzhadlhhY2VuNDVRcmI4WHJTSWNFdFlSanE3d3lid1RYWDNTNFpQeFZEWlRoNldzb3pjRHY3TlZrX0gtSGNtQjJBR210U2lmZFVPQ0l4aVY3SEE0TTl2TUtJQU9OVGpKdWtVV1hteFVuZw?oc=5",
-    "time": "12/21 08:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《櫃買市場》中華立鼎、連距電機拚上櫃- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ySzVIVC1sNUx3NGNaLVdPQkVFaTJpYjlINHpfODctMmNOS0s0RWFNR2RCaVNXYmxFOTZUb2JjOVgtdU01bmdlak5yRXNsSW5MSWJkNWhjZmZNMk1KYURr?oc=5",
-    "time": "12/21 07:58",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "《產業》觀光署整合跨部會資源打造AI智慧旅服生態系- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Gb3ZaLTh2cnpaVEVCN2cyTTZZUGlpX1V2blJHT2xlNXJDZkV4UkpYX1J5LUpBbS1ZaF9xVUVwZVBlNjJXS3YtUGhoOGZqd1VIb1hUVkZRekV2VnU0eWdR?oc=5",
-    "time": "12/21 07:43",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "12／21盤前｜OpenAI搶攻硬體市場傳產品不只一項13台廠有利可圖- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuT2FMbjVucEdUNG5QZDNRQ2Ztdm5rVE5BSkJVS3VrMGpoZ1FfbUhpMGF0ZTdQcC1fYkNkMEhWVTFPX0RIRk4zZ1cwdzVMS18yazNVem5admo2V21hRXln?oc=5",
-    "time": "12/21 07:22",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "早安世界》台股今年飆近5萬點後急殺史上最大漲跌點紀錄接連改寫| 生活",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HdEJpQmhQdU84WlQ5S0dTdG1xa2xUaVZPMUZSTlZGNDNjbzdYWUV5WGxhaG1yUVhYVENxVmJfbDhUUkJobmdGaTgwSE41ckpKM21ZNGRTUHRVWEJUekpR?oc=5",
-    "time": "12/21 07:18",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股擁8利多拚返4萬點- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xeV9STXA4c1czSFdheGNzY0R1ZHRTODZfcld4RGF4bzdKaXd1dkdwSmZGVXExTDZMY21BRURBbGJzdkNrb1JyMVBUMWZtcGIxZjhYdno5Y194TTE4MWxv?oc=5",
-    "time": "12/21 03:00",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "升息潮後投資展望中信銀：台股回到合理水位- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tMExBczdmWngwM3ZpS0JNTG1mSUZ3WTZraXlSakpKT2RVb3lmWVp4YVAyc05EeFgwd1NxRXdONjJnUGJKdm5BczRwZjBzR2ZTcVpwTXROVFFQbTJScTlr?oc=5",
-    "time": "12/21 03:00",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
+   {
+    "category": "大盤/產業",
+    "title": "台股2026封關 四名師喊抱股跨年 持股比維持五至七成",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971948",
+    "time": "12/31 03:28"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "半導體強彈台股ETF常勝軍- 日報",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBONDlLemZ0MU02ZEw4dHMwOGpkQ2kxTFBDMjBtZ2F0SmxPVmRlZW5nU1lfMWdIQ19IcjdJUWgzTzIxSFdpdm1PQkhBM3YyRUlobmlSUnZjVHJGX3FMVlhv?oc=5",
+    "time": "12/31 03:00"
+   },
    {
     "category": "國際/總經",
     "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
@@ -10227,20 +10241,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9971680",
     "time": "12/31 00:02"
-   },
-   {
-    "category": "半導體/AI",
-    "title": "達明強攻機器人資安 已有半導體、國防客戶提出認證要求",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9971654",
-    "time": "12/30 23:57"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "台股擂台／「股市御錢術」楊育華：大盤擺尾站上39,000點 華新科拉回量縮尋求切入契機",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/123397/9971769",
-    "time": "12/30 21:13"
    },
    {
     "category": "生技/綠能",
