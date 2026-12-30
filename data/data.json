@@ -1810,8 +1810,57 @@
   }
  ],
  "news": {
-  "updated": "2026-12-30 20:54",
+  "updated": "2026-12-30 21:59",
   "items": [
+   {
+    "title": "今日最夯股／東和鋼鐵股價開低走高 外資連日買超看見了什麼？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971774",
+    "time": "12/30 21:34",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／裕民量增收紅、站上所有均線 三大法人齊買有何利多？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971778",
+    "time": "12/30 21:33",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／精誠受惠 AI 資安題材 股價量增衝漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971781",
+    "time": "12/30 21:32",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+    "time": "12/30 21:29",
+    "category": "國際/總經"
+   },
+   {
+    "title": "台股擂台／「股市御錢術」楊育華：大盤擺尾站上39,000點 華新科拉回量縮尋求切入契機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/123397/9971769",
+    "time": "12/30 21:13",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "大和初評致茂「買進」、目標價1,735元 估半導體測試明年重回最大業務",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971768",
+    "time": "12/30 21:09",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5",
+    "time": "12/30 20:48",
+    "category": "半導體/AI"
+   },
    {
     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
     "source": "Reuters",
@@ -1842,13 +1891,6 @@
    },
    {
     "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-    "time": "12/30 18:33",
-    "category": "國際/總經"
-   },
-   {
-    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
     "time": "12/30 18:33",
@@ -2079,13 +2121,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "台股漲301.47點",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9970901",
-    "time": "12/30 14:02",
-    "category": "大盤/產業"
-   },
-   {
     "title": "1月台股期指漲126點",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4VGozdWFwaUpIeXdVcEticTNhOXluNlJMVDFSSUZ1WldxeElsdVJUdGVlVFJpQWRjUnB4LXdpM1NLZzctanNxcnhaQktnb0JkaUtTbEdpWVU0U191bkE?oc=5",
@@ -2112,6 +2147,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yWGNXR3BJV29RZVRYdHcxWEVUZHc4VWpxZ2o5MkZzakFnOFM1S0F4MHJyRzByNlFkdmtrX1Z2akwwUWVpTmdFOHI2UGoxenBpS18yTDg4Y0N3Sm5OMllF?oc=5",
     "time": "12/30 13:51",
     "category": "半導體/AI"
+   },
+   {
+    "title": "台股漲301.47點",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRGF5TjJsT1BudE83dTdieFFjZ0dqTVBqWmh4QVhmODZwcGwxU0JpZTgxZkxlcENVeHdFYkpERG84T1U4TGM0UENkeXJwRm9PSmJLNUVjLVl5UVc3RVE?oc=5",
+    "time": "12/30 13:50",
+    "category": "大盤/產業"
    },
    {
     "title": "台股漲301點收39075點資安類股強勢漲停| 證券",
@@ -2541,6 +2583,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "Watch S&P 500 Sends ‘Death Cross’ Signal on AI Selloff - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHcyNlY4TU9SOHdra2ZvcUZaMDdYZXV6OHU1VTR4MFI1NEdYcmFDc3h0eDFEUUFHOTdzZUJuQk1jR3dGdFN0a0FmTFcyb28zR0hkTVpfTVRMTFdZLUwxb2dZdXV1UFh4Q1VFOWFmMVlISl8ybWhNTXlpaEhtd0FsVVRYQXYxVnpEN0gxYkQ0YjJHaFJabVJIandNMmFfZTNzY09v?oc=5",
+    "time": "12/30 05:23",
+    "category": "半導體/AI"
+   },
+   {
     "title": "Gold falls as dollar firms, traders eye Fed minutes - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
@@ -2679,13 +2728,6 @@
     "link": "https://money.udn.com/money/story/5607/9969403",
     "time": "12/29 23:37",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "Trump's remarks raise concerns in Taiwan over US policy shift - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
-    "time": "12/29 21:54",
-    "category": "大盤/產業"
    },
    {
     "title": "2026半導體股走勢如雲霄飛車創網路泡沫破裂以來最動盪一年| 國際",
@@ -3171,6 +3213,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Trump's remarks raise concerns in Taiwan over US policy shift - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+    "time": "12/29 11:28",
+    "category": "大盤/產業"
+   },
+   {
     "title": "賴瑞隆訪扣件業 推產業六支箭助傳產AI轉型",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlbUJiSzcxUlVEcXI3ZDVQcWZwaVYxYzdWaG94RkNPTjFPcENOWlFhdjVfdExBa0NKS3FYTlVIS01sTlR4MmVIWEFDeVkwSWktaXlZR29ENm9hN29YdEdN?oc=5",
@@ -3346,13 +3395,6 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "Watch S&P 500 Sends ‘Death Cross’ Signal on AI Selloff - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHcyNlY4TU9SOHdra2ZvcUZaMDdYZXV6OHU1VTR4MFI1NEdYcmFDc3h0eDFEUUFHOTdzZUJuQk1jR3dGdFN0a0FmTFcyb28zR0hkTVpfTVRMTFdZLUwxb2dZdXV1UFh4Q1VFOWFmMVlISl8ybWhNTXlpaEhtd0FsVVRYQXYxVnpEN0gxYkQ0YjJHaFJabVJIandNMmFfZTNzY09v?oc=5",
-    "time": "12/29 08:00",
-    "category": "半導體/AI"
-   },
-   {
     "title": "費半漲0.84%台指期夜盤揚投顧：台股觀察反彈力道| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVakpYT0lYMS1KY1k4RF96SlZCQjlzQWxVbGN5RkpNZmJnQ2JsSm0zTWFQell4ODdFR0FYY3ZxUlFYc3ljZ0VLNnhxenZCaFdDSUU1ZzlQN2M3TDRwd3c?oc=5",
@@ -3483,13 +3525,6 @@
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTG9RWk10TldDcEhLU1hzeWVQbFdBNVhxMU9IT25zeEI5ZnB4TVNTbW1LZldWOER5NW9nMy1JT1pGSUdORlY1ZVdTWFNFQTdjR01NTGJCeXdaZnR6SVlYd0hpLXFNVDFKQ0JBYmY5WGM2V2cxYVFzUlB5ZmtQckhyMko3ZHpCLTczZk5UM3VIX2dFZE15QVJlTW40S1FJdG9VUjFLOA?oc=5",
     "time": "12/29 02:44",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "time": "12/29 00:35",
     "category": "半導體/AI"
    },
    {
@@ -4246,6 +4281,13 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUjlING1oWFVUaGZCYUtXbkgtTGVWYzI3bkc5cHpoN21iY3pEUWRkNEVsb3I4NVhrMV95VHIyOG1YRHJtQkY5dkRZZmprTndXRXJ5eXIwTm5EQzhROWhB?oc=5",
     "time": "12/28 07:42",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "time": "12/28 05:41",
     "category": "半導體/AI"
    },
    {
@@ -10169,78 +10211,36 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01Vklqa0ZROC1LMEdyQTBZZ3Z5NE9BV2w4c0o2V1hySDU5Qmg0NzFyeTJ5VUZvVkpReHlxY0ZnZjVmRGdWNXN5WUtYOEZyWkRFZGFYeXc2S2VQbzhEQ1lz?oc=5",
     "time": "12/21 03:00",
     "category": "半導體/AI"
-   },
-   {
-    "title": "兩柴火續旺 機電四雄營運高歌明年展望佳 為何華城總座許逸德說AI資料中心建設放緩對產業更健康？",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sUndPOUtaNjBCRlhBSDR0X2VRLWpiR0xSRlphbE5uakU4Z0hXd2U0MkZYcG8yeHV5c092bFRoeW5peHlkZ0hoaWU1b1NSRGNoOUtINmxmSXN1eEJQdW1F?oc=5",
-    "time": "12/21 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "各國搶建SMR 融資模式成關鍵- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ibjVLUVNMV0t6Y0plbVRmbjVYUDYwRENpbmhUYmtxb0hNMjJFcDdsWFhYcmY0bEp5ZXN6TXBCX2ttWEdIMWdiS0ctRGVyMmRKaTgweGRNWWFJaDdHSjlv?oc=5",
-    "time": "12/21 03:00",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "ASIC前景俏法人挺創意、世芯- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiZHlySEJoc0x4Z3Y2Xzd5ZU5nUjg2Mlhic043QXN2MFFqOXM4N3BKdGlNa2g1OEgwcFA1T0EyM3RNSjVhWkE5eWdHRmNSVDhydEhfWUpZQVdIeTRyOWZV?oc=5",
-    "time": "12/21 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI算力需求擴大又升級AI伺服器出貨量年增46％ 3族群再迎新商機- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iTFBUSlpzaVp4d2VuQzBuLUNmemllazR0cW9IcVNVeWVQdHUyb3d4VzNabG9rUy1hZlBEdnUxLVc0Y0xEMy1QaVNERmlFTzY5bFVBaW42YlkxTl9NLW44?oc=5",
-    "time": "12/21 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "外資卡位明年行情！16檔強勢績優股出列瑞昱、世芯-KY入列- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wa0ZyOWhrSjBkVU1ScVBVekJDWGV0TjNoSFZGczI2a1JvZnBrQmpMb3BaWFRBYTBHZy1oMld3eWU4TldLTnhfa1JILS1Tc0ZYb1pNNTgxOTBQUGk0SDBN?oc=5",
-    "time": "12/21 03:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "南亞科、群聯11月營收雙雙報喜記憶體榮景還沒完？ 法人點出兩大利多- 日報",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56bS1aMFoyZG9xZHhYMHRIR3Azb19lNjFkNzRKZlo2empsZnhhNDBRVXlBZVhmWWJRcWJXeU5XcFp3RFhBX3RwSW1RT2xyTjQyTEdKaFRrZzN5djJzUG5B?oc=5",
-    "time": "12/21 03:00",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
    {
-    "category": "半導體/AI",
-    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-    "time": "12/30 19:13"
+    "category": "法人/籌碼",
+    "title": "今日最夯股／東和鋼鐵股價開低走高 外資連日買超看見了什麼？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971774",
+    "time": "12/30 21:34"
    },
    {
-    "category": "大盤/產業",
-    "title": "Xi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
-    "time": "12/30 18:41"
+    "category": "半導體/AI",
+    "title": "今日最夯股／精誠受惠 AI 資安題材 股價量增衝漲停",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9971781",
+    "time": "12/30 21:32"
    },
    {
     "category": "國際/總經",
-    "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap - Bloomberg.com",
+    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-    "time": "12/30 18:33"
+    "time": "12/30 21:29"
    },
    {
-    "category": "法人/籌碼",
-    "title": "封關前夕外資轉賣超 新台幣終止連4升收33.05元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUzRNazJpcGZncmVXWEV0NTVjWWhOdFo5X2pMcHJQNldPV1l4R0wwemNaVDhuVmZBZkNrSDVWZ3BPMnFYbzhNa3FmazdQWW11dVlQNjNNVWE1MDM3WkE?oc=5",
-    "time": "12/30 17:48"
+    "category": "大盤/產業",
+    "title": "台股擂台／「股市御錢術」楊育華：大盤擺尾站上39,000點 華新科拉回量縮尋求切入契機",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/123397/9971769",
+    "time": "12/30 21:13"
    },
    {
     "category": "生技/綠能",
