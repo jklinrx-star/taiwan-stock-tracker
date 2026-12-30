@@ -522,8 +522,16 @@ function route(){
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
+const CF_DATA="https://twstock-data.jklinrx.workers.dev/api/data";
+let cfVersion=null;
 async function load(){
-  DATA=await (await fetch("data/data.json?t="+Date.now(),{cache:"no-store"})).json();
+  try{ DATA=await (await fetch(CF_DATA+"?t="+Date.now(),{cache:"no-store"})).json(); cfVersion=DATA._meta&&DATA._meta.version; }
+  catch(e){ DATA=await (await fetch("data/data.json?t="+Date.now(),{cache:"no-store"})).json(); }
+  const fd=(DATA._meta&&DATA._meta.fieldDates)||{};
+  let bar=document.getElementById("cf-updated");
+  if(!bar){bar=document.createElement("div");bar.id="cf-updated";bar.style.cssText="text-align:center;font-size:12px;opacity:.75;padding:6px";document.body.prepend(bar);}
+  bar.textContent="資料來源：Cloudflare 自動更新 · 三包 "+(fd.preopen||DATA.preopen?.date||"")+" · 梯級 "+(fd.tiers||"")+" · 美股 "+(fd.us||DATA.us?.as_of||"")+" · 新聞 "+(fd.news||"");
+  if(!window._cfPoll){window._cfPoll=setInterval(async()=>{try{const m=await(await fetch(CF_DATA+"/meta",{cache:"no-store"})).json();if(cfVersion&&m.version!==cfVersion)location.reload();}catch(e){}},45000);}
   const days=DATA.days, last=days[days.length-1];
   const ma20=days.slice(-20).reduce((s,d)=>s+d.close,0)/20;
   const cards=[
