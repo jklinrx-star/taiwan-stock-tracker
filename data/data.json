@@ -1810,8 +1810,15 @@
   }
  ],
  "news": {
-  "updated": "2026-12-31 21:59",
+  "updated": "2026-12-31 22:53",
   "items": [
+   {
+    "title": "台股封關全年仍大漲34% 2027年推兩項新制",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973935",
+    "time": "12/31 21:43",
+    "category": "大盤/產業"
+   },
    {
     "title": "台股11月大跌壽險業連2月虧損前11月獲利同期次高| 產經",
     "source": "中央社",
@@ -1874,6 +1881,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54Qk1NN2ZacEFwcXo2b3AyTVpORHV3akhUUGI3c21wbDFFV3plM08wUDgzellfQk1BakljTHNxRGU1YUc0M1QxMTRYNGxfbEc4WjBPYjVqaGdSbS02a2c?oc=5",
     "time": "12/31 19:33",
     "category": "金融/政策"
+   },
+   {
+    "title": "櫃買全年漲9.4% 成交值翻倍衝破51兆寫新高| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYMFNVNWcxaC1HaHlZdnVzald5RmE3ZFRZLU9TX0hFNHhuSkxsei11dTNQeU00M3dzdHQwSFZiRlp6U09PenlkeEczMllSXzAwSTBqZEtHZG5tUFUwREE?oc=5",
+    "time": "12/31 19:25",
+    "category": "大盤/產業"
    },
    {
     "title": "12／31台股雷達｜台股封關智邦、和大、全球傳動強勢亮燈漲停- 證券",
@@ -2030,6 +2044,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "陸媒：第三方支付加緊防範AI攻擊中國多地收到監管風險提示| 兩岸",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OY0cyMTVRa1ZaWU9kVUhtd0RHendIX1J3VFhwc2c3cGlRX0REWHVZRVZyaTkxV2duYS1vQ1FuTVFkU1RBTWdtLVJUaW0wY0pMM19MeWJ3a1FqRWdsMEE?oc=5",
+    "time": "12/31 16:28",
+    "category": "半導體/AI"
+   },
+   {
     "title": "台股ETF新兵難敵逆風法人看好2027年回升- 理財",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyRWtBb2c0N0htOWpsUjJNZkpBbXd1Z3A3dGh1STRSXy1oWl92T1NPdUpUMWRtcFd0dXoyVi1GN0FtTXBITW9hUjV3X2w2ZExXUGxVMk1lalhsb1pkRkRB?oc=5",
@@ -2108,6 +2129,13 @@
    },
    {
     "title": "Taiwan’s Lai Urges Military to Better Prepare to Deter China - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEJERFR1SEkzYi1KcFlUeFF6TENyVkY3cnZwb0FBWm5mT1Zpd0NISE5WSnFycTVBU2J5TjBtQlZ6dWVXcnJTcEJDLWVfU2RjaFJONzBYSk5EVDczLS1lYWI3N3htRjM0bUVSMm1sS1o3dm1jVG5aQTlhUnppbGI2WVRhUjRYR2JSMEs3RjJvcFJCSFZUQ3VSYUVMY0w5NkZoNDA5MW1Ma3FvNHA0UFpjZmM2MA?oc=5",
+    "time": "12/31 14:40",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Taiwan’s Lai Urges Military to Better Prepare to Counter China - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEJERFR1SEkzYi1KcFlUeFF6TENyVkY3cnZwb0FBWm5mT1Zpd0NISE5WSnFycTVBU2J5TjBtQlZ6dWVXcnJTcEJDLWVfU2RjaFJONzBYSk5EVDczLS1lYWI3N3htRjM0bUVSMm1sS1o3dm1jVG5aQTlhUnppbGI2WVRhUjRYR2JSMEs3RjJvcFJCSFZUQ3VSYUVMY0w5NkZoNDA5MW1Ma3FvNHA0UFpjZmM2MA?oc=5",
     "time": "12/31 14:40",
@@ -2744,6 +2772,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "Tesla Stock Faces Rare Yearly Drop as AI, Merger Hopes Atrophy - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZldDaVQxemJnNnB0SllzU1ZFeTh1eWtfMGdIS2szUXBVVjEtZGFRaGFZc2ZmYmdRZTRudk4yYkF3YkU2aFJTNVNzelRxNFkteE1KcVE3Z2dZc1g0TkE2bEZWaENCWHFDN2VDcWVYZ19RUkZYbWlrTEdqQzVScW5VS1pRTi1pQUQzTWFUcmFoRklZTjJsX2c5UHhUSEFRMmwxdzJLQXB4VWtaWGZpanJWQ2tB?oc=5",
+    "time": "12/30 23:13",
+    "category": "半導體/AI"
+   },
+   {
     "title": "AI股回穩美股標普500、那指開高| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JQ29lRENTNnRmc3Y1OXotV293UHZNbUlvNzN4eHQxWHE4VGxxWEQ0dVFjR1oyYjBfUjJHWmVzNC1SOHZvSkJVTV9YbEwyQ184MEk4dU9WVzFPb0RnQVE?oc=5",
@@ -2882,6 +2917,13 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
     "time": "12/30 18:32",
     "category": "大盤/產業"
+   },
+   {
+    "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNm9ROW1SaVJabmkwa1lrWVhWbWxDS1JzRUJzTEpBOVhKcmFtUDlRWnNXc2hYeGhPbFkyQ3lDSkw5Y2psamw4M0tfNVIxZlIyTGxJOW1JQVBLcWk0Z293LXQ3WFhGalFNdms1ZG9pZ1YzcGZTUEpPeUdTcjF6V042QlZiWGFJXzdqeEdMTlhtVWRnLXhMNHVHMUVCaHF3eFRxOWoxWWdjQWVFbWM1a3VScmU2MnlWN0dUdWNXakVzalltMjlXV0JN?oc=5",
+    "time": "12/30 18:19",
+    "category": "半導體/AI"
    },
    {
     "title": "12／30台股雷達｜波若威搭輝達CPO題材飆漲停同亨、資通買氣爆棚原因一次看- 證券",
@@ -3797,7 +3839,7 @@
     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-    "time": "12/30 01:03",
+    "time": "12/30 01:09",
     "category": "半導體/AI"
    },
    {
@@ -9597,6 +9639,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "換股結盟搶攻AI商機！東典光電、誠美材強強聯手飆高音這檔跳空鎖漲停- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wUmJuOTBXN1p0Nk5jMmZRanZqeEV4WmdYenl3LWhqRXhPdktEbFdTUy1YSExYVW9iSW5sXzNCSEVsMzJ6bzZpbU9NM3lwMG9WeHNCX1dIZ0RJT2VWc1l3?oc=5",
+    "time": "12/22 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "美加強AI晶片管制鈺創：短期波動但不擔心會泡沫| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VMkZMZjNINjlpQ0Rid00zdzFVMmpDeWhxRldDT2MxQVNGRUlMSTk3eDBJNzVoNFg1X2Q3cHVZQ1lHdGZYMWpYNGI1YnJzQXdveE84MnE4aUlETV91b1E?oc=5",
@@ -10162,64 +10211,15 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82TWZ6U19ackxwV3NXb1JmaWZHR3lRZWV2dTl6YXVSQVhtLWVxY3lDLXR0MndOdm53SFVUTUNDYzlpVWJpQzhRZ2llVnlBeEt4X3pYbUNMS1dhMWpYUGc?oc=5",
     "time": "12/22 10:45",
     "category": "工業電腦/電子"
-   },
-   {
-    "title": "貝瑞：AI泡沫已破Anthropic幾可空、保險業不妙- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ObmVLWHNQZUgtWC1QTUtVdWRzcVVFa05pTkZ3Nm44c2ZIbTJQWnBxQW5OUUlVMVlXeXktMi1hcGVpNGJZT3oyeDNZZGdiRDRBRUpnNkR5M3RFNGpSQ3VN?oc=5",
-    "time": "12/22 10:44",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《日股早盤》汽車、商社揚日經翻紅；半導體挫- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBISXV0a183dXV3S1lRbk5JQzZ1NXZPbExLRmR4UFJ0MlFCSnMtNnRqMV91S2RmZUg5QVdrZG52Tll0ZHhZRE9laDdjclJhUURiQTNrX0hRbVJKVDVEQThR?oc=5",
-    "time": "12/22 10:39",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《美股》分析：牛市、AI支出仍看好「阻力」也不少- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GcTdvUC1oUXJYRTJkbWJ3WENhV1VDV0NxN1RxYUcyZnZGT2pDckZZVmlxV1Zjd3Q1bjZRcWNDQ3NGMnYwcUpWcnVMOTN3a01rT1A0UWVsRnQ4a2tMY3FR?oc=5",
-    "time": "12/22 10:26",
-    "category": "國際/總經"
-   },
-   {
-    "title": "台股月線能否撐得住？法人：本周能否守穩39000點是關鍵",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9954748",
-    "time": "12/22 10:17",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "《電零組》今展科觸漲停明年搶AI供電、機器人商機- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFRWdMNGl0enJ0WFhnYXVHRlhRYjc5aFh0U01Oc0RuRWptWXFpU294QzhZTVZLSEVXNzI0WXNMdXJuSUVka2otOE0xbHp4NUxFeWxlSTJ2ZHFPaGNWREpN?oc=5",
-    "time": "12/22 10:14",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《盤中解析》台股下殺520點急拉！權值承壓、特定族群亮燈撐盤- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiS0RHdE1FQlkzS3NoSGtkT0NNRFRnQ3U3Vk4wZ3VyeEplX09sRzBJdGF4UndHLUtEY1F6cEtCM2xGMXlrUUZOT3M2LXE3RFpkNG85WEJXQlRUT0pVNDVr?oc=5",
-    "time": "12/22 10:05",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "《大賣空》貝瑞五天變臉！清空輝達部位「這家」AI新創巨頭成下一個狙擊目標- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvcEtoVklFd0F4Q25WZVZJMFEtekxzUnN5UUEzR083S05ESG5lcjZKYk0yZHVEWmF3a0NVVFlZcnBSNFFMUW5oN3pPckx3STVWVnBfYjBpQ2MzYWxwMGhz?oc=5",
-    "time": "12/22 10:01",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
     "category": "大盤/產業",
-    "title": "台股11月大跌壽險業連2月虧損前11月獲利同期次高| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRRzM2ZHpqQUgzWVZJa004SURlOU1GVy1pYXVjdk1IVlE5RFhvSU5yWVhnUGVjMGRNMGctdlRFaTh6X2xrNHAtNjRhY1ZHQjBzaTFWR2tvQUdzM3YxRlE?oc=5",
-    "time": "12/31 21:23"
+    "title": "台股封關全年仍大漲34% 2027年推兩項新制",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973935",
+    "time": "12/31 21:43"
    },
    {
     "category": "國際/總經",
