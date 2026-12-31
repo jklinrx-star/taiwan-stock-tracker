@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-01 02:46",
+  "updated": "2027-01-01 03:44",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -1935,6 +1935,13 @@
     "title": "台股封關 載板龍頭欣興2026年市值暴衝居冠、三雄合計增近兆元",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973736",
+    "time": "12/31 18:45",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Gov't to discuss petition to cremate, bury bodies of Chiang Kai-shek, son - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UZDBpdXJxSFBlX2xqWGEtTmFVVWJqMlNMbDJGUF9GT0MxVGpUcDdiVzZIbHNBWVgtN05FclZJV01xT1VXR0pBZEU5TnEtcng4b09WZy11Yw?oc=5",
     "time": "12/31 18:45",
     "category": "大盤/產業"
    },
@@ -2350,6 +2357,13 @@
     "link": "https://money.udn.com/money/story/5607/9972990",
     "time": "12/31 13:31",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Two waves of cold air to bring chilly New Year weather: CWA - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTllhSUtDUG81NGozZ2dMYjB6X2U1ZG9PQXFyN1REdkpYVl9ELXRER0lJR1doOFZqZ2Rpd2g4S3JPVFZ4ZzREMEh3dTR6LXptMFNmTGhB?oc=5",
+    "time": "12/31 13:19",
+    "category": "大盤/產業"
    },
    {
     "title": "《鋼鐵股》久陽揮別螺絲紅海攻AI光通訊、半導體拚2年脫胎換骨- 證券",
@@ -10196,20 +10210,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90UGhHUzlVMDJRVFpIWnpBNTM5N2N0QkxoUEtqVUVHSmpKLWhTUGFKajEweGNtdnhrV1ZfYlAyYnJvMm5EMWF1WXFVaWJwd0lrRVJIUi1GamhjZE8xTzlZ?oc=5",
     "time": "12/22 12:26",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Taiwan requires doctors to honor patients' advance medical decisions - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RMjJnQXpzcUZWVG15ZGNsMllMMFZtTmRvVTRCYjJOR2VhSnllYXVWUGxrNXFoY3dlekFGMDRzcUVzS0NMOUpFNThBQndFUTZ1bjE0NEZncw?oc=5",
-    "time": "12/22 12:21",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "AI風險難估推升保費看漲保險業2027年面臨嚴峻考驗- 金融",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNnJkNC05R21UUnVYT1kyeTU4T19oa1ZiX3lCUGJXY2xaY0l6WFFseF9zTUxjUzFKbHl6SXMyQ1RsMDZmb2dkeVZTRnRsdFdITGlrN21sMTlWbE4zeE1r?oc=5",
-    "time": "12/22 12:18",
     "category": "半導體/AI"
    }
   ],
