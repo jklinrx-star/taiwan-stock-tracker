@@ -1810,14 +1810,49 @@
   }
  ],
  "news": {
-  "updated": "2026-12-31 19:44",
+  "updated": "2026-12-31 20:53",
   "items": [
+   {
+    "title": "今日最夯股／美時開低走高收漲停 外資大買看見了什麼？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973750",
+    "time": "12/31 20:19",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "今日最夯股／直得開低爆量衝漲停 外資認錯轉買是為什麼？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973847",
+    "time": "12/31 20:17",
+    "category": "法人/籌碼"
+   },
+   {
+    "title": "台股封關全年大漲34%　金管會2027年推3項新制",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973820",
+    "time": "12/31 19:45",
+    "category": "金融/政策"
+   },
    {
     "title": "Taiwan stocks end 2026 with record gains - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tTFZhak1rM3VFMEg4Vk12ZllHQ1NRYktTTDBOMTRMRi1nd1NreXh5YTgwYkFZRG95cjVacWJKaGlGQ3dTWVNpaU1YeUdsdkZkcm1UODNDaw?oc=5",
     "time": "12/31 19:36",
     "category": "大盤/產業"
+   },
+   {
+    "title": "櫃買全年漲9.4%　成交值翻倍衝破51兆寫新高",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/11074/9973811",
+    "time": "12/31 19:36",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股封關全年大漲34% 金管會2027年推3項新制| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54Qk1NN2ZacEFwcXo2b3AyTVpORHV3akhUUGI3c21wbDFFV3plM08wUDgzellfQk1BakljTHNxRGU1YUc0M1QxMTRYNGxfbEc4WjBPYjVqaGdSbS02a2c?oc=5",
+    "time": "12/31 19:33",
+    "category": "金融/政策"
    },
    {
     "title": "12／31台股雷達｜台股封關智邦、和大、全球傳動強勢亮燈漲停- 證券",
@@ -1832,6 +1867,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkQ3dQLTdDZmlnZE1xcndHeS1IY0dtMU1KZFVIUUtBSHMxTlBlVmNRWDQwcUNoTDdFWHdCMTV2blBUQ0FNTDc3VThhVmZ0bXNIMjVHWVVrLVEwUWJ0eDZj?oc=5",
     "time": "12/31 19:11",
     "category": "大盤/產業"
+   },
+   {
+    "title": "China May Wait to See If Trump Enforces AI Chip Law - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWNCNVhyTVBrb3N4bzBuYmpFOXlUNnE0MFBQbm1KbWtDbThYa0w0aFZVeG9Hd3NEWm9hUDUzYXFxVlF6RFUzOWVBdmd0VzR0dzdFSEFJRXZMYlk4TWg4RE53VGh2QmFLb1FDb2I5TFZ4VUM3RU5Fd19tNE84eUtNdjk3WEEtTk5xQU1UbjMyTVNuT3JVdW1tODY4WnB6alVJNnVOMV9vaDhneVV5d3VEazc5NTc3WGxzX1FVaw?oc=5",
+    "time": "12/31 18:53",
+    "category": "半導體/AI"
    },
    {
     "title": "台股ETF年度績效十強出爐 半導體包辦前五名、主動式全軍覆沒",
@@ -2668,6 +2710,13 @@
    },
    {
     "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
+    "time": "12/30 22:26",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdnWlNFcHU0V0xyYThMSlhOWGNGRHB4ZVJ6REJ0MnNMRmJOMUU0Y0x0N3Vpd0E5bU1LNlhYWFJaQmpvTWswX3Fwa1BTdFBDbVRQSXFjNEV2WERIaFRlZmxzRUduX1UwTW54WlAzVE5BNUFLUW5XU1RGOFFQcVRVQWFBQ1k1WUdwYTF6S1ZacS1hNi1hVThvSHNES2ZHYnJpdWYxdlVfblBQVEhEM0ROcmZn?oc=5",
     "time": "12/30 22:26",
@@ -10162,58 +10211,23 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTHB4ZERGQ0xidC1RSmFCeUhqVmY1bm96T0ZMU1BnRS1YNUluU01XWU5IbTJac0dCNW01OXdONDNxVG1WSFFudzkxY09kd0UydUtkVnpaZGVUT0N5TTZF?oc=5",
     "time": "12/22 09:25",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "台股早盤跌逾500點 台積電跌35元",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xN0NfVHVRMEl2RFBOd1ZIQ01RUHJtUkZqcVBKaUhTLVRFMFlVT2JEampUZE5DS1cySDFMN1VFSDhYQzdQUEs4OFh5NlZGbV9DQ0s1TjI3c0U3ZmRneXc?oc=5",
-    "time": "12/22 09:13",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "OpenAI推頂尖AI模型計畫限超微等特定企業搶先用| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xUmc1SlJrMVBHUUNDUG9TeDdlcXJZUC1fRFRaSU5oUVF3Zy1EeFd0cFJPeExXNjlmS1dCRTEyRi1Ec0xFZTdDM3RiTWpLTEJiQVJCQ05aaUZpSFBURXc?oc=5",
-    "time": "12/22 09:12",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股開低一度跌逾520點！台積電領跌回測3.9萬關 月線保衛戰開打",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9954614",
-    "time": "12/22 09:11",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《美股掃瞄》美國加強AI晶片出口管制費半逆勢收黑- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YS2ZzMGJybE5KbkVoQjdiV1h3Q1g3N1E1SzlieXFSb29Ja0Z4REplajJ2bHVsaTFUeExnRUwxd1dOZHFIU25oYXdFYzA0Ukg3bHh1Rm5pRWhiQlczT2tF?oc=5",
-    "time": "12/22 09:10",
-    "category": "國際/總經"
-   },
-   {
-    "title": "台股開盤跌296.55點",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aeVdVTUkzOWVvMzM3S3RMMHZpakxkOFNnWUg0Wm1URzZnYXdHVXVYMktiWklFeURvYXVkYWh1cHQxY1ZTS1R5a0dRY2pmY0FaRlhnd0l4STAzckNNX0E?oc=5",
-    "time": "12/22 09:05",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "黃仁勳籲用免費AI防駭CPO出貨、Vera Rubin量產- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaQ0lwd0hHSmlvOWh1RVNrNm5iSUFPam9mZEtsdDgwOFBsejRQcGlzX1pxOG00dEV0ZXUwNEpJanhmWXBRSkFzUHJqOEpsNWRwVDNCQkQzRkk3Z2FWUFZV?oc=5",
-    "time": "12/22 09:01",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美股｜半導體族群多空分歧 博通、萊迪思突圍 ASIC、邊緣AI有亮點 台廠誰能沾到光？",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9POWt6SGczSm1RRThXT3Q3dWpKMFlYOXNYdV9pMUNaRzRBbnEwZVlrRWdjMUlLSW9jaHRydkFQX0hPREtsTGIzazVKVzN2OEx4bEs4V2NJYTlHT0wyeDlF?oc=5",
-    "time": "12/22 08:51",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
+   {
+    "category": "法人/籌碼",
+    "title": "今日最夯股／美時開低走高收漲停 外資大買看見了什麼？",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973750",
+    "time": "12/31 20:19"
+   },
+   {
+    "category": "金融/政策",
+    "title": "台股封關全年大漲34%　金管會2027年推3項新制",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973820",
+    "time": "12/31 19:45"
+   },
    {
     "category": "大盤/產業",
     "title": "Taiwan stocks end 2026 with record gains - Focus Taiwan",
@@ -10230,24 +10244,10 @@
    },
    {
     "category": "半導體/AI",
-    "title": "台股ETF年度績效十強出爐 半導體包辦前五名、主動式全軍覆沒",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9973739",
-    "time": "12/31 18:45"
-   },
-   {
-    "category": "法人/籌碼",
-    "title": "外資全年賣超台股3.5兆元！卻狂買這十檔 聯電、長榮航買超破百萬張",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9973639",
-    "time": "12/31 17:46"
-   },
-   {
-    "category": "電信/傳產",
-    "title": "中華電市值破兆元　員工加薪3200元創歷年新高",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5710/9973311",
-    "time": "12/31 15:21"
+    "title": "China May Wait to See If Trump Enforces AI Chip Law - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWNCNVhyTVBrb3N4bzBuYmpFOXlUNnE0MFBQbm1KbWtDbThYa0w0aFZVeG9Hd3NEWm9hUDUzYXFxVlF6RFUzOWVBdmd0VzR0dzdFSEFJRXZMYlk4TWg4RE53VGh2QmFLb1FDb2I5TFZ4VUM3RU5Fd19tNE84eUtNdjk3WEEtTk5xQU1UbjMyTVNuT3JVdW1tODY4WnB6alVJNnVOMV9vaDhneVV5d3VEazc5NTc3WGxzX1FVaw?oc=5",
+    "time": "12/31 18:53"
    }
   ]
  },
