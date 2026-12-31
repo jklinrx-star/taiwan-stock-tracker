@@ -1810,8 +1810,50 @@
   }
  ],
  "news": {
-  "updated": "2026-12-31 18:49",
+  "updated": "2026-12-31 19:44",
   "items": [
+   {
+    "title": "Taiwan stocks end 2026 with record gains - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tTFZhak1rM3VFMEg4Vk12ZllHQ1NRYktTTDBOMTRMRi1nd1NreXh5YTgwYkFZRG95cjVacWJKaGlGQ3dTWVNpaU1YeUdsdkZkcm1UODNDaw?oc=5",
+    "time": "12/31 19:36",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "12／31台股雷達｜台股封關智邦、和大、全球傳動強勢亮燈漲停- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zdS0tX1Yyc0F5OEg3dlhkU282elc5Wmw5Qk5TcDIwREpXYzlTVW43NkdvOVRqRENTNjEtSW93SE41aUttOXdselg0azJreWtoTWNKcFY2M1ExU0FPdkd3?oc=5",
+    "time": "12/31 19:21",
+    "category": "工業電腦/電子"
+   },
+   {
+    "title": "封關日亞股最弱又怎樣？台股2026年狂飆34％傲視全亞洲- 金融",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkQ3dQLTdDZmlnZE1xcndHeS1IY0dtMU1KZFVIUUtBSHMxTlBlVmNRWDQwcUNoTDdFWHdCMTV2blBUQ0FNTDc3VThhVmZ0bXNIMjVHWVVrLVEwUWJ0eDZj?oc=5",
+    "time": "12/31 19:11",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股ETF年度績效十強出爐 半導體包辦前五名、主動式全軍覆沒",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973739",
+    "time": "12/31 18:45",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "台股封關 載板龍頭欣興2026年市值暴衝居冠、三雄合計增近兆元",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973736",
+    "time": "12/31 18:45",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "2027年將上路的台股精進方案 證期局指出有兩大措施",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5607/9973734",
+    "time": "12/31 18:43",
+    "category": "大盤/產業"
+   },
    {
     "title": "台股封關 外資全年賣超3.5兆、賣超台積電125.46萬張最多",
     "source": "經濟日報",
@@ -1859,13 +1901,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqMm50S2FhWnp6NExlWk5KYUFVMjB5el9kaU16UlFsUThQbFQ2SWNtcS0yb3dKaU1Eejh5R2Z5b3R5VnRWVWZhS2RCQnlxMUg4anJz?oc=5",
     "time": "12/31 17:30",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股全年大漲9871點連3年漲點創高 連4年漲幅逾2成",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UelNqa0ozQlJMbzY2T283UjBBaks1ODNNNFdLc3ZxT0pmMm9qU0xhT0FpVkRiaTZ2NlFEUDJwaXVVaHBDSkM5b2dpcEV4anFYOFlmZUVTOXlwZUhBQWc?oc=5",
-    "time": "12/31 17:17",
     "category": "大盤/產業"
    },
    {
@@ -2062,6 +2097,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973157",
     "time": "12/31 14:22",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "台股全年大漲9871點連3年漲點創高 連4年漲幅逾2成",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UelNqa0ozQlJMbzY2T283UjBBaks1ODNNNFdLc3ZxT0pmMm9qU0xhT0FpVkRiaTZ2NlFEUDJwaXVVaHBDSkM5b2dpcEV4anFYOFlmZUVTOXlwZUhBQWc?oc=5",
+    "time": "12/31 14:20",
     "category": "大盤/產業"
    },
    {
@@ -8120,6 +8162,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "美晶片出口管制措施施振榮：AI晶片都要靠台灣影響應不大| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15V2dra1lzandseUNFTHFJMGxrcjRqRXdLOWJuZTdRcU44SUc5Z2NKb2dDb3NiNWFObUxCSldIUGZCMVVDU0pSY0hTWEJnRG5qUFN1a1hYVW5kc3Z2UFE?oc=5",
+    "time": "12/23 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "威剛將前進CES 展現全方位AI生態系布局| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oTzVYXzczTGpqczhkTWh6c01SSVZDenlmdEpyUTFESlFLZEc3NzdGZExSZGZ3Rl9PcHZ5N29hRG5aZF9YSEdja3F0Uy1hOEU2NDU0QUZVem5zUlpsUHc?oc=5",
@@ -8440,13 +8489,6 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Wk91ZFYyOVRrLWpjSmdfSXprU1V5a21feWRJU3BMTjFyUUI0Wm92VjVIN2M2SEdoXzJ6cXVESmUwc0ZucHdkWnl1aUxqTEdGeklFTzNVR2NHbE9GclE?oc=5",
     "time": "12/23 12:27",
     "category": "法人/籌碼"
-   },
-   {
-    "title": "美晶片出口管制措施施振榮：AI晶片都要靠台灣影響應不大| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15V2dra1lzandseUNFTHFJMGxrcjRqRXdLOWJuZTdRcU44SUc5Z2NKb2dDb3NiNWFObUxCSldIUGZCMVVDU0pSY0hTWEJnRG5qUFN1a1hYVW5kc3Z2UFE?oc=5",
-    "time": "12/23 12:17",
-    "category": "半導體/AI"
    },
    {
     "title": "AI網攻激增+量子運算威脅資安成重點產業- 國際",
@@ -9450,6 +9492,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "美國會通過AI晶片出口管制法案中國商務部：將採取反制措施| 兩岸",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wVlVWbFhYUTUwQUxVREhEaUVEQ1NfYk9Wa0N5VWhHc2ZtUGFEamtJdGd3a2dMbVRWOHhCVXl6ZGJOcmZ1clNFeTQxMFhuVHo1T1BvRkZqYkdVN0c2dVE?oc=5",
+    "time": "12/22 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "美加強AI晶片管制鈺創：短期波動但不擔心會泡沫| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VMkZMZjNINjlpQ0Rid00zdzFVMmpDeWhxRldDT2MxQVNGRUlMSTk3eDBJNzVoNFg1X2Q3cHVZQ1lHdGZYMWpYNGI1YnJzQXdveE84MnE4aUlETV91b1E?oc=5",
@@ -9636,13 +9685,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sRUMtOGljSWlkY2cyYTNBRHhZZWlqYTdibTlnS3IybDRyOTlDLW1fQTJGXy1CRE5NbFlzSWM4V2s2NGJtbmM0RDJ2V3lRc2ZtaUNOdFdENmJraDVHQWUw?oc=5",
     "time": "12/22 14:23",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美國會通過AI晶片出口管制法案中國商務部：將採取反制措施| 兩岸",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wVlVWbFhYUTUwQUxVREhEaUVEQ1NfYk9Wa0N5VWhHc2ZtUGFEamtJdGd3a2dMbVRWOHhCVXl6ZGJOcmZ1clNFeTQxMFhuVHo1T1BvRkZqYkdVN0c2dVE?oc=5",
-    "time": "12/22 14:22",
     "category": "半導體/AI"
    },
    {
@@ -10169,57 +10211,29 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9POWt6SGczSm1RRThXT3Q3dWpKMFlYOXNYdV9pMUNaRzRBbnEwZVlrRWdjMUlLSW9jaHRydkFQX0hPREtsTGIzazVKVzN2OEx4bEs4V2NJYTlHT0wyeDlF?oc=5",
     "time": "12/22 08:51",
     "category": "國際/總經"
-   },
-   {
-    "title": "澳洲網攻恐有第二波內政部長示警AI語音詐騙| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pOU1GQy1KOEZDUTIxQnZNLTFvbUxsczZ2UXltbHZoenlWT2hZLWY1bWV4c0ZDbmZhUFVxaHNMcGgwMk5NVXpUV3hMd2xWOXMyZVNybld0TzVuWnc3YlJF?oc=5",
-    "time": "12/22 08:26",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "12月22日盤前／美 AI 晶片出口管制升級、台股區間震盪 聚焦集團概念股",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9954535",
-    "time": "12/22 08:18",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "US Prepares to Block Chinese Firms From Accessing Its AI Data Centers - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRE1JczlZY20zT1UxWlFkUVdwZDBHWGo4YldWdjBRS2VxejdYdjZubS0zRHFfSFpVeFA1VXBGWllKZ3lLbTVqNnBQZ21zRUtRejJfTTd1NHl4aW53ajJHbGZ1UVVxeUFybW9Ha0Z5N19IT3p1WVQ4NVJxWG5BcDZ2anRWUndzSEdwMlgtVWZSYjJLRVM1czhwcVF6MHRwaXhGWE9NVmxhdUdwOFA0czVwQ1RqTmM?oc=5",
-    "time": "12/22 08:16",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "US Prepares to Block Chinese Firms From Accessing Its AI Data Centers - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRE1JczlZY20zT1UxWlFkUVdwZDBHWGo4YldWdjBRS2VxejdYdjZubS0zRHFfSFpVeFA1VXBGWllKZ3lLbTVqNnBQZ21zRUtRejJfTTd1NHl4aW53ajJHbGZ1UVVxeUFybW9Ha0Z5N19IT3p1WVQ4NVJxWG5BcDZ2anRWUndzSEdwMlgtVWZSYjJLRVM1czhwcVF6MHRwaXhGWE9NVmxhdUdwOFA0czVwQ1RqTmM?oc=5",
-    "time": "12/22 08:16",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "12／22盤前｜作帳行情添柴火外資按讚台塑集團「這2檔」吸目光- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHRjdpeXl2UWFsUGM0blprSUFkM2QxODRrYzZON1BPdTRVT3dPN3lJREdjTHJia2RnVzd6bUhOZDE4VU9WaDJjTS1iemFVeU5qQV95c3NPNmlzSkU5RGdn?oc=5",
-    "time": "12/22 07:43",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "Lame Duck Congress Passes an AI Trifecta - Bloomberg.com",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWi1Vc1FMU1g2c2Y4dzJVa0pNSVF5UkVoV1FXaTM5MDZuWndWU3lJZmotd3dxSFBvVVhkbjRiMnJ4RF9rTVBLY2hfaE4xTnk4Y3hZUmMzTEZPYk1xbU1ERkQya2lNZVNMbUFoWTJBYVJHOWxWRm9ORlJ2MUtHXzJjV3hkSHoySHgtMTNIbjZ4VVEwZVpMSTZfTm5xZkRNMlNTWnY3M3plQXdET3BCUkRJbW1ETjBuTEJs?oc=5",
-    "time": "12/22 07:10",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
    {
+    "category": "大盤/產業",
+    "title": "Taiwan stocks end 2026 with record gains - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tTFZhak1rM3VFMEg4Vk12ZllHQ1NRYktTTDBOMTRMRi1nd1NreXh5YTgwYkFZRG95cjVacWJKaGlGQ3dTWVNpaU1YeUdsdkZkcm1UODNDaw?oc=5",
+    "time": "12/31 19:36"
+   },
+   {
+    "category": "工業電腦/電子",
+    "title": "12／31台股雷達｜台股封關智邦、和大、全球傳動強勢亮燈漲停- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zdS0tX1Yyc0F5OEg3dlhkU282elc5Wmw5Qk5TcDIwREpXYzlTVW43NkdvOVRqRENTNjEtSW93SE41aUttOXdselg0azJreWtoTWNKcFY2M1ExU0FPdkd3?oc=5",
+    "time": "12/31 19:21"
+   },
+   {
     "category": "半導體/AI",
-    "title": "台股封關 外資全年賣超3.5兆、賣超台積電125.46萬張最多",
+    "title": "台股ETF年度績效十強出爐 半導體包辦前五名、主動式全軍覆沒",
     "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9973697",
-    "time": "12/31 18:13"
+    "link": "https://money.udn.com/money/story/5607/9973739",
+    "time": "12/31 18:45"
    },
    {
     "category": "法人/籌碼",
@@ -10227,20 +10241,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973639",
     "time": "12/31 17:46"
-   },
-   {
-    "category": "大盤/產業",
-    "title": "台股封關收38835點 全年漲近萬點創新高",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqMm50S2FhWnp6NExlWk5KYUFVMjB5el9kaU16UlFsUThQbFQ2SWNtcS0yb3dKaU1Eejh5R2Z5b3R5VnRWVWZhS2RCQnlxMUg4anJz?oc=5",
-    "time": "12/31 17:30"
-   },
-   {
-    "category": "工業電腦/電子",
-    "title": "台股擂台／「股市軒昂」張嘉軒：雲端需求、PQC 題材雙點火 智邦利空出盡亮燈漲停",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/123397/9973510",
-    "time": "12/31 16:56"
    },
    {
     "category": "電信/傳產",
