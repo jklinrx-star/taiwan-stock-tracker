@@ -1810,8 +1810,22 @@
   }
  ],
  "news": {
-  "updated": "2026-12-31 22:53",
+  "updated": "2026-12-31 23:48",
   "items": [
+   {
+    "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9973859",
+    "time": "12/31 23:33",
+    "category": "電信/傳產"
+   },
+   {
+    "title": "瑞昱前進CES 展示AI應用新技術",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9973876",
+    "time": "12/31 23:26",
+    "category": "半導體/AI"
+   },
    {
     "title": "台股封關全年仍大漲34% 2027年推兩項新制",
     "source": "經濟日報",
@@ -2021,6 +2035,13 @@
     "link": "https://money.udn.com/money/story/5607/9973538",
     "time": "12/31 16:54",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Taiwan Billionaire Founder Cheng of Delta Electronics Dies - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdDN0eTZjNl9aMDlaT1pxbmw2Q2FIblNWT2NyLWNKTFc2V005eElNa2RsdnpIUmZyN25DdU51OVBaamJMS1g1NnVtcnM4QmN1V2pJaEFQWUhxUEgzV1ZXemx5c19NWHFOMzRXNFVCcWRDVU5sUTNUYl84ZmNqaUY3Ml9BbUpHblR4bTk3V2FfR3NqNTlvLUVfR2JyY2IzQzNrWDVBUko1Y3NlMi00WHc?oc=5",
+    "time": "12/31 16:49",
+    "category": "大盤/產業"
    },
    {
     "title": "台股封關 前十大飆股出爐 這檔年漲584%奪冠",
@@ -2856,6 +2877,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
+    "time": "12/30 20:02",
+    "category": "半導體/AI"
+   },
+   {
     "title": "Overseas investment may not be weakening Taiwan's economy: Economist - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3dktMRk1wOGFOclQ5bEI5a3I2eDgtLVlid21MTU0xUGpHZVY0SHB2TVlNd2ctckdmbC1Va0ZXbWFYSHZIblhSZ1pMSnZORjBQLWJTZWxsVQ?oc=5",
@@ -3518,6 +3546,13 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DVDNKNE9LbFVyelZxVU95Q0tLTTZDdnZJMzFOOEV0OXVnWDJQeU1ka25SMXFNbjh2X1hEWHBlT3R3MkR2cERNdEtkUDJjbHhyZjc4TnZJQ2RzVW9WbWZN?oc=5",
     "time": "12/30 09:36",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+    "time": "12/30 09:32",
     "category": "半導體/AI"
    },
    {
@@ -4751,6 +4786,13 @@
     "link": "https://money.udn.com/money/story/11074/9967071",
     "time": "12/28 20:31",
     "category": "大盤/產業"
+   },
+   {
+    "title": "AI Agents Complicate the Lives of Human Customer Support Staff - Bloomberg",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNelVtWFlvSmItc3ZKTnpjckE1SG5XUWtNZGpEQ0RXODZmUXFwY1FRTHhfNWF0eGE3WnY0WTNqQ1NCYUVNN296R2V1T2VYQzNES3RUdkZkYkNMWTY4MlRNaWpFaGx1ekkzSmlibU40bGdMU0trcGhrWlJhS25zVDAwMjZKYWxDMXhKZ0VKeXRucE5XVll6bHJoc0xVYUV2SEpvamZRcU1Tb1NfczdycXpQSnJXWQ?oc=5",
+    "time": "12/28 20:00",
+    "category": "半導體/AI"
    },
    {
     "title": "AI世代下學者憂新聞媒體經營更困難| 生活",
@@ -9450,13 +9492,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "美晶片出口管制添AI疑慮 股匯齊挫新台幣終止連2升",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XbWk5WVBhRW00ZjdtdmpjNmxIRDA2UWZydm5QNG9sTjRkQ0lwWWM2YmxjYTBWZzIzY1pHNmxHYlhTd284ZExXUGVyQm00b1NtVXRaWWVXTjlpOTRUNVE?oc=5",
-    "time": "12/22 18:18",
-    "category": "半導體/AI"
-   },
-   {
     "title": "翁章梁卸任感言細數8年政績迎來台積電、無人機| 地方",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zOWxjbG54VXdfV3I4WGVyajBWanNBX1prUnZCMXBrMDlGNzhoX0EwVkNkX1BKNlZ0Y2YyNU50MnFDRGJlaWI5ZXhrTGZfTzBLWHJGOUdLS3hyRWtsazhr?oc=5",
@@ -9546,6 +9581,13 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPaXFIVzl4ZktESVZVRm9FVVpoTXJHV1RxOXpKUm1HVU5pV05uejUxZzNJZHBBUkIyeXF4NUpjV19aNktDTlVPLVkwazFmTmRvRWlJRGlR?oc=5",
     "time": "12/22 16:01",
     "category": "大盤/產業"
+   },
+   {
+    "title": "美晶片出口管制添AI疑慮 股匯齊挫新台幣終止連2升",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XbWk5WVBhRW00ZjdtdmpjNmxIRDA2UWZydm5QNG9sTjRkQ0lwWWM2YmxjYTBWZzIzY1pHNmxHYlhTd284ZExXUGVyQm00b1NtVXRaWWVXTjlpOTRUNVE?oc=5",
+    "time": "12/22 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "崇越科技第三季EPS達10.39元 AI材料與工程業務帶動營運創高| 全球中央",
@@ -10169,51 +10211,23 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BUUttNDduV3FDVnFNZWwyZV9LU0VlQkpsUW1fRFpiUWtVRUtsTll5aDMwVm9obURpel9VOEhCWFJMbjJxQnI2N1BXS2dKM3IyLWZiVHVqUWJ0WXdWTDJR?oc=5",
     "time": "12/22 11:16",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台指期盤中震盪下跌拚守月線- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YUERxVmNOMlg2Z0gtV0FIcGd5MXZLTlVJVmE2NXFYZGI1MVFUbXZodUc4ekdGbk5Md2RJcnJ6RDE2bnZUVkZhUjVOQnhvS1Z3SzFVc1c0NV9Za2QzbFpv?oc=5",
-    "time": "12/22 11:11",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "AI需求仍旺韓12月前20日出口續創高- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xSTV6aEZuMTM5S284cnRJaEI3OHpyWmdZRUtWWVE3NmpPVEdGQVdZb1BjeDBhLVR2d25YZkpFYW5uNzR2N3FGa3lsVFFyWmJveU1yVEZlUUM4RmFRSDFR?oc=5",
-    "time": "12/22 11:09",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI風向變！華爾街科技大多頭喊「2檔」列明年首選- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWlZTclVqYWdtb2FGVDJESlQyRERIaXdXV05aU1c2OUxIaHR1cmMxaGJYM3JFT2xSRV9zSGZpR1F0dmlrbDdJSWtJaEtUTEJEeVZjeFNoNE9leDNYaTRn?oc=5",
-    "time": "12/22 11:09",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股盤中震盪逾500點力守月線　網通軍工股走強",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9954849",
-    "time": "12/22 10:55",
-    "category": "工業電腦/電子"
-   },
-   {
-    "title": "經濟部國際貿易署攜手工研院推AI會展科技- 產業",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UT3NoTG9fUExCMFdHSUppSWRzT0ZfT3BQajhkUjN2aHZRaTg2SzdmTnZWeS1OYmxWekR1bWNiZFV4U3JWUktYNXZ0TTdTaURCQzBHSHJvTUxBTmgtZ0Rn?oc=5",
-    "time": "12/22 10:46",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股盤中震盪逾500點力守月線網通軍工股走強| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82TWZ6U19ackxwV3NXb1JmaWZHR3lRZWV2dTl6YXVSQVhtLWVxY3lDLXR0MndOdm53SFVUTUNDYzlpVWJpQzhRZ2llVnlBeEt4X3pYbUNMS1dhMWpYUGc?oc=5",
-    "time": "12/22 10:45",
-    "category": "工業電腦/電子"
    }
   ],
   "highlights": [
+   {
+    "category": "電信/傳產",
+    "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9973859",
+    "time": "12/31 23:33"
+   },
+   {
+    "category": "半導體/AI",
+    "title": "瑞昱前進CES 展示AI應用新技術",
+    "source": "經濟日報",
+    "link": "https://money.udn.com/money/story/5710/9973876",
+    "time": "12/31 23:26"
+   },
    {
     "category": "大盤/產業",
     "title": "台股封關全年仍大漲34% 2027年推兩項新制",
@@ -10234,20 +10248,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973750",
     "time": "12/31 20:19"
-   },
-   {
-    "category": "金融/政策",
-    "title": "台股封關全年大漲34%　金管會2027年推3項新制",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9973820",
-    "time": "12/31 19:45"
-   },
-   {
-    "category": "工業電腦/電子",
-    "title": "12／31台股雷達｜台股封關智邦、和大、全球傳動強勢亮燈漲停- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zdS0tX1Yyc0F5OEg3dlhkU282elc5Wmw5Qk5TcDIwREpXYzlTVW43NkdvOVRqRENTNjEtSW93SE41aUttOXdselg0azJreWtoTWNKcFY2M1ExU0FPdkd3?oc=5",
-    "time": "12/31 19:21"
    }
   ]
  },
