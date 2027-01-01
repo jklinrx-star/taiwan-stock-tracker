@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-01 23:48",
+  "updated": "2027-01-02 00:46",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -3248,13 +3248,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "「鴻海」的搜尋結果",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQlBhSmdQTlJUM1MxMmtWVFl5T0x4TUFEZ1phTUR1NmVCTld4MXBhNkpELUs1Qk1RajJScUdhS0R6R3RRRWJpelVZdE5OcWNEdHFudGc4SDFCbHkydnc?oc=5",
-    "time": "12/30 16:57",
-    "category": "半導體/AI"
-   },
-   {
     "title": "台股逐洞賽｜AI供應鏈強弱分化聚焦漲價題材- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpRXBCcFBTc3hONDBOYk1jcmpfeUhPS0RUV3ZHMURwYmkyT1FkUmxQaWxmY1JMRFp4M2M1a21qMDdMbUliOElIM2NiRVU4dHFaenkxSlJZUzBTWTZ3bXFv?oc=5",
@@ -4141,6 +4134,13 @@
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
     "time": "12/30 00:13",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "「鴻海」的搜尋結果",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NQlBhSmdQTlJUM1MxMmtWVFl5T0x4TUFEZ1phTUR1NmVCTld4MXBhNkpELUs1Qk1RajJScUdhS0R6R3RRRWJpelVZdE5OcWNEdHFudGc4SDFCbHkydnc?oc=5",
+    "time": "12/30 00:10",
     "category": "半導體/AI"
    },
    {
@@ -7175,13 +7175,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "故宮推主權AI與資料治理計畫盼打造故宮學資料庫| 文化",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GSk1nM2FGS2hXQ3p5Mjk3OUJJZTNycE42Q0V4V1djNFg0UzBoV2pSTTVhT2ZLa2JvZTVvVk15QzdLOHVJbDhGd0s5YmFjRHpTQzVLTGprYmtZU1pBV3Rj?oc=5",
-    "time": "12/24 20:53",
-    "category": "半導體/AI"
-   },
-   {
     "title": "耶誕節送大禮！台股今年市值暴增 每位股民今年帳面平均仍賺210萬元",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9961157",
@@ -7469,6 +7462,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "故宮推主權AI與資料治理計畫盼打造故宮學資料庫| 文化",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GSk1nM2FGS2hXQ3p5Mjk3OUJJZTNycE42Q0V4V1djNFg0UzBoV2pSTTVhT2ZLa2JvZTVvVk15QzdLOHVJbDhGd0s5YmFjRHpTQzVLTGprYmtZU1pBV3Rj?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
@@ -7488,6 +7488,13 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVliSW95NnN4dG02UXJsWlVkQ0lvOTR2X2dyYkpxX3dZQWRHb0taNXBDWjN2c2trRGgzQi02Y185RGltUS0ybUNuMW1CYXRpeWRnZnJKaU90QlB1UHNmcHV1UG9RSzY0ejBoZ3FIY2hzY2t3NHBZc1RrVl9iVVdFcHFwbmI3Qm1JUzdpaFE0WTFJdWlOcTJ0NXNmdlEteGNQSWdJeTRwZ3B2UDctdF83dmRrQQ?oc=5",
     "time": "12/24 16:00",
     "category": "大盤/產業"
+   },
+   {
+    "title": "美中貿易休戰晶片戰未歇學者：AI供應鏈迎合規新挑戰| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbkRtQkFRM0NtdU0xWHE3LURHOF9YNkR5ckc1SEpaYkJUd1dVRi1MZnQybWNfRUl5S2pZQ196QVVHWHcxTDM0NjNzcEdRV2lrTzFLekRzNGgyUjYza3c?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "《半導體》商丞明年營運審慎樂觀搶攻AI資安新商機- 證券",
@@ -7823,13 +7830,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90Q2ZYRzBZZmdOeUpyRkg0T0Z5SHhQN21MR2hRVVBiTENYT2NDbnNhZlBNcml5eHd4a1pacEowenQxbVhzV1czWk1RM1JjQ21XZXhYTWd6R2ozRWc3NXJV?oc=5",
     "time": "12/24 12:36",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美中貿易休戰晶片戰未歇學者：AI供應鏈迎合規新挑戰| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbkRtQkFRM0NtdU0xWHE3LURHOF9YNkR5ckc1SEpaYkJUd1dVRi1MZnQybWNfRUl5S2pZQ196QVVHWHcxTDM0NjNzcEdRV2lrTzFLekRzNGgyUjYza3c?oc=5",
-    "time": "12/24 12:20",
     "category": "半導體/AI"
    },
    {
