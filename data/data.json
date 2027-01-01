@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-02 03:44",
+  "updated": "2027-01-02 04:39",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -6097,6 +6097,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "輝達AI晶片「只租不賣」！法人詳解鴻海、廣達、緯創、技嘉等9家伺服器廠誰受惠、誰受衝擊- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Gc1A3c2dLekx5ZXdRMEh0ZzNMLWdpUmdIMWxCRnYwU2VXMWNHSTR6aHNRR3dRZ2NpTmdtQzVhQ3JHRVBYTzk0TzFCQXZ5RXI0T2xDWFhwUlV5NENXYWFz?oc=5",
+    "time": "12/27 15:48",
+    "category": "半導體/AI"
+   },
+   {
     "title": "佳醫受惠心臟外科高階耗材等產品 法人看好後市營運前景",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/11074/9964750",
@@ -7315,13 +7322,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "美晶片管制添變數機械業者：需求仍強、看好AI供應鏈發展| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tTU9QN3ltbzFCb0g0MVZLWk5oMUIzUzVLY1RoNDExS201ZC1PckFpMlJpcWw1YXI4THg4ZVI4anp4T003cVY3X2NJajEyaDI0N2hRUHJ3UThsUzVDdHc?oc=5",
-    "time": "12/24 19:18",
-    "category": "半導體/AI"
-   },
-   {
     "title": "南應大國際競賽屢獲佳績結合AI與人文美學培育技職人才| 全球中央",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01VkN1OUZIXzMwX282Q2dmWk5zeVM4S2VJYUluNkZQSC1HRGVZSzlsTUctUnd0QkxoSUtIQ1lmWHZWdTNWYUsxU2ZocGhuQ1RrNUtoYnJ2d3BfNUlOVm5nVHZVUko5QQ?oc=5",
@@ -7504,6 +7504,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "美晶片管制添變數機械業者：需求仍強、看好AI供應鏈發展| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tTU9QN3ltbzFCb0g0MVZLWk5oMUIzUzVLY1RoNDExS201ZC1PckFpMlJpcWw1YXI4THg4ZVI4anp4T003cVY3X2NJajEyaDI0N2hRUHJ3UThsUzVDdHc?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "故宮推主權AI與資料治理計畫盼打造故宮學資料庫| 文化",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GSk1nM2FGS2hXQ3p5Mjk3OUJJZTNycE42Q0V4V1djNFg0UzBoV2pSTTVhT2ZLa2JvZTVvVk15QzdLOHVJbDhGd0s5YmFjRHpTQzVLTGprYmtZU1pBV3Rj?oc=5",
@@ -7535,6 +7542,27 @@
     "title": "美中貿易休戰晶片戰未歇學者：AI供應鏈迎合規新挑戰| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbkRtQkFRM0NtdU0xWHE3LURHOF9YNkR5ckc1SEpaYkJUd1dVRi1MZnQybWNfRUl5S2pZQ196QVVHWHcxTDM0NjNzcEdRV2lrTzFLekRzNGgyUjYza3c?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "輝達晶片走私風波延燒 新加坡擬28日起訴Megaspeed",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TTmR0QlhzeXJlamt0LVhib3dpRGc2Y3R1OHhMQjFYNmxIXzNMT2djNnhFNEJwa2dwanZuSmFsbWxxcS1UVE5VV0Rkd3UxX045WklwYTVOZ3lEZFBNTUVF?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "SK海力士宣布2027年投資100億美元布局AI與半導體| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LNmlJbm5qRlZ5cGlEMmduY0pHZ0p5YTFaenJvRTA3M214ZzIwQ2duTVdUcUlCZ3pLcDJiT01IUXU1ZWItTHd2b2swTkFmTzNqZ250bUVfeWhhb1B1SXRZ?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI熱潮帶旺半導體設備商美對中管制恐衝擊營收| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iWHRRQWpicGpPNnNzUW9ObVAyN0hFQmticHNKdVdYR2Q5YXVMNWhzQWVUSnZzWTBNRUhBUlFvQ0lEZFJSWWdOZTdxRjB4ZnRISVdEM2luaGJZM2syOTRn?oc=5",
     "time": "12/24 16:00",
     "category": "半導體/AI"
    },
@@ -7662,13 +7690,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82eTB1WEwtdXVxVE1LVGZqdTJTWWcyemtvN21iTExBN0NacXh0amtyVkliYjVNZEJBQWRwVHl1a1ByRjc3TkJVYU9lMXgtbzVCRTNZbEROeFBjZk1fUUkw?oc=5",
     "time": "12/24 14:31",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "輝達晶片走私風波延燒 新加坡擬28日起訴Megaspeed",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TTmR0QlhzeXJlamt0LVhib3dpRGc2Y3R1OHhMQjFYNmxIXzNMT2djNnhFNEJwa2dwanZuSmFsbWxxcS1UVE5VV0Rkd3UxX045WklwYTVOZ3lEZFBNTUVF?oc=5",
-    "time": "12/24 14:23",
     "category": "半導體/AI"
    },
    {
@@ -8015,13 +8036,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "SK海力士宣布2027年投資100億美元布局AI與半導體| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LNmlJbm5qRlZ5cGlEMmduY0pHZ0p5YTFaenJvRTA3M214ZzIwQ2duTVdUcUlCZ3pLcDJiT01IUXU1ZWItTHd2b2swTkFmTzNqZ250bUVfeWhhb1B1SXRZ?oc=5",
-    "time": "12/24 11:02",
-    "category": "半導體/AI"
-   },
-   {
     "title": "Trump walks back remarks, says chips 'all come out of Taiwan' - Focus Taiwan",
     "source": "Focus Taiwan",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yRVJ0ZWFxcFZ4QmZpZVg1ZHdaM2ZWVG5qQ3kxYlJEZ3pSMXA4U1hfMEpsUU9ubVg5V0VxaUNTN2N4THgxVjBxVnpUdndYY0Q2X25yNzBlaw?oc=5",
@@ -8355,13 +8369,6 @@
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RQUEzUEVTVFhGMkZUdmdMRS03cnNOaVN5bnlQajZwc0lpSWh4cy16OGRlUjc1UGZSbE8zTG16d1hHVFk4WGVmM0JScXhjRElwWjVRZVl4Wm91d3BMZVlR?oc=5",
     "time": "12/24 00:48",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI熱潮帶旺半導體設備商美對中管制恐衝擊營收| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iWHRRQWpicGpPNnNzUW9ObVAyN0hFQmticHNKdVdYR2Q5YXVMNWhzQWVUSnZzWTBNRUhBUlFvQ0lEZFJSWWdOZTdxRjB4ZnRISVdEM2luaGJZM2syOTRn?oc=5",
-    "time": "12/24 00:12",
     "category": "半導體/AI"
    },
    {
@@ -9772,13 +9779,6 @@
     "category": "電信/傳產"
    },
    {
-    "title": "晶片出口管制法案衝擊AI類股美股開低| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYndQM0NlNV83cTVCZ3BEMHRiOGlDWGlEbWllaTdhS0RHMXFSd2lQNnNZaW1lT2tibGo2VXJfT3ZmWTluLThOcDRlQ0QwZFh3eENrUHotclFrd3dySHc?oc=5",
-    "time": "12/22 22:49",
-    "category": "國際/總經"
-   },
-   {
     "title": "中國支持民企投入AI、積體電路等9領域可納國家重大計畫| 兩岸",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oV3E0TVJMRUFqWVktWGp4NllkT0x5c1FXaXdOLXNsNUN2cFk4Ujd5UTk2SHByVnJYNnZJNWV3TW5sVERpakkyMHg2N2h3bWNIT1FweElmUWpXeWZwa1E?oc=5",
@@ -9973,6 +9973,13 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPaXFIVzl4ZktESVZVRm9FVVpoTXJHV1RxOXpKUm1HVU5pV05uejUxZzNJZHBBUkIyeXF4NUpjV19aNktDTlVPLVkwazFmTmRvRWlJRGlR?oc=5",
     "time": "12/22 16:01",
     "category": "大盤/產業"
+   },
+   {
+    "title": "晶片出口管制法案衝擊AI類股美股開低| 證券",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYndQM0NlNV83cTVCZ3BEMHRiOGlDWGlEbWllaTdhS0RHMXFSd2lQNnNZaW1lT2tibGo2VXJfT3ZmWTluLThOcDRlQ0QwZFh3eENrUHotclFrd3dySHc?oc=5",
+    "time": "12/22 16:00",
+    "category": "國際/總經"
    },
    {
     "title": "謝晨彥｜美國重拳管制AI 台積電反成最大贏家？",
@@ -10204,13 +10211,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iNm5CLTM2aTRxLUVKcVJwVG1IVV9xT2swSlEwVEpWeUxWV2w2b2pXX2V5THd0dW1OdmtNYjlhU2NQOVdPY0RNWXowRzFtcGpqWjUyMkJJSXAxSlQ5a0J3?oc=5",
     "time": "12/22 15:17",
     "category": "大盤/產業"
-   },
-   {
-    "title": "三大法人賣超台股191.27億元| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyMkkzUndjdnc1ajV2a3BKRDRIOVF2QlplSm44VTZRZm1GMERGNEEzZHNZLVhrY016eW9oVjQ3b19scTJwUVEtb3hYQ2JWdDBOMlZfRUNFbVJNUTdRREE?oc=5",
-    "time": "12/22 15:16",
-    "category": "法人/籌碼"
    }
   ],
   "highlights": [
