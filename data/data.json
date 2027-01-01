@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-01 20:52",
+  "updated": "2027-01-01 21:56",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -2373,6 +2373,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "戰火、AI威脅與氣候災難交織 全球告別動盪2026年",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1YUw0aE1JcjZfUjh5YTJ6aWd1bEdpdm1sQ1FiRzlvTFh0eDlLV2RlSFNURnFITDNPcFdEcXpNTjJDODRwemdjakZZcXhBV2F4M0Y2WGZpVnVfdjdKWm9z?oc=5",
+    "time": "12/31 13:47",
+    "category": "半導體/AI"
+   },
+   {
     "title": "高利率環境下基建股逆勢尋機 AI 帶動四大基建題材起飛",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973017",
@@ -2398,13 +2405,6 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973001",
     "time": "12/31 13:36",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-    "time": "12/31 13:35",
     "category": "大盤/產業"
    },
    {
@@ -3988,6 +3988,13 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
     "time": "12/30 05:59",
     "category": "國際/總經"
+   },
+   {
+    "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+    "time": "12/30 05:02",
+    "category": "半導體/AI"
    },
    {
     "title": "Gold falls as dollar firms, traders eye Fed minutes - Reuters",
@@ -10038,6 +10045,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "凱基投顧估恐慌性殺盤近尾聲台股有望重返多頭- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSDVSRDh4R2FjTVg2RGJiS3FxUzNGQjFNNnBCWXdCR1RfVVUtUXY5SmxBQmZXNURuSTJjTkhtLTc5UkM3LWFEUWswVFhDSk93Tnc2R2pMdHRCUlNhS2JZ?oc=5",
+    "time": "12/22 16:00",
+    "category": "大盤/產業"
+   },
+   {
     "title": "美加強AI晶片管制鈺創：短期波動但不擔心會泡沫| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VMkZMZjNINjlpQ0Rid00zdzFVMmpDeWhxRldDT2MxQVNGRUlMSTk3eDBJNzVoNFg1X2Q3cHVZQ1lHdGZYMWpYNGI1YnJzQXdveE84MnE4aUlETV91b1E?oc=5",
@@ -10099,13 +10113,6 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
     "time": "12/22 15:29",
     "category": "半導體/AI"
-   },
-   {
-    "title": "凱基投顧估恐慌性殺盤近尾聲台股有望重返多頭- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSDVSRDh4R2FjTVg2RGJiS3FxUzNGQjFNNnBCWXdCR1RfVVUtUXY5SmxBQmZXNURuSTJjTkhtLTc5UkM3LWFEUWswVFhDSk93Tnc2R2pMdHRCUlNhS2JZ?oc=5",
-    "time": "12/22 15:29",
-    "category": "大盤/產業"
    },
    {
     "title": "聯準會明年若再升兩碼將不利於經濟 林建甫：台股留意三大AI關聯隱憂",
@@ -10203,13 +10210,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lU2pYLTZ0NVk0M2FkbEFiVElsVGFkV1FIV2thVmhBV0JsV3NKRWZlX1F0bkQwdUV2em01SFdBZVRMYTNCOW5KN3YtUm9UZmdMaG1HSmxVQWNrc1VLSk4w?oc=5",
     "time": "12/22 14:42",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "調查：逾3成消費者想入手無顯示AI眼鏡價格為首要因素| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyQm12ZXI3Uk14WVF0bjVZN2xCcFBxbHYzNWd4aXNIYTZnWEIwaE9BejVnZjZJdF9XTWp3MTVzRDVQNFBKUHd3LXZwOE9XWFVRSHBJU2hnY1R6RHUwaXc?oc=5",
-    "time": "12/22 14:38",
     "category": "半導體/AI"
    }
   ],
