@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-01 16:51",
+  "updated": "2027-01-01 17:50",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -2377,6 +2377,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973001",
     "time": "12/31 13:36",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+    "time": "12/31 13:35",
     "category": "大盤/產業"
    },
    {
@@ -7028,13 +7035,6 @@
     "category": "大盤/產業"
    },
    {
-    "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-    "time": "12/25 00:18",
-    "category": "大盤/產業"
-   },
-   {
     "title": "Watch Fears Have Eased Expectations on AI Trade, Says Jeanne Sun - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREJKd2c0SmM4eEQ0Q2JHc2hEWjlIQ2NpUThTM0d4TWYxNnNWdW1xQ25RUXlmdVMwOHF0QnRLYmZmWDVoTG9oTGdFcVBWQ3ZYZzZIUkQ5TGtSM3M4RncxSVdTSFo0ekp0WkxleUJiMDhhZVNjQkoxdkRPckJNdk1yaU8wREg3eUt3SnpTdm42YVFoa1RPMnhUNDlsQVd6cDZ0TkFBRVVYbjJEQ2s?oc=5",
@@ -7425,6 +7425,13 @@
     "link": "https://money.udn.com/money/story/5607/9960594",
     "time": "12/24 16:01",
     "category": "半導體/AI"
+   },
+   {
+    "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+    "time": "12/24 16:00",
+    "category": "大盤/產業"
    },
    {
     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
@@ -10203,13 +10210,6 @@
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85NWlBalAySlVwQ1RmS1BjMDJnU01KbEFDOVE4V0l0QkRWQ2F4MGFNcXljZC0tU0F2RVVFV3V1amZLU24xV2h5RWtYQlRTOWNtamJ3Q1FmZ2hfQng4b2Zn?oc=5",
     "time": "12/22 14:22",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "AI自我改進無須人介入？傳Anthropic估最快明夏- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WSTlPZ1VGSjF2TWlPZG5SMDI5a1NDYThScEVrdU1pMHFyYk82SmMtMTgzZmtSblBObVl4cjh5U3ZqdFhFUGk4bFZPRHVRTmM5c2JHdVptaC12TUtwY213?oc=5",
-    "time": "12/22 14:12",
     "category": "半導體/AI"
    }
   ],
