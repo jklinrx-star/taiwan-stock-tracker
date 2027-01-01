@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-01 15:10",
+  "updated": "2027-01-01 16:51",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -3935,6 +3935,13 @@
    },
    {
     "title": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+    "time": "12/30 05:59",
+    "category": "國際/總經"
+   },
+   {
+    "title": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
     "time": "12/30 05:59",
@@ -7385,13 +7392,6 @@
     "category": "國際/總經"
    },
    {
-    "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
-    "source": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-    "time": "12/24 16:42",
-    "category": "大盤/產業"
-   },
-   {
     "title": "央行人事異動發行局長屆齡退休吳桂華升任| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XempSeng5UjhtdXZnb0MtelpIUTJWUkQxWXBtVFQ1VjNkYzY0VzdkZU5VbEVTbUNuQWp6cWNhMVJzNERKaExRaDdVemJkWjhpNW1CZGx4UEhobm9VYUE?oc=5",
@@ -7425,6 +7425,13 @@
     "link": "https://money.udn.com/money/story/5607/9960594",
     "time": "12/24 16:01",
     "category": "半導體/AI"
+   },
+   {
+    "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+    "source": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+    "time": "12/24 16:00",
+    "category": "大盤/產業"
    },
    {
     "title": "Explainer: Here's what's in the China chip curbs bill Trump will sign - Reuters",
@@ -8592,7 +8599,7 @@
     "title": "AI需求仍強勁 11月工業生產指數年增29.38%連33紅",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1VDhHOGZzd2daNFlIekszUzMyU1dwYTJNaXdhQWVEMmZqd1hmaE1ZUEdLZV8tMjVEZ3pQOFRJUEVkMlFqcjZQNjl4Qk5iU01RUTlIV01sT0Zncmc2d1E?oc=5",
-    "time": "12/23 16:18",
+    "time": "12/23 16:00",
     "category": "半導體/AI"
    },
    {
@@ -8699,6 +8706,20 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMeE5Yd2FyX2Jud0ZVNjFNVWQ0WVU5aUxEeUVTYUQwdTcwcS1MNVNNdTBlTjdfRHZBWk81VzZ3bDlaeWM4WWRudXpzYXhFLVpuMnRqOWVrNWk5QmxxOUdZ?oc=5",
     "time": "12/23 16:00",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "《台北股市》玉山投信看2027年 AI價值驗收、瘋牛變慢牛- 證券",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95LTZyZnJHTEl3Rm14MUx0WkFsU1JJLWhwVVd0R2FLQlZXbGdfTHlHMHNtODRXOGJPVnBLUzhpYjFUUF9ERTY3Y2hLMThzZXRBSjd4N3Mza3FmcDZsd0xN?oc=5",
+    "time": "12/23 16:00",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "《日股早盤》AI/半導體軟日經跌671點；海運揚- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nUU1LaDNvYnVubkZhYTZzWDhGUnl2RmVVckJJam1jYlY0cXN3cVVtLTZHRC13SVVQSUU3bnZBLWNiM21Eb2J0YWgtYkhQcjVDUzNnQ0JQUHBLOHZtVzNj?oc=5",
+    "time": "12/23 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "威剛將前進CES 展現全方位AI生態系布局| 產經",
@@ -9128,13 +9149,6 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "《台北股市》玉山投信看2027年 AI價值驗收、瘋牛變慢牛- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95LTZyZnJHTEl3Rm14MUx0WkFsU1JJLWhwVVd0R2FLQlZXbGdfTHlHMHNtODRXOGJPVnBLUzhpYjFUUF9ERTY3Y2hLMThzZXRBSjd4N3Mza3FmcDZsd0xN?oc=5",
-    "time": "12/23 11:13",
-    "category": "半導體/AI"
-   },
-   {
     "title": "《盤中解析》台股暴跌千點月線再失守電子權值遭血洗- 證券",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tMEFlUFR1M0UtQVNtMDR2XzVGbEZXX2xRV0dSazFKeGZmNm8xUks4TF94bUJjRndUc1Q5bE5XZEE2LXlQcV9CcGQyMWNZZkUyM3hzRm1kcmVvc1JPVjBv?oc=5",
@@ -9196,13 +9210,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IbTA3aU1xZ0x0MUhmZk5Wem1ZSS1qajV4ejBuS1hkc0dEVG9VRlF2XzVGMUFVQkI1MlItQWRCa0NldVBlMjhodnc4UktLYzZPMW41NVZFbWNUWHZOOXQ4?oc=5",
     "time": "12/23 10:39",
     "category": "國際/總經"
-   },
-   {
-    "title": "《日股早盤》AI/半導體軟日經跌671點；海運揚- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nUU1LaDNvYnVubkZhYTZzWDhGUnl2RmVVckJJam1jYlY0cXN3cVVtLTZHRC13SVVQSUU3bnZBLWNiM21Eb2J0YWgtYkhQcjVDUzNnQ0JQUHBLOHZtVzNj?oc=5",
-    "time": "12/23 10:36",
-    "category": "半導體/AI"
    },
    {
     "title": "國安基金曾5天內大虧92%？阮清華：9次護盤全獲利| 產經",
@@ -9807,13 +9814,6 @@
     "category": "國際/總經"
    },
    {
-    "title": "謝晨彥｜美國重拳管制AI 台積電反成最大贏家？",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tR2VUTXFOZ00yR0pHSUExWXFFb1RyYWxieGhWX1lYRUpOblRVOWNZNlNzRzRPMzg0STdYLVM3OVRXM3RYTHFxSzVkTDNNaEtFQXJwZEJUdlk0RllwSzhn?oc=5",
-    "time": "12/22 17:52",
-    "category": "半導體/AI"
-   },
-   {
     "title": "興勤：明年業績成長可期樂觀看AI電源散熱應用| 證券",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1ZjJiQTl0VFBCR2luay1WTHJMVWtmZ3M1RDhUclBvVGpyQl8tbUtDejVFZkFPRC13VDZCaml1bldGY2dmcHgzUEU3ODlzZ1c4WW9odU45U2d4WmdoUXc?oc=5",
@@ -9882,6 +9882,13 @@
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPaXFIVzl4ZktESVZVRm9FVVpoTXJHV1RxOXpKUm1HVU5pV05uejUxZzNJZHBBUkIyeXF4NUpjV19aNktDTlVPLVkwazFmTmRvRWlJRGlR?oc=5",
     "time": "12/22 16:01",
     "category": "大盤/產業"
+   },
+   {
+    "title": "謝晨彥｜美國重拳管制AI 台積電反成最大贏家？",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tR2VUTXFOZ00yR0pHSUExWXFFb1RyYWxieGhWX1lYRUpOblRVOWNZNlNzRzRPMzg0STdYLVM3OVRXM3RYTHFxSzVkTDNNaEtFQXJwZEJUdlk0RllwSzhn?oc=5",
+    "time": "12/22 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "美國會通過最嚴晶片管制法案學者：中國AI發展恐放緩| 兩岸",
@@ -10204,13 +10211,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WSTlPZ1VGSjF2TWlPZG5SMDI5a1NDYThScEVrdU1pMHFyYk82SmMtMTgzZmtSblBObVl4cjh5U3ZqdFhFUGk4bFZPRHVRTmM5c2JHdVptaC12TUtwY213?oc=5",
     "time": "12/22 14:12",
     "category": "半導體/AI"
-   },
-   {
-    "title": "台股重挫853點、回吐昨近八成漲幅 電子零組件跌逾5%",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/5607/9955480",
-    "time": "12/22 14:11",
-    "category": "大盤/產業"
    }
   ],
   "highlights": [
