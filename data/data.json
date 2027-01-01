@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-01 12:59",
+  "updated": "2027-01-01 13:57",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -3031,6 +3031,13 @@
     "category": "大盤/產業"
    },
    {
+    "title": "New Huntington's mechanism with Alzheimer's implications discovered - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NRGNrdFhyUEEwMGJxX1M3emp3UEJNeFVnMVhwR0lyNi1zVlRMQVY1RkdNeXZtVWp3dUVnRDhxVFhtU3FYeDMyUXloaDNZSUNTUUJjQUFPcw?oc=5",
+    "time": "12/30 19:26",
+    "category": "大盤/產業"
+   },
+   {
     "title": "Media Stocks Had Their Worst Year Since 2022 as AI Fears Grow - Bloomberg.com",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGxZdnhna3BzS3dIZGJaMkhucjZhd0tta0dnVUtQYWVNb1I0TEhFT2RXVXRHTF9YUFFQcmFWOXlzeVhpZVU4R09qOEdsRFVVbWl5dUU0cGJTNVJyMWk4VHpRdzVZVkpyVVJDU0NsZ2s4UTdCa2NvalAzUFgtS1pXMldYMldfYmlheVNYZEgtNlNFRG84Y1dtMWJHcXZJemNscFR2QnFXYlpKTF9YNVd6VG13?oc=5",
@@ -3801,13 +3808,6 @@
     "category": "半導體/AI"
    },
    {
-    "title": "Taiwan headline news - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YTi1GSVVhRTZWZ1l2X1Jyc21XLXNDSmNqQnZfaWhPRzBPSHZEVHprc0o4SkhmVWZCSXhOb2pvNlcyY2Z0X005TmZTUExHcm1jVUR4Qjh3?oc=5",
-    "time": "12/30 09:10",
-    "category": "大盤/產業"
-   },
-   {
     "title": "台股開盤跌55.89點",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2QWJQUWxRX1hod21zQ2Yxa1dYcWw1aVZ0M2VuOGdSSUIyUk91bkFpQXJRZmIzWDBtcXcyYWQtT2dxSDRzNjhtU0hmX1Rxbk5OVGdvdXpFemRtbFhDeVE?oc=5",
@@ -4086,6 +4086,13 @@
     "link": "https://money.udn.com/money/story/5607/9969403",
     "time": "12/29 23:37",
     "category": "法人/籌碼"
+   },
+   {
+    "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5",
+    "time": "12/29 23:06",
+    "category": "半導體/AI"
    },
    {
     "title": "2026半導體股走勢如雲霄飛車創網路泡沫破裂以來最動盪一年| 國際",
@@ -10204,13 +10211,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YNXRQSG1CVDhhLTBHZ0RYNXRSZzVoLWJuam84TTFVSEh4UEdtelFIbndsNWhwQUdJZGJQamhnQXQ2VGloWl91MWJJV3I4RlQzaWpQMmY4WHhXRHBQVE5N?oc=5",
     "time": "12/22 14:06",
     "category": "工業電腦/電子"
-   },
-   {
-    "title": "亞馬遜結盟AI新創Instinct 掌控AI購物主導權- 國際",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxejdHQk9aeGhvQVVCOFNEUHUwVjRKcnZZa1V1WTh4dC10Tld3TE5aT0F0VVltR0JhZENTZy1hUVFnb1BDcDViT2czU1FGWXFPM2NCTldJczZoYXEtcUNR?oc=5",
-    "time": "12/22 14:03",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
