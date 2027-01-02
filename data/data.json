@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-02 13:42",
+  "updated": "2027-01-02 14:53",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -2182,6 +2182,13 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92QktpbnoyUkRvcG9MdnVrdkgyeFJTbG1oaEtiVlpDSFRNbVN4NXJ2bzg3d1JZa2ZKbXpObzZ3cC13cm12cWpLUnEzTWZVWC1UUzJQam9mVUg4TFExM0E?oc=5",
     "time": "12/31 15:59",
     "category": "大盤/產業"
+   },
+   {
+    "title": "AI需求續強、傳產訂單回溫龔明鑫看好2027年經濟成長| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KaW45R2lmQmFFb2YzME1Wbnd2YS1RZzcyVDJ3b0VsUkNwd0d5ZzhNREdvQ3lzOUxZU2xYbWo5bnFTQzNVMi1pVHlnUTdseTEyTk9EUGNHak1YY0hNd3c?oc=5",
+    "time": "12/31 15:47",
+    "category": "半導體/AI"
    },
    {
     "title": "瑞昱將前進CES 展示邊緣裝置至資料中心AI布局",
@@ -2635,7 +2642,7 @@
     "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters",
     "source": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
-    "time": "12/31 10:15",
+    "time": "12/31 10:22",
     "category": "大盤/產業"
    },
    {
@@ -2794,6 +2801,13 @@
    },
    {
     "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com",
+    "source": "Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+    "time": "12/31 05:13",
+    "category": "國際/總經"
+   },
+   {
+    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg",
     "source": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
     "time": "12/31 05:13",
@@ -4030,13 +4044,6 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
     "time": "12/30 06:20",
     "category": "半導體/AI"
-   },
-   {
-    "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg",
-    "source": "Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
-    "time": "12/30 06:20",
-    "category": "國際/總經"
    },
    {
     "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
@@ -7364,13 +7371,6 @@
     "category": "法人/籌碼"
    },
    {
-    "title": "AI淨零／許乃文接掌離岸風電協會強調能源韌性與競爭力| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oV1VXTWVTTU9DNjhMWEhLaFR5dlJGM19jVDhxNTZUdEhrTGNBcmU2TDZKbFZJbk9aZnQ3RjZrLWdsd3hvT1pqakFiRjdZVURYeG1DRjhBWDM2Ykswbnc?oc=5",
-    "time": "12/24 20:55",
-    "category": "半導體/AI"
-   },
-   {
     "title": "耶誕節送大禮！台股今年市值暴增 每位股民今年帳面平均仍賺210萬元",
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9961157",
@@ -7644,6 +7644,13 @@
     "category": "半導體/AI"
    },
    {
+    "title": "AI淨零／許乃文接掌離岸風電協會強調能源韌性與競爭力| 產經",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oV1VXTWVTTU9DNjhMWEhLaFR5dlJGM19jVDhxNTZUdEhrTGNBcmU2TDZKbFZJbk9aZnQ3RjZrLWdsd3hvT1pqakFiRjdZVURYeG1DRjhBWDM2Ykswbnc?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
+   },
+   {
     "title": "AI資料中心建置熱潮前11月機械及電機產品出口雙創高| 產經",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rT3oyVVNRNXAzTTE5WmRTeGFKZEhsdFNwRFU4Z19Sdmd2Q0M0Mms1SEpCYmJWVjNoRnF3NTQwY0FFSGFWMlNsM1JkcVh1M0pxYUp2d1VVMkdWYTBiZFE?oc=5",
@@ -7719,6 +7726,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZUNuV2Q1T0ctWm9KUUx1WE5NSDdIVUFLTjNFY3BIc1drQ0V5ZndrMjJGbXh1eEY1Um5fN1dFV3RZRUFndUlqWUV5TnludnFieUtCQ0tGamJyNk1MTFZZ?oc=5",
     "time": "12/24 16:00",
     "category": "大盤/產業"
+   },
+   {
+    "title": "中企大規模採購輝達禁售晶片公開文件揭3年達5億美元| 國際",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mdEZpWEg0UkliV1Uza01LUHRqb1VlZlF6MGhPVjZGUExTRjlYVEd1NHBVSnZIN3dUVUZ5VndHWjNWR1FoTTVlTS1xSDd3aTdjZlhsTEdudnlZWnFmUTZB?oc=5",
+    "time": "12/24 16:00",
+    "category": "半導體/AI"
    },
    {
     "title": "《半導體》商丞明年營運審慎樂觀搶攻AI資安新商機- 證券",
@@ -8333,13 +8347,6 @@
     "title": "川普暗示傾向否決晶片管制法案！輝達、台積電供應鏈再掀變數- 國際",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ra29DamhMeENENTVtSFJnMVZPa2pTOTRqLTJnZmZnZUtja0xsZkktcEFMb2RiM2Rvei1LZWxqc1hQV0ZZb1MxSkFHRWcxUnFKZ0lUSmR5SUIyMGFCZndN?oc=5",
-    "time": "12/24 08:59",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "中企大規模採購輝達禁售晶片公開文件揭3年達5億美元| 國際",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mdEZpWEg0UkliV1Uza01LUHRqb1VlZlF6MGhPVjZGUExTRjlYVEd1NHBVSnZIN3dUVUZ5VndHWjNWR1FoTTVlTS1xSDd3aTdjZlhsTEdudnlZWnFmUTZB?oc=5",
     "time": "12/24 08:59",
     "category": "半導體/AI"
    },
@@ -10204,13 +10211,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zSjZVeUFBRGdNYXFUUlR1NjcyZTM0MGcwUGRaT3BpOFZhRnlISTdrVzVHcEhLeWcxT1YzSG1JdlJnMkV5Q1hPNGlSdlBQTUN3SlFUbU1OVlpxTjZCQWZV?oc=5",
     "time": "12/22 16:00",
     "category": "大盤/產業"
-   },
-   {
-    "title": "費半跌0.67% 投顧：台股聚焦量能與美通膨數據| 證券",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16cGtzbFRTTktCWG1HYU8xM1VpYXdJUGczaVMyWU03NHBIRS1LemJXeThmdDROX1hGTkNrTi1hSVJuZlpzY2paeTMwZWxqSmlralpuUFhWWFVYczdSenc?oc=5",
-    "time": "12/22 16:00",
-    "category": "國際/總經"
    }
   ],
   "highlights": [
