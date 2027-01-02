@@ -1810,7 +1810,7 @@
   }
  ],
  "news": {
-  "updated": "2027-01-02 07:35",
+  "updated": "2027-01-02 08:56",
   "items": [
    {
     "title": "中華電董座簡志誠送新年大禮 全員加薪3,200元創新高",
@@ -1957,6 +1957,13 @@
     "source": "經濟日報",
     "link": "https://money.udn.com/money/story/5607/9973734",
     "time": "12/31 18:43",
+    "category": "大盤/產業"
+   },
+   {
+    "title": "Delta Electronics founder Bruce Cheng dies, leaves green legacy - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuUV9iSVJjaGtmQm9DaFpFYVhJdFUyOVNFa3R0WklEQUdJVUViUlV5VU00RW5Gemk0UmhsUWdlblhCeVRrM1NQVDNpX2JfeUZXa19GcVhaNA?oc=5",
+    "time": "12/31 18:29",
     "category": "大盤/產業"
    },
    {
@@ -6454,10 +6461,38 @@
     "category": "大盤/產業"
    },
    {
+    "title": "史上最嚴晶片管制能擋住中國？紐時揭美中AI實力差距美國可望領先逾8個月- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ka2RyaDQwV1dxcWVFRHNKbXVocU94RjktTU1ERE9yQXE4ekNFUWJUM3laRUI1T3AzaFZPNVl1V19PaVkySlo4YW5GOGdUcng0el9SZVNlXzZUcW1UY0VF?oc=5",
+    "time": "12/26 12:41",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "螞蟻集團AI新模型來了！百靈躍居全球開源第二拿下Flash模型冠軍、支援國產晶片- 兩岸",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LWUZJWE5YaXh5LWxKa0IyYnhGa1R1TERRcGE2YmpzQjZqa0J4ZDlNQUk1UTNGSUhrdTRFYnkyekpzdTBwUHhVZXBYSE9MaVNvUnJfQmdCSXU3SzRtdWww?oc=5",
+    "time": "12/26 12:40",
+    "category": "半導體/AI"
+   },
+   {
     "title": "紐時：美AI領先中國約6個月管制新法可望再添2個月| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBERWlYOFd4SWtGZFpqZXR2NFVpR3N2bENYZ3F4YmRoNGMzMG85SjUwd2ZQaFpDRGJBaXZCUldlUm5Wc3JPZlNLT1dXY2hMNGcyNjhfa2lfODFnVWc0ZHpn?oc=5",
     "time": "12/26 11:52",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "AI不是泡沫但明年不能只有AI！達人點名：高股息、資安、生技也值得留意- 理財",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByN2dxWHZ0SlhfUi1tRjBkVFVoNzRLSldPNkROMG5qQTFzUWtvU3RRTXJiTlhEVzlwbzh5YVpuLUotOGh2NG82SzhlbFhCUXpuN1M1SW5lZXUzZ2pralNz?oc=5",
+    "time": "12/26 11:41",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "美國防部發布新網路戰略納入民間參與、考量AI及鎖定中國- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KX29FbEwxTWpoVUxDVjlJUGdiU19kazdUaWdPTzE5WFBvaVNrRnRJNE12WFdIQjJlM28zaXNmZGRHWGctTW8wY1VZdXFXYl9xX1czTmZOaDRSN0lYMXJF?oc=5",
+    "time": "12/26 11:37",
     "category": "半導體/AI"
    },
    {
@@ -6468,11 +6503,25 @@
     "category": "大盤/產業"
    },
    {
+    "title": "陸工信部明年10項重點任務AI應用為優先項- 兩岸",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CUUw3VDd4OGs2NlFiMnRjVTRwWl9DaWFheWpVWWpac0JYLTk3MFl6NFVIdWYzdm9FU2hxSi1KU2UzUXZuZnJaMEtBTEE0UmY5bjlQd2pMMksteWI1Z2JB?oc=5",
+    "time": "12/26 11:33",
+    "category": "半導體/AI"
+   },
+   {
     "title": "今年買哪檔ETF最賺？半導體ETF橫掃前5名 冠軍報酬率逼近6成",
     "source": "工商時報",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aTGk2anpIdnFrT2FpcW5Yc2thYzh3N0daQXlpaV9BY0pnR0lCUnlhcThvYlRPRkRkVEdJVVRQOUg1amxOT19wc25mUUg3anZFWFFwNUZvUHZkSVd4bTdF?oc=5",
     "time": "12/26 11:31",
     "category": "半導體/AI"
+   },
+   {
+    "title": "外資撤離中國？前11月FDI年減4.6％ 美國逆勢加碼近2成、這國更暴增203％",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrUHFudW5UVV85T1E1MG5zM0VuckQ1WnNaUmNtR2k4SVc5THdCWHowdmlqZXZob3NtcXBWUkd1ZTFwUjZ3VWVWVERHVDExaDdPRGF5dUtJMmRBSEk2aVFF?oc=5",
+    "time": "12/26 11:19",
+    "category": "法人/籌碼"
    },
    {
     "title": "2026台股ETF績效排行榜 半導體主題型包辦前5名",
@@ -6499,6 +6548,13 @@
     "title": "主管員工兩樣情研究揭多數Z世代批AI反增工作難度| 國際",
     "source": "中央社",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCbURPUF8zTGctdTJ2ZVZsS1ZKR2k3ZnNJcnhxdkFWRXNZWGhGM0RFN1Q0cDJvOHJ6YWdWMk9hNEZZSV9CNXgwdl9nTEdIeEFpVmRQc0VlM0Vub3d6Nk5V?oc=5",
+    "time": "12/26 08:44",
+    "category": "半導體/AI"
+   },
+   {
+    "title": "患者一質疑就妥協！ 研究揭AI 醫療機器人急診情境下100％ 棄守安全醫囑- 國際",
+    "source": "工商時報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wU0VKSDBBWHRxUm1VUzJrcTVFQmFLVjc4NnZmZnZ3SjBheHVMUUNpMXhJZlhwM3ZxTUpEUHVzZGNyMm8wdDkwXzdwOEtTSzc0bS1ncGhxNXpUdVJJNmw4?oc=5",
     "time": "12/26 08:44",
     "category": "半導體/AI"
    },
@@ -6739,6 +6795,13 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ca0d6OVdaU21qYjZoSzRJdUxLRGxZZzktOGdaTXhpMlhqcHJQUVlHN1VYcnlWQlVSSUJlOXpUNW1VRXJqbjR3NG1jVUF4M2QxUDZGQ3Vnd1BNVFIxdUhV?oc=5",
     "time": "12/25 16:30",
     "category": "金融/政策"
+   },
+   {
+    "title": "阿波羅8號意外拍下中國氫彈試爆 近60年後AI揭開謎團 | 科技",
+    "source": "中央社",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjQnNYRkNCOEZRUi01bEhfRlBWdk85bnFVNF8wTnRvd2pGR0FZU2dvandVWXZ1dWFuTmdvamtCdGhqcGUwMjZId2Roa3dDUzlzeWNUU09OWFpZbVRzQUE?oc=5",
+    "time": "12/25 16:29",
+    "category": "半導體/AI"
    },
    {
     "title": "台股年底行情 陳重銘：外資已放假 寄希望在「這群人」身上",
@@ -10148,69 +10211,6 @@
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDcUxDdXBsWU9TeC1TZ0k3UHBzM0w2WTVZWmR0ZnhVQWVlWGd0dEZLOWpUUTZOQTlsZkNOWjNaTkI5TWhCdi0zZGxxUDFIdlU5dFZ0NFBUeEdvUHdjLWtV?oc=5",
     "time": "12/22 16:00",
     "category": "大盤/產業"
-   },
-   {
-    "title": "《半導體》AI泡沫不用怕！鈺創盧超群：2027年絕對比今年好- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15eVFxLWdsbHh4OWZWUXVtblItUTExN3k0a09zMGZDejlxWnRhbzNYNFRnc1pQY0ZaTDdZV2lDT2hHaDhfSTIxVVpQSTNCeGQ2SDFHSHNWbV8tRzh1ZFU4?oc=5",
-    "time": "12/22 16:00",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "美加強AI晶片管制鈺創：短期波動但不擔心會泡沫| 產經",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VMkZMZjNINjlpQ0Rid00zdzFVMmpDeWhxRldDT2MxQVNGRUlMSTk3eDBJNzVoNFg1X2Q3cHVZQ1lHdGZYMWpYNGI1YnJzQXdveE84MnE4aUlETV91b1E?oc=5",
-    "time": "12/22 15:59",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台股擂台／「低調黑馬」陳奇琛：台股挑戰4萬及年線大關 這項指標是關鍵",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/123397/9955729",
-    "time": "12/22 15:53",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "台股收盤／跌853點收38,667點跌幅2.15% 台積電跌2.27%",
-    "source": "經濟日報",
-    "link": "https://money.udn.com/money/story/12509/9955728",
-    "time": "12/22 15:51",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "台指期跌破月線夜盤延續跌勢- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oRjJaMUtUNjgtZUtha1lCUmxoNlN4eGNhU0dMWjdMd0lydURnQndvUUkxTEVvb2d2aHZfUk9JSUh3bDlKUmw1SkxDMEdfSDRYM2RSb3MtSXpvOXlLanpz?oc=5",
-    "time": "12/22 15:49",
-    "category": "法人/籌碼"
-   },
-   {
-    "title": "AI造AI時代將至Anthropic估最快2027夏天實現| 科技",
-    "source": "中央社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MSFZLWVhFTFRnY21Md25LYkxnb1o4eW5QV0d5YkZLX3U4ajdjOW8tREdBd1lPaWs4bnNreXcwUXRFdHZ2WTNCSmFYTjl6VWxiY21vMXlJcnBvQmxwekE?oc=5",
-    "time": "12/22 15:45",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "Premier, major parties question ruling overturning police killer's sentence - Focus Taiwan",
-    "source": "Focus Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJcmRXXzJaTmtfV2RkNURBSm1EQ0JnRzduNjNqV3kxMzAzb084dzhZenp3OEdLb0RmaFVDT2lmOGE2ejVqMDZTdmU4RGgySlpHbEtIZS0tYw?oc=5",
-    "time": "12/22 15:45",
-    "category": "大盤/產業"
-   },
-   {
-    "title": "鴻海、廣宇攜手日本川崎插旗AI機器人 鴻海集團持股51％",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wc0cyTWdiVHJqWjBuVWRaODhtZFJWYW5Fdkdhak5ubzNIU09ya21lbEVxYkstWjQ5M3d4M3Q0YlRvYmpmUUg1akNwUlpKNVhYSEhzblo4MV9ZRmZRSExF?oc=5",
-    "time": "12/22 15:37",
-    "category": "半導體/AI"
-   },
-   {
-    "title": "《半導體》AI助攻！聯發科品牌價值衝破25億美元、躍居全台第二- 證券",
-    "source": "工商時報",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRQkVpNFVpaHVTXzAtejJKc2RZWWZBVFVYNkR6MjZrR3FxVDlXUTU4SHN6aF9GMnFuSTBVNEtESVZKbHgtNFQ4Y3g2OVlFaS01cDVZQl8zME1XcHpfeU9z?oc=5",
-    "time": "12/22 15:34",
-    "category": "半導體/AI"
    }
   ],
   "highlights": [
